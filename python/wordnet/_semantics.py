@@ -383,7 +383,7 @@ FrameInstance = tuple[int,list[tuple[str,int]]]
 examples = table("examples",tuple[pgf.Expr,list[FrameInstance]])
 
 examples_fun = listIndex(examples,"fun",lambda e: set(exprFunctions(e[0])),str)
-examples.addIndex(lexemes_fun)
+examples.addIndex(examples_fun)
 
 @dataclass
 class Class:

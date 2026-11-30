@@ -169840,10 +169840,10 @@ swe: som bergström med fritt rinnande vatten
 bul: като планински поток със свободно течаща вода
 key: 1 running_4_A 01243464-a
 
-abs+ PhrUtt NoPConj (UttNP (AdvNP (DetCN (DetQuant IndefArt NumPl) (UseN hovel_N)) (PrepNP without_Prep (MassNP (AdjCN (PositA running_4_A) (UseN water_4_N)))))) NoVoc
+abs: PhrUtt NoPConj (UttNP (AdvNP (DetCN (DetQuant IndefArt NumPl) (UseN hovel_N)) (PrepNP without_Prep (MassNP (AdjCN (PositA running_4_A) (UseN water_4_N)))))) NoVoc
 eng: hovels without running water
 swe: rucklar utan rinnande vatten
-bul: бордеи без течащ водоем
+bul: бордеи без течаща вода
 key: 1 running_4_A 01243464-a
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (GenModNP NumPl (DetCN (DetQuant DefArt NumSg) (UseN team_1_N)) (AdjCN (PositA running_5_A) (UseN play_1_N))) (AdvVP (AdvVP (UseV work_1_V) better_1_Adv) (SubjS than_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant (PossPron it_Pron) NumSg) (UseN pass_7_N)) (UseV play_1_V)))))))) NoVoc
@@ -210772,10 +210772,10 @@ swe: en fläckfri hy
 bul: безупречен тен
 key: 1 unblemished_A 00247880-a
 
-abs+ PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (AdvAP (PositA unblessed_A) (PrepNP with_Prep (ConjNP or_Conj (BaseNP (MassNP (UseN electricity_2_N)) (MassNP (AdjCN (PositA running_4_A) (UseN water_4_N))))))) (UseN hovel_N)))) NoVoc
+abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (AdvAP (PositA unblessed_A) (PrepNP with_Prep (ConjNP or_Conj (BaseNP (MassNP (UseN electricity_2_N)) (MassNP (AdjCN (PositA running_4_A) (UseN water_4_N))))))) (UseN hovel_N)))) NoVoc
 eng: a hovel unblessed with electricity or running water
 swe: en ruckel lottlös med elektricitet eller rinnande vatten
-bul: бордей лишен с електричество или с течащ водоем
+bul: бордей лишен с електричество или с течаща вода
 key: 1 unblessed_A 00674948-a
 
 abs+ PhrUtt NoPConj (UttVPS he_Pron (ConjVPS and_Conj (BaseVPS (MkVPS (TTAnt TPastSimple ASimul) PPos (ComplSlash (SlashV2a stand_10_V2) (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (PositA unblinking_A))))) (MkVPS (TTAnt TPastSimple ASimul) PPos (ComplSlash (SlashV2a accept_7_V2) (DetCN (DetQuant IndefArt NumSg) (PossNP (UseN sentence_3_N) (DetCN (DetQuant IndefArt NumSg) (UseN year_1_N))))))))) NoVoc
@@ -224650,16 +224650,16 @@ swe: de höll på att sitta på vattnets kant
 bul: те седяха по ръба на водата
 key: 1 water_2_N 09248053-n vattensamling vattenpassage vatten vattenmassa vattenförekomst stillastående vatten inflikat vatten
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN town_2_N)) (AdvVP (UseV debate_4_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (PossNP (UseN purification_1_N) (DetCN (DetQuant DefArt NumSg) (UseN water_supply_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN town_2_N)) (ComplSlash (SlashV2a debate_4_V2) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN purification_1_N) (DetCN (DetQuant DefArt NumSg) (UseN water_supply_N)))))))) NoVoc
 eng: the town debated the purification of the water supply
 swe: staden debatterade reningen av vattenförsörjningen
 bul: градът дискутира пречистването на водоснабдяването
 key: 1 water_supply_N 04569944-n
 
-abs+ PhrUtt NoPConj (UttS (AdvS first_1_Adv (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (ComplVV have_5_VV ASimul PPos (ComplSlash (SlashV2a cut_off_4_V2) (DetCN (DetQuant DefArt NumSg) (UseN water_4_N)))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (AdvS first_1_Adv (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (ComplVV have_5_VV ASimul PPos (ComplSlash (SlashV2a cut_off_4_V2) (DetCN (DetQuant DefArt NumSg) (UseN water_4_N)))))))) NoVoc
 eng: first you have to cut off the water
 swe: först bör du avbryta vattnet
-bul: първо ти трябва да прекъснеш водоема
+bul: първо ти трябва да прекъснеш водата
 key: 1 water_4_N 04569944-n
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN child_1_N)) (ComplVV have_5_VV ASimul PPos (ComplSlash (SlashV2a make_16_V2) (MassNP (UseN water_5_N))))))) NoVoc

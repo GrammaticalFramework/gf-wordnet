@@ -44398,7 +44398,7 @@ swe: länet har en befolkning av de 12345 människorna
 bul: окръгът има население на 12 345мата души
 key: 1 county_1_N 08563758-n /0@{Agent:10,Verb:18,Theme:19}
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN county_2_N)) (ComplVV plan_VV ASimul PPos (AdvVP (UseV build_7_V) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA new_1_A) (UseN road_1_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN county_2_N)) (ComplVV plan_VV ASimul PPos (ComplSlash (SlashV2a build_1_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA new_1_A) (UseN road_1_N)))))))) NoVoc
 eng: the county plans to build a new road
 swe: länet planerar att bygga en ny väg
 bul: окръгът планира да построи нов път
@@ -54202,7 +54202,7 @@ swe: slå ett telefonnummer
 bul: набери телефонен номер
 key: 1 dial_2_V2 00678054-v /0@{Verb:8,Theme:9}
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumPl) (UseN immigrantMasc_N)) (AdvVP (UseV speak_3_V) (TimeNP (DetCN (DetQuant IndefArt NumSg) (PossNP (AdjCN (PositA odd_4_A) (UseN dialect_N)) (MassNP (UseN english_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumPl) (UseN immigrantMasc_N)) (ComplSlash (SlashV2a speak_3_V2) (DetCN (DetQuant IndefArt NumSg) (PossNP (AdjCN (PositA odd_4_A) (UseN dialect_N)) (MassNP (UseN english_N)))))))) NoVoc
 eng: the immigrants spoke an odd dialect of English
 swe: invandrarna talade en märklig dialekt av engelska
 bul: имигрантите говориха странен диалект на английски
@@ -70186,7 +70186,7 @@ swe: en express last
 bul: експресна пратка
 key: 1 express_2_A 00980890-a експресен
 
-abs: PhrUtt NoPConj (UttImpSg PPos (AdvImp please_Adv (ImpVP (AdvVP (AdvVP (UseV send_4_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN letter_1_N)))) express_Adv)))) NoVoc
+abs: PhrUtt NoPConj (UttImpSg PPos (AdvImp please_Adv (ImpVP (AdvVP (ComplSlash (SlashV2a send_4_V2) (DetCN (DetQuant DefArt NumSg) (UseN letter_1_N))) express_Adv)))) NoVoc
 eng: please send the letter express
 swe: vänligen skicka brevet med express
 bul: моля изпрати писмото експресно
@@ -71506,7 +71506,7 @@ swe: de ansiktslösa anklagarna av polisstaten
 bul: безличните обвинители на полицейската държава
 key: 1 faceless_A 00238075-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (UseV study_4_V) (TimeNP (DetCN every_Det (PossNP (UseN facet_1_N) (DetCN (DetQuant DefArt NumSg) (UseN question_2_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a study_1_V2) (DetCN every_Det (PossNP (UseN facet_1_N) (DetCN (DetQuant DefArt NumSg) (UseN question_2_N)))))))) NoVoc
 eng: he studied every facet of the question
 swe: han studerade varje aspekt av frågan
 bul: той изучи всяка страна на въпроса
@@ -71872,7 +71872,7 @@ swe: hans misslyckande kursen ledde till hans diskvalificering
 bul: неговото проваляне курсът доведе до неговата дисквалификация
 key: 1 failing_2_N 00067721-n
 
-abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant (PossPron he_Pron) NumSg) (SentCN (UseN failure_1_N) (EmbedVP ASimul PPos he_Pron (AdvVP (UseV pass_14_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN test_3_N)))))))) NoVoc
+abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant (PossPron he_Pron) NumSg) (SentCN (UseN failure_1_N) (EmbedVP ASimul PPos he_Pron (ComplSlash (SlashV2a pass_14_V2) (DetCN (DetQuant DefArt NumSg) (UseN test_3_N))))))) NoVoc
 eng: his failure to pass the test
 swe: hans misslyckande att passera testet
 bul: неговият провал да премине теста
@@ -81016,7 +81016,7 @@ swe: en bodybuildingsfantast
 bul: културистичен маниак
 key: 1 freakMasc_2_N 09788499-n
 
-abs: PhrUtt NoPConj (UttS (ExtAdvS (SubjS when_Subj (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (UseV see_2_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN accident_1_N))))))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (UseV freak_out_V))))) NoVoc
+abs: PhrUtt NoPConj (UttS (ExtAdvS (SubjS when_Subj (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a see_2_V2) (DetCN (DetQuant DefArt NumSg) (UseN accident_1_N)))))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (UseV freak_out_V))))) NoVoc
 eng: When he saw the accident, he freaked out
 swe: när han såg olyckan, flippade han ur
 bul: когато той видя инцидента, той изпадна в паника
@@ -115372,7 +115372,7 @@ swe: "hennes röst var snabb, men ändå föll de sista orden lingeringly" -Ross
 bul: - гласът й беше бърз, но последните думи съвсем продължително паднаха - Росети
 key: 1 lingeringly_Adv 00393893-r
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron they_Pron) (AdvVP (UseV speak_3_V) (TimeNP (DetCN (DetQuant (PossPron we_Pron) NumSg) (UseN lingo_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron they_Pron) (ComplSlash (SlashV2a speak_3_V2) (DetCN (DetQuant (PossPron we_Pron) NumSg) (UseN lingo_N)))))) NoVoc
 eng: they don't speak our lingo
 swe: de talar inte vår jargong
 bul: те не говорят нашия жаргон
@@ -125242,7 +125242,7 @@ swe: bara en förvirrad killing
 bul: само объркано хлапе
 key: 1 mixed_up_A 01770645-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (UseV drink_2_V) (TimeNP (DetCN (DetQuant IndefArt NumSg) (PossNP (UseN mixture_2_N) (MassNP (ConjCN and_Conj (BaseCN (UseN beer_N) (UseN lemonade_N))))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a drink_1_V2) (DetCN (DetQuant IndefArt NumSg) (PossNP (UseN mixture_2_N) (MassNP (ConjCN and_Conj (BaseCN (UseN beer_N) (UseN lemonade_N)))))))))) NoVoc
 eng: he drank a mixture of beer and lemonade
 swe: han drack en blandning av öl och lemonad
 bul: той пи смес на бира и лимонада
@@ -134908,7 +134908,7 @@ swe: få en last på
 bul: докарай доза включен
 key: 1 on_3_Adv 00069872-r
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron they_Pron) (AdvVP (AdvVP (UseV visit_1_V) (TimeNP (UseLN new_york_1_LN))) on_occasion_Adv)))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron they_Pron) (AdvVP (ComplSlash (SlashV2a visit_1_V2) (UseLN new_york_1_LN)) on_occasion_Adv)))) NoVoc
 eng: they visit New York on occasion
 swe: de besöker New York då och då
 bul: те посещават Ню Йорк понякога
@@ -140068,7 +140068,7 @@ swe: hans bena var just i mitten
 bul: неговият път беше точно в средата
 key: 1 part_10_N 05263841-n
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplVV try_VV ASimul PPos (AdvVP (UseV sing_2_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA tenor_2_A) (UseN part_11_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplVV try_VV ASimul PPos (ComplSlash (SlashV2a sing_1_V2) (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA tenor_2_A) (UseN part_11_N)))))))) NoVoc
 eng: he tried to sing the tenor part
 swe: han försökte att sjunga den tenora stämman
 bul: той се опита да изпее теноровата партия
@@ -149398,7 +149398,7 @@ swe: företrädesberättigad behandling för seniora medlemmar av firman
 bul: с предимствоо третиране за старши членове на фирмата
 key: 1 precedential_A 02107656-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (UseV believe_4_V) (TimeNP (PredetNP all_1_Predet (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA christian_1_A) (UseN precept_2_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a believe_1_V2) (PredetNP all_1_Predet (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA christian_1_A) (UseN precept_2_N)))))))) NoVoc
 eng: he believed all the Christian precepts
 swe: han trodde alla de kristna levnadsreglarna
 bul: той вярва всичките християнските повели
@@ -157666,7 +157666,7 @@ swe: en viltväxande tillväxt av ogräs
 bul: буйна растителност на бурени
 key: 1 rampant_3_A 00016043-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron they_Pron) (AdvVP (UseV storm_5_V) (TimeNP (DetCN (DetQuant DefArt NumPl) (PossNP (UseN rampart_N) (DetCN (DetQuant DefArt NumSg) (UseN city_1_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron they_Pron) (ComplSlash (SlashV2a storm_5_V2) (DetCN (DetQuant DefArt NumPl) (PossNP (UseN rampart_N) (DetCN (DetQuant DefArt NumSg) (UseN city_1_N)))))))) NoVoc
 eng: they stormed the ramparts of the city
 swe: de stormade vallarna av staden
 bul: те щурмуваха валовете на града
@@ -158704,7 +158704,7 @@ swe: våra reklamer når miljoner
 bul: нашите реклами се свързват с милиони
 key: 1 reach_4_V2 00745330-v ta kontakt med nå fram kontakta gå fram falla på plats
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN sunlight_N)) (AdvVP (UseV reach_6_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN wall_1_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN sunlight_N)) (ComplSlash (SlashV2a reach_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN wall_1_N)))))) NoVoc
 eng: The sunlight reached the wall
 swe: solljuset nådde väggen
 bul: слънчевата светлина достигна стената
@@ -167872,7 +167872,7 @@ swe: kaptenen sattes i drift av sin skurkaktiga besättning
 bul: капитанът беше пуснат от своя безскрупулен екипаж
 key: 1 roguish_2_A 01227614-a
 
-abs: PhrUtt NoPConj (UttImpSg PPos (ImpVP (AdvVP (UseV play_17_V) (TimeNP (DetCN (DetQuant (PossPron it_Pron) NumSg) (UseN role_1_N)))))) NoVoc
+abs: PhrUtt NoPConj (UttImpSg PPos (ImpVP (ComplSlash (SlashV2a play_17_V2) (DetCN (DetQuant (PossPron it_Pron) NumSg) (UseN role_1_N))))) NoVoc
 eng: play its role
 swe: spela dess roll
 bul: играй неговата роля
@@ -168772,7 +168772,7 @@ swe: rundarmad bowling
 bul: с кръгово движение на ръкатао хвърляне
 key: 1 round_arm_A 02480427-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (AdvVP (UseV hit_1_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN ball_1_N)))) round_arm_Adv)))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (ComplSlash (SlashV2a hit_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN ball_1_N))) round_arm_Adv)))) NoVoc
 eng: he hit the ball round-arm
 swe: han slog bollen med vågrät armrörelse
 bul: той удари топката с хоризонтален замах
@@ -172306,7 +172306,7 @@ swe: han försökte att skylla offret men hans framgång på den där grunden va
 bul: той се опита да обвини жертвата но неговият успех по онова основание беше съмнителен
 key: 1 score_5_N 09202279-n
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PNeg (PredVP (UsePron he_Pron) (AdvVP (UseV know_1_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN score_6_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PNeg (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a know_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN score_6_N)))))) NoVoc
 eng: he didn't know the score
 swe: han visste inte sakens rätta sammanhangen
 bul: той не знаеше положението
@@ -196978,7 +196978,7 @@ swe: han mönstrade på sina nya klasskompisar
 bul: той се огледа в своите нови съученици
 key: 1 survey_2_V2 02154758-v
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (AdvVP (UseV study_4_V) (TimeNP (MassNP (UseN surveying_N)))) (PrepNP at_1_Prep (MassNP (UseN college_2_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (ComplSlash (SlashV2a study_5_V2) (MassNP (UseN surveying_N))) (PrepNP at_1_Prep (MassNP (UseN college_2_N))))))) NoVoc
 eng: he studied surveying at college
 swe: han studerade lantmäteri vid college
 bul: той изучи геодезия на колеж
@@ -205234,7 +205234,7 @@ swe: på det översta steget
 bul: на най-горното стъпало
 key: 1 topmost_A 02449665-a
 
-abs: PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (AdvVP (UseV play_1_V) (TimeNP (MassNP (AdjCN (PositA topnotch_1_A) (UseN tennis_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (ComplSlash (SlashV2a play_1_V2) (MassNP (AdjCN (PositA topnotch_1_A) (UseN tennis_N)))))) NoVoc
 eng: played top-notch tennis
 swe: spelade förstklassig tennis
 bul: игра първокласен тенис
@@ -208480,7 +208480,7 @@ swe: pålitliga offentliga tjänare
 bul: надеждни обществени слуги
 key: 1 trustworthy_2_A 02004848-a
 
-abs: PhrUtt NoPConj (UttS (AdvS at_last_Adv (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (UseV know_1_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN truth_1_N)))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (AdvS at_last_Adv (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a know_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN truth_1_N))))))) NoVoc
 eng: at last he knew the truth
 swe: äntligen visste han sanningen
 bul: най-сетне той знаеше истината
@@ -220030,7 +220030,7 @@ swe: dammsug mattorna
 bul: почиствай с прахосмукачка килимите
 key: 1 vacuum_V2 01247417-v wipe_instr-10.4.2/540@{Verb:8,Theme:9}
 
-abs: PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (AdvVP (UseV lead_9_V) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA vagabond_1_A) (UseN life_1_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (ComplSlash (SlashV2a lead_9_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA vagabond_1_A) (UseN life_1_N)))))) NoVoc
 eng: led a vagabond life
 swe: ledde ett kringflackande liv
 bul: води скитнически живот
@@ -220066,7 +220066,7 @@ swe: vagila akvatiska djur
 bul: подвижни водни животни
 key: 1 vagile_A 00161409-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN vagina_N)) (AdvVP (AdvVP (UseV receive_7_V) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN penis_N)))) (PrepNP during_Prep (MassNP (UseN coitus_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN vagina_N)) (AdvVP (ComplSlash (SlashV2a receive_7_V2) (DetCN (DetQuant DefArt NumSg) (UseN penis_N))) (PrepNP during_Prep (MassNP (UseN coitus_N))))))) NoVoc
 eng: the vagina receives the penis during coitus
 swe: vaginan tar emot penisen under samlag
 bul: вагината посреща пениса по време на съвъкупление
@@ -244924,7 +244924,7 @@ frm: PredVP Agent (ComplSlash (SlashV2a Verb) Theme)
 sem: motion(during(E),Theme), location(start(E),Theme,?Destination), location(end(E),Theme,?Destination), cause(Agent,E)
 key: spray-9.7/1196 overload_3_V2 baste_1_V2 brush_6_V2 drizzle_2_V2 hang_2_V2 hang_up_2_V2 hang_12_V2 hang_14_V2 plaster_1_V2 plaster_2_V2 plaster_3_V2 plaster_4_V2 plaster_5_V2 plaster_6_V2 pump_2_V2 pump_4_V2 pump_5_V2 rub_1_V2 scatter_3_V2 scatter_4_V2 scatter_6_V2 sew_1_V2 shower_1_V2 shower_2_V2 shower_5_V2 smear_2_V2 smear_3_V2 smudge_V2 sow_1_V2 sow_3_V2 spatter_1_V2 spatter_3_V2 splash_3_V2 splash_6_V2 spray_1_V2 spray_2_V2 spread_9_V2 spread_10_V2 sprinkle_1_V2 sprinkle_4_V2 squirt_1_V2 stick_12_V2 strew_1_V2 strew_2_V2 string_1_V2 swab_1_V2 swab_2_V2 wrap_1_V2 wrap_2_V2 wrap_3_V2 cram_1_V2 cram_2_V2 crowd_1_V2 crowd_2_V2 jam_1_V2 jam_6_V2 jampack_V2 jam_7_V2 pack_1_V2 pack_2_V2 pack_3_V2 pack_7_V2 pile_1_V2 drape_1_V2 drape_2_V2 drape_4_V2 load_1_V2 load_4_V2 dab_1_V2 daub_1_V2 daub_2_V2 daub_3_V2 dust_3_V2 heap_2_V2 heap_3_V2 plant_1_V2 plant_2_V2 seed_7_V seed_7_V2 stack_1_V2 stack_2_V2 stock_6_V2 stuff_1_V2 stuff_2_V2 stuff_6_V2 stuff_7_V2 overcharge_2_V2 surcharge_6_V2 poultice_V2 disperse_1_V2 dust_4_V2 spread_7_V2 run_up_3_V2 lavish_V2 blur_4_V2 inseminate_1_V2 splosh_4_V2 eject_4_V2 force_out_6_V2 squeeze_out_6_V2 straw_2_V2 draw_27_V2 thread_5_V2 swob_1_V2 swob_2_V2 enfold_V2 envelop_V2 enwrap_V2 wad_2_V2 pile_2_V2 throng_V2 block_10_V2 close_up_2_V2 impede_2_V2 obstruct_2_V2 bundle_3_V2 compact_2_V2 lade_2_V2 engraft_2_V2 imbed_V2 squeeze_6_V2 implant_1_V2
 
-abs: PhrUttMark NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (GivenName jessica_GN) (AdvVP (UseV squirt_2_V) (TimeNP (MassNP (UseN water_1_N))))))) NoVoc FullStop
+abs: PhrUttMark NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (GivenName jessica_GN) (ComplSlash (SlashV2a squirt_1_V2) (MassNP (UseN water_1_N)))))) NoVoc FullStop
 eng: Jessica squirted water.
 swe: Jessica sprutade vatten.
 bul: Джесика пръсна вода.
@@ -244957,7 +244957,7 @@ frm: PredVP Agent (AdvVP (ComplSlash (SlashV2a Verb) Theme) (PrepNP at_2_Prep De
 sem: motion(during(E),Theme), location(start(E),Theme,Destination), cause(Agent,E)
 key: spray-9.7-1/1199 baste_1_V2 brush_6_V2 drizzle_2_V2 hang_2_V2 hang_up_2_V2 hang_12_V2 hang_14_V2 plaster_1_V2 plaster_2_V2 plaster_3_V2 plaster_4_V2 plaster_5_V2 plaster_6_V2 pump_2_V2 pump_4_V2 pump_5_V2 rub_1_V2 scatter_3_V2 scatter_4_V2 scatter_6_V2 sew_1_V2 shower_1_V2 shower_2_V2 shower_5_V2 smear_3_V2 smear_2_V2 smudge_V2 sow_1_V2 sow_3_V2 spatter_1_V2 spatter_3_V2 splash_3_V2 splash_6_V2 spray_1_V2 spray_2_V2 spread_9_V2 spread_10_V2 sprinkle_1_V2 sprinkle_4_V2 squirt_1_V2 stick_12_V2 strew_1_V2 strew_2_V2 string_1_V2 swab_1_V2 swab_2_V2 wrap_1_V2 wrap_2_V2 wrap_3_V2 cram_1_V2 cram_2_V2 crowd_1_V2 crowd_2_V2 jam_1_V2 jam_6_V2 jampack_V2 jam_7_V2 pack_1_V2 pack_2_V2 pack_3_V2 pack_7_V2 pile_1_V2 poultice_V2 disperse_1_V2 dust_4_V2 spread_7_V2 run_up_3_V2 lavish_V2 blur_4_V2 inseminate_1_V2 splosh_4_V2 eject_4_V2 force_out_6_V2 squeeze_out_6_V2 straw_2_V2 draw_27_V2 thread_5_V2 swob_1_V2 swob_2_V2 enfold_V2 envelop_V2 enwrap_V2 wad_2_V2 pile_2_V2 throng_V2 block_10_V2 close_up_2_V2 impede_2_V2 obstruct_2_V2 bundle_3_V2 compact_2_V2
 
-abs: PhrUttMark NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (GivenName jessica_GN) (AdvVP (AdvVP (UseV squirt_2_V) (TimeNP (MassNP (UseN water_1_N)))) (PrepNP at_7_Prep (UsePron i_Pron)))))) NoVoc FullStop
+abs: PhrUttMark NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (GivenName jessica_GN) (AdvVP (ComplSlash (SlashV2a squirt_1_V2) (MassNP (UseN water_1_N))) (PrepNP at_7_Prep (UsePron i_Pron)))))) NoVoc FullStop
 eng: Jessica squirted water at me.
 swe: Jessica sprutade vatten mot mig.
 bul: Джесика пръсна вода по мен.

@@ -73210,7 +73210,7 @@ swe: en [far_1_A] resa
 bul: [far_1_A] пътуване
 key: 1 far_1_A 00444378-a отдалечен далечен
 
-abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (PossNP (AdjCN (PositA far_1_A) (UseN side_2_N)) (DetCN (DetQuant DefArt NumSg) (UseN road_1_N))))) NoVoc
+abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (PossNP (AdjCN (PositA far_1_A) (UseN side_2_N)) (DetCN (DetQuant DefArt NumSg) (UseN road_1_N))))) NoVoc
 eng: the far side of the road
 swe: den [far_1_A] sidan av vägen
 bul: [far_1_A] страна на пътя

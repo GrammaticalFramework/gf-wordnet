@@ -104980,7 +104980,7 @@ swe: undersökningsintensiv
 bul: интензивен от изследване
 key: 1 intensive_1_A 01516027-a
 
-abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (CompoundAP labour_1_N intensive_1_A) (UseN industry_1_N)))) NoVoc
+abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (CompoundAP labour_1_N intensive_1_A) (UseN industry_1_N)))) NoVoc
 eng: a labor-intensive industry
 swe: en arbetarklassintensiv industri
 bul: индустрия интензивна от работническа класа

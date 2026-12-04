@@ -193564,7 +193564,7 @@ swe: en stump en penna
 bul: парченце от молив
 key: 1 stub_2_N 09397558-n
 
-abs* PhrUtt NoPConj (UttImpSg PPos (ImpVP (AdvVP (ReflVPSlash (SlashV2a stub_out_V2) (ReflPoss NumSg (UseN cigarette_1_N))) now_3_Adv))) NoVoc
+abs: PhrUtt NoPConj (UttImpSg PPos (ImpVP (AdvVP (ReflVPSlash (SlashV2a stub_out_V2) (ReflPoss NumSg (UseN cigarette_1_N))) now_3_Adv))) NoVoc
 eng: stub out your cigarette now
 swe: fimpa din cigarett nu
 bul: угасявай чрез смачкване своята цигара сега
@@ -228892,7 +228892,7 @@ swe: hon led värst av det hela
 bul: тя страда най-лошо от изцялото
 key: 1 worst_Adv 00017703-r
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumPl) (UseN school_7_N)) (AdvVP (UseComp (CompNP (DetCN (DetQuantOrd DefArt NumSg (OrdSuperl bad_1_A)) (UseN hit_1_N)))) (PrepNP by_1_Prep (DetCN (DetQuant IndefArt NumPl) (UseN (CompoundN (CompoundN government_1_N spending_1_N) cut_1_N)))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumPl) (UseN school_7_N)) (AdvVP (UseComp (CompNP (DetCN (DetQuantOrd DefArt NumSg (OrdSuperl bad_1_A)) (UseN hit_1_N)))) (PrepNP by_1_Prep (DetCN (DetQuant IndefArt NumPl) (UseN (CompoundN (CompoundN government_1_N spending_1_N) cut_1_N)))))))) NoVoc
 eng: schools were the worst hit by government spending cuts
 swe: stim var den sämsta slån genom regeringsutgiftsandlar
 bul: пасажи бяха най-лошото попадение чрез дялове на правителствения разход

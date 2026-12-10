@@ -71756,8 +71756,8 @@ lin peddlerMasc_1_N = mkN "Ceļojošs tirgotājs" ; --guessed
 lin peddlerFem_1_N = mkN "ceļojošs tirgotājs" ; --guessed
 lin peddlerMasc_2_N = mkN "Narkotiku tirgotājs" ; --guessed
 lin peddlerFem_2_N = mkN "Narkotirgotājs" ; --guessed
-lin pederast_1_N = mkN "Pederasts" ; --guessed
-lin pederastic_1_A = {s = \\_ => "pederastisks"} ; --guessed
+lin pederast_1_N = mkN "pederasts" ;
+lin pederastic_1_A = {s = \\_ => "pederastisks"} ;
 lin pederasty_N = mkN "pederastija" feminine D4 ; --guessed
 lin pedersöre_LN = mkLN "Pedersere" ; --guessed
 lin pedestal_1_N = mkN "pjedestāls" masculine D1 ; --guessed

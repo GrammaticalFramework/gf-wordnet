@@ -96088,7 +96088,7 @@ lin stare_2_V = mkRVAcc (regV "uitaînochi") ; --unchecked
 lin stare_down_V2 = dirV2 (let v = mkV "intimida" in v ** {s = \\f => "" ++ v.s ! f ++ "din priviri"}) ; --guessed
 lin starerMasc_N = mkN "holbător" ; --guessed
 lin starerFem_N = mkN "holbator" ; --guessed
-lin starets_N = mkN "stareț" ; --guessed
+lin starets_N = mkN "stareț" ;
 lin starfish_N = mkN "asterie" ; --unchecked
 lin starflower_N = mkN "ceapa ciorii" ; --guessed
 lin stargazerMasc_1_N = mkN "lotofag" ; --unchecked

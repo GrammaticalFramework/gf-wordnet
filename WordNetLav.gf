@@ -96085,7 +96085,7 @@ lin stare_2_V = variants {{s = \\_,_ => "blenzt" ; leftVal = nominative}; {s = \
 lin stare_down_V2 = mkV2 (mkV "noskatīt" third_conjugation) ; --guessed
 lin starerMasc_N = mkN "Blenzējs" ; --guessed
 lin starerFem_N = mkN "Blenzēja" feminine D4 ; --guessed
-lin starets_N = mkN "Starecs" ; --guessed
+lin starets_N = mkN "starecs" ;
 lin starfish_N = mkN "jūras zvaigzne" ;
 lin starflower_N = mkN "Čemuru baltstarīte" ; --guessed
 lin stargazerMasc_1_N = mkN "Sapņotājs" ; --guessed

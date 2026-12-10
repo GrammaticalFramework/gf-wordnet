@@ -55019,7 +55019,7 @@ lin lag_3_V2 = {s = \\_,_ => "mest" ; leftVal = nominative ; rightVal = acc_Prep
 lin lag_4_V2 = mkV2 (mkV "izolēt" second_conjugation) ; --guessed
 lin lagan_1_N = mkN "Lagans" ; --guessed
 lin lager_1_N = mkN "Vāgenburga" ; --guessed
-lin lager_2_N = mkN "Lāgeris" ; --guessed
+lin lager_2_N = mkN "lāgeris" ;
 lin lagerphone_N = mkN "Lagerfons" ; --guessed
 lin laggardMasc_1_N = mkN "atpalicējs" ; --guessed
 lin laggardFem_1_N = mkN "atpalicēja" feminine D4 ; --guessed

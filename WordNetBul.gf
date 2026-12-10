@@ -110689,7 +110689,7 @@ lin vireo_N = mkN007 "виреон" ; --guessed
 lin virga_N = mkN041 "вирга" ; --guessed
 lin virgin_1_A = mkA076 "девствен" ;
 lin virgin_2_A = variants {mkA076 "девствен"; mkA076 "непокътнат"; mkA079 "самороден"; mkA076 "целомъдрен"} ;
-lin virginMasc_1_N = (mkN041 "девственица") ** {g = AMasc Human} ;
+lin virginMasc_1_N = mkN014a "девственик" ;
 lin virginFem_1_N = mkN041 "девственица" ;
 lin virgin_2_N = mkN041 "дева" ;
 lin virgin_PN = mkPN "Дева" Masc ;

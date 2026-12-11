@@ -47366,7 +47366,7 @@ lin homecoming_2_N = mkN071 "прибиране" ;
 lin homefolk_N = mkN065 "домашни" ; --guessed
 lin homegirl_N = (compoundN (mkN041 "членка") "на банда") ; --guessed
 lin homeland_N = mkN041 "родина" ;
-lin homeless_1_A = {s=\\_=>"без гражданство"; adv="без гражданство"; isPre=False} ; --guessed
+lin homeless_1_A = {s=\\_=>"без гражданство"; adv="без гражданство"; isPre=False} ;
 lin homeless_2_A = mkA079 "бездомен" ;
 lin homelessMasc_1_N = dualN (mkN014a "бездомник") (mkA079 "бездомен") ;
 lin homelessFem_1_N = dualN (mkN041 "бездомница") (mkA079 "бездомен") ;

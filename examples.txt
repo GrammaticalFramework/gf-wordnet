@@ -166870,7 +166870,7 @@ swe: höger central åker
 bul: дясно централно поле
 key: 1 right_1_A 02039393-a
 
-abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA right_hand_1_A) (UseN turn_1_N)))) NoVoc
+abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA right_hand_1_A) (UseN turn_1_N)))) NoVoc
 eng: a right-hand turn
 swe: en högra hand vändning
 bul: дясна ръен завой

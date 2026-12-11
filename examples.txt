@@ -79456,7 +79456,7 @@ swe: de håller på att komma säkert
 bul: те идват със сигурност
 key: 1 for_sure_Adv 00145758-r /0@{Agent:10,Verb:15}
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron they_Pron) (ComplVS think_VS (UseCl (TTAnt TPastSimple AAnter) PPos (PredVP (UsePron he_Pron) (AdvVP (AdvVP (PassVPSlash (SlashV2a kill_1_V2)) sure_Adv) (PositAdvAdj enough_A)))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron they_Pron) (ComplVS think_VS (UseCl (TTAnt TPastSimple AAnter) PPos (PredVP (UsePron he_Pron) (AdvVP (AdvVP (PassVPSlash (SlashV2a kill_1_V2)) sure_Adv) (PositAdvAdj enough_A)))))))) NoVoc
 eng: they thought he had been killed sure enough
 swe: de ansedde att han hade dödats [sure_Adv] [enough_A]
 bul: те мислиха, че той беше бил убит [sure_Adv] [enough_A]

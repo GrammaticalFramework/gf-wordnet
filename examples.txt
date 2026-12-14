@@ -58288,7 +58288,7 @@ swe: jag kände så dålig gick jag att se min läkare
 bul: аз чувствах, че толкова лошо аз отидох да отида при своя доктор
 key: 1 doctorMasc_1_N 10040615-n лекар доктор överläkare läkare doktor cheföverläkare chefsöverläkare avdelningsläkare
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (AdvNP (DetCN (DetQuant DefArt NumPl) (PossNP (UseN doctor_2_N) (DetCN (DetQuant DefArt NumSg) (UseN church_1_N)))) greatly_Adv) (AdvVP (AdvVP (ComplSlash (SlashV2a influence_1_V2) (MassNP (AdjCN (PositA christian_1_A) (UseN thought_1_N)))) down_1_Adv) (PrepNP to_1_Prep (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA late_1_A) (AdjCN (PositA middle_1_A) (UseN age_1_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (AdvNP (DetCN (DetQuant DefArt NumPl) (PossNP (UseN doctor_2_N) (DetCN (DetQuant DefArt NumSg) (UseN church_1_N)))) greatly_Adv) (AdvVP (AdvVP (ComplSlash (SlashV2a influence_1_V2) (MassNP (AdjCN (PositA christian_1_A) (UseN thought_1_N)))) down_1_Adv) (PrepNP to_1_Prep (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA late_1_A) (AdjCN (PositA middle_1_A) (UseN age_1_N))))))))) NoVoc
 eng: the Doctors of the Church greatly influenced Christian thought down to the late Middle Ages
 swe: doktorerna av kyrkan mycket påverkade kristen tanke ner till de sena mellersta åldrarna
 bul: докторите на църквата много повлияха на християнска мисъл долу до късните средни възрасти

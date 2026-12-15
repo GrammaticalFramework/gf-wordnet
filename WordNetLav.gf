@@ -6101,7 +6101,7 @@ lin astern_3_Adv = mkAdv "aizmugurē" ; --guessed
 lin asternal_A = {s = \\_ => "asternāls"} ; --guessed
 lin asteroid_A = {s = \\_ => "zvaigznes veida"} ; --guessed
 lin asteroid_N = mkN "asteroīds" masculine D1 ;
-lin asteroidal_A = {s = \\_ => "asteroīdu"} ; --guessed
+lin asteroidal_A = {s = \\_ => "asteroīdu"} ;
 lin asthenia_1_N = mkN "astēnija" feminine D4 ; --guessed
 lin asthenic_1_A = {s = \\_ => "Astēnisks"} ; --guessed
 lin asthenic_2_A = {s = \\_ => "astēnisks"} ; --guessed
@@ -61691,7 +61691,7 @@ lin meteoric_1_A = mkA "meteoroloģisks" ; --guessed
 lin meteoric_2_A = mkA "meteoru" ;
 lin meteoric_3_A = {s = \\_ => "meteora-"} ; --guessed
 lin meteorite_N = mkN "meteorīts" masculine D1 ;
-lin meteoritic_1_A = {s = \\_ => "meteorītisks"} ; --guessed
+lin meteoritic_1_A = {s = \\_ => "meteorītisks"} ;
 lin meteoroid_N = mkN "meteoroīds" masculine D1 ;
 lin meteorologic_A = mkA "meteoroloģisks" ; --guessed
 lin meteorological_A = mkA "meteoroloģisks" ;

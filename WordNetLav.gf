@@ -17678,7 +17678,7 @@ lin choler_1_N = variants {mkN "Aizkaitināmība"; mkN "Žults"} ; --guessed
 lin choler_2_N = mkN "dusmas" feminine D4 ;
 lin choler_3_N = mkN "Žults" ; --guessed
 lin cholera_N = mkN "holera" feminine D4 ;
-lin choleraic_A = {s = \\_ => "holeras"} ; --guessed
+lin choleraic_A = {s = \\_ => "holeras"} ;
 lin choleric_1_A = {s = \\_ => "aizsvilstīgs"} ; --guessed
 lin choleric_2_A = {s = \\_ => "aizsvilstas"} ; --guessed
 lin choleric_3_A = variants {{s = \\_ => "holērisks"}; {s = \\_ => "aizkaitināms"}} ; --guessed

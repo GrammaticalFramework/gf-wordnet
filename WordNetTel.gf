@@ -102427,7 +102427,7 @@ lin those_N = mkN "అవి" ; --guessed
 lin though_Adv = mkAdv "అయినా" ; --guessed
 lin though_Prep = mkPrep "అయినప్పటికీ" ; --guessed
 lin though_Subj = {s = "అయినప్పటికీ"} ; --guessed
-lin thought_1_N = mkN "ఆలోచనల" ;
+lin thought_1_N = mkN "ఆలోచ" ;
 lin thought_2_N = mkN "ఆలోచన" ;
 lin thought_3_N = mkN "ఆలోచనావిధానం" ; --guessed
 lin thought_4_N = mkN "అభిప్రాయం" ; --guessed
@@ -113520,7 +113520,7 @@ lin work_4_V = mkV "పనిచేయు" ; --guessed
 lin work_10_V = mkV "గిలగిలలాడు" ; --guessed
 lin work_14_V = mkV "మలచబడు" ; --guessed
 lin work_26_V = mkV "పులిసిపోవు" ; --guessed
-lin work_1_N = mkN "శ్రమ" ;
+lin work_1_N = mkN "పని" ;
 lin work_2_N = mkN "కృతి" ; --guessed
 lin work_3_N = mkN "వృత్తి" ;
 lin work_4_N = mkN "అధ్యయనం" ; --guessed

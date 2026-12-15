@@ -201670,7 +201670,7 @@ swe: att betygsätta artiklar är en otacksam uppgift
 bul: оценяване есета е неблагодарна задача
 key: 1 thankless_2_A 02023359-a
 
-abs* PhrUtt NoPConj (UttS (AdvS (PrepNP thanks_to_Prep (MassNP (AdjCN (PositA hard_1_A) (UseN work_1_N)))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron it_Pron) (UseComp (CompNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA great_1_A) (UseN success_1_N))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (AdvS (PrepNP thanks_to_Prep (MassNP (AdjCN (PositA hard_1_A) (UseN work_1_N)))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron it_Pron) (UseComp (CompNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA great_1_A) (UseN success_1_N))))))))) NoVoc
 eng: thanks to hard work it was a great success
 swe: tack vare svårt arbete var det en stor framgång
 bul: благодарение на трудна работа то беше голям успех

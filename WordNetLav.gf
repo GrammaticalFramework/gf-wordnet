@@ -52240,7 +52240,7 @@ lin iodinated_A = {s = \\_ => "jodēts"} ; --guessed
 lin iodinating_A = {s = \\_ => "jodējošs"} ; --guessed
 lin iodination_N = mkN "Jodēšana" ; --guessed
 lin iodine_1_N = mkN "jods" masculine D1 ;
-lin iodine_2_N = mkN "Joda tinktūra" ; --guessed
+lin iodine_2_N = mkN "jods" ;
 lin iodochlorhydroxyquin_N = mkN "Jodohlorhidroksihīns" ; --guessed
 lin iodocompound_N = mkN "Joda savienojums" ; --guessed
 lin iodoform_1_N = mkN "jodoforms" masculine D1 ;
@@ -103112,7 +103112,7 @@ lin tinamou_N = mkN "Tinamu" ; --guessed
 lin tincture_1_N = mkN "krāsviela" feminine D4 ; --guessed
 lin tincture_2_N = mkN "Pēdas" ; --guessed
 lin tincture_3_N = variants {mkN "Nuance"; mkN "tonis" masculine D2} ; --guessed
-lin tincture_4_N = mkN "tinktūra" feminine D4 ; --guessed
+lin tincture_4_N = mkN "tinktūra" feminine D4 ;
 lin tincture_1_V2 = mkV2 (mkV "caurstrāvot" second_conjugation) ; --guessed
 lin tincture_2_V2 = mkV2 (mkV "iekrāsot" second_conjugation) ; --guessed
 lin tinder_N = variants {mkN "posas"; mkN "iekurs" masculine D1} ; --guessed

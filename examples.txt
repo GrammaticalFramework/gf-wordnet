@@ -168658,7 +168658,7 @@ swe: ungefär $ 3000
 bul: приблизително 3000 долара
 key: 1 roughly_AdN 00007414-r
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (AdvVP (PassVPSlash (SlashV2a push_1_V2)) (PositAdvAdj rough_1_A)) aside_1_Adv)))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (AdvVP (PassVPSlash (SlashV2a push_1_V2)) (PositAdvAdj rough_1_A)) aside_1_Adv)))) NoVoc
 eng: he was pushed roughly aside
 swe: han trycktes strävt avsides
 bul: той беше избутан грапаво настрана

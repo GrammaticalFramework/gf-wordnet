@@ -43432,7 +43432,7 @@ swe: kopiera den där teckningen
 bul: копирай онази рисунка
 key: 1 copy_4_V2 01697776-v transcribe-25.4/820@{Verb:8,Theme:9}
 
-abs* PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestCl (PredVP (UsePron youSg_Pron) (ComplSlash (SlashV2a copyright_V2) (DetCN (DetQuant (PossPron youSg_Pron) NumSg) (UseN manuscript_1_N))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestCl (PredVP (UsePron youSg_Pron) (ComplSlash (SlashV2a copyright_V2) (DetCN (DetQuant (PossPron youSg_Pron) NumSg) (UseN manuscript_1_N))))))) NoVoc QuestMark
 eng: did you copyright your manuscript?
 swe: Upphovsrättsskyddade du ditt manuskript?
 bul: Ти регистрира авторско право ли твоя ръкопис?

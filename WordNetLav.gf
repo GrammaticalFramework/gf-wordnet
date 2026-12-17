@@ -17434,12 +17434,12 @@ lin chimerical_1_A = {s = \\_ => "himērisks"} ; --guessed
 lin chimerical_2_A = {s = \\_ => "Himērisks"} ; --guessed
 lin chimney_1_N = mkN "dūmenis" masculine D2 ;
 lin chimney_2_N = mkN "Lampas stikls" ; --guessed
-lin chimney_sweep_N = mkN "skursteņslaucītājs" masculine D1 ; --guessed
+lin chimney_sweep_N = mkN "skursteņslaucītājs" masculine D1 ;
 lin chimneybreast_N = mkN "Dūmvada izvirzījums" ; --guessed
 lin chimneypiece_N = mkN "Kamīna dzega" ; --guessed
 lin chimneypot_N = mkN "Skursteņa pods" ; --guessed
 lin chimneystack_N = mkN "Skursteņa gals" ; --guessed
-lin chimneysweeper_N = mkN "skursteņslaucītājs" masculine D1 ; --guessed
+lin chimneysweeper_N = mkN "skursteņslaucītājs" masculine D1 ;
 lin chimp_N = mkN "šimpanze" feminine D5 ;
 lin chimpanzee_N = mkN "šimpanze" feminine D5 ;
 lin chin_1_N = mkN "zods" masculine D1 ;

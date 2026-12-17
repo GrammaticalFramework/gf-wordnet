@@ -54942,7 +54942,7 @@ lin lacking_2_A = variants {mkA "nepietiekams"; {s = \\_ => "trūkstošs"}} ; --
 lin lackluster_1_A = {s = \\_ => "Nespodrs"} ; --guessed
 lin lackluster_2_A = mkA "blāvs" ;
 lin laconia_prefecture_LN = mkLN "Lakonijas prefektūra" ; --guessed
-lin laconic_1_A = mkA "lakonisks" ; --guessed
+lin laconic_1_A = mkA "lakonisks" ;
 lin laconicism_N = mkN "lakonisms" masculine D1 ; --guessed
 lin laconism_N = mkN "lakonisms" masculine D1 ; --guessed
 lin lacquer_1_N = mkN "laka" feminine D4 ; --guessed

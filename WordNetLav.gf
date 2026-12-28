@@ -113078,8 +113078,8 @@ lin winter_V = mkV "pārziemot" second_conjugation ;
 lin wintergreen_1_N = mkN "ziemciete" feminine D5 ; --guessed
 lin wintergreen_2_N = mkN "Guiltērija" ; --guessed
 lin wintergreen_3_N = mkN "Gaultērija" ; --guessed
-lin wintery_A = mkA "ziemīgs" ; --guessed
-lin wintry_1_A = variants {mkA "ziemīgs"; {s = \\_ => "ziemas"}} ; --guessed
+lin wintery_A = mkA "ziemīgs" ;
+lin wintry_1_A = variants {mkA "ziemīgs"; {s = \\_ => "ziemas"}} ;
 lin wintry_2_A = mkA "auksts" ; --guessed
 lin winy_1_A = variants {{s = \\_ => "vīna"}; {s = \\_ => "vīnains"}} ; --guessed
 lin wipe_N = mkN "noslaucīšana" ; --guessed

@@ -5618,7 +5618,7 @@ lin aryan_A = mkA "ఆర్య" ; --guessed
 lin arytenoid_1_N = mkN "అరిటినాయిడ్ మృదులాస్థి" ; --guessed
 lin as_CAdv = {s = "అంత" ; p = []} ; --guessed
 lin as_Prep = mkPrep "లాంటి" ; --guessed
-lin as_1_Subj = {s = "-నప్పుడు"} ; --guessed
+lin as_1_Subj =  ;
 lin as_2_Subj = {s = "-నట్లుగా"} ; --guessed
 lin as_for_Prep = mkPrep "...విషయానికి వస్తే" ; --guessed
 lin as_long_as_Subj = {s = "ఉన్నంత వరకు"} ; --guessed

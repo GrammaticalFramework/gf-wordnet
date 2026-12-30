@@ -112866,7 +112866,7 @@ lin white_hot_2_A = {s=\\aform => (mkA076 "нажежен").s ! aform ++ "до �
 lin white_house_LN = mkLN "Белият дом" ;
 lin white_lipped_A = mkA076 "с побелели устни" ; --guessed
 lin white_livered_A = mkA076 "страхлив" ; --guessed
-lin white_out_1_V2 = dirV2 (compoundV (singleV (mkV186 "заличавам")) "с коректор") ; --guessed
+lin white_out_1_V2 = dirV2 (compoundV (singleV (mkV186 "заличавам")) "с коректор") ;
 lin white_out_2_V2 = dirV2 (compoundV (singleV (mkV186 "увеличавам")) "междуредието") ; --guessed
 lin white_out_3_V2 = dirV2 (compoundV (singleV (mkV186 "закривам")) "видимостта") ; --guessed
 lin white_sea_LN = mkLN "Бяло море" ;

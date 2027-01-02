@@ -1,4 +1,4 @@
-gfwordnet = {}
+gfwordnet = {};
 
 (function(){
 	var url = new URL(window.location.href);

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WordNet · Embedding explorer</title>
+<link rel="stylesheet" href="gf-wordnet.css?v=depth2">
+</head>
+<body>
+<main class="universe">
+  <section class="workspace">
+    <div class="canvas-area" id="canvas-area">
+      <canvas id="plot" aria-label="Interactive three-dimensional projection of WordNet functions"></canvas>
+      <div id="loading" class="loading"><div class="spinner"></div><strong id="loading-title">Loading the universe</strong><span id="loading-detail">Fetching WordNet embeddings…</span></div>
+      <div id="node-tooltip" class="node-tooltip" hidden></div>
+      <input id="graph-depth" type="range" min="1" max="200" value="100">
+      <div id="selection" class="selection"><div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search functions…" autocomplete="off"></div><div id="results" class="results"></div><div class="selection-header" hidden><span>SELECTED FUNCTIONS</span><button id="clear-selection" type="button" aria-label="Clear all selections" title="Clear all selections">×</button></div><table id="selected-name" class="selectors"></table><small id="graph-status"></small></div>
+      <div class="canvas-footer"><div class="hint"><span class="mouse-icon">◉</span><span><b>DRAG</b> to rotate <i></i> <b>SCROLL</b> to zoom <i></i> <b>CLICK</b> to add / remove</span></div><button id="reset" title="Reset view">↺ <span>RESET VIEW</span></button></div>
+      <div class="graph-key"><span><i></i> SYNSET</span><span>— MEMBER</span><span>→ POINTER</span></div>
+    </div>
+  </section>
+</main>
+<script src="js/gf-universe.js?v=searchgloss1"></script>
+</body></html>

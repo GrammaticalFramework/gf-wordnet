@@ -3,7 +3,7 @@ concrete ParseExtendHin of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralHin - [num], PunctuationX **
-  open Prelude, CommonHindustani, ResHin, (G=GrammarHin), (E=ExtendHin) in {
+  open (Q = QuestionHin), Prelude, CommonHindustani, ResHin, (G=GrammarHin), (E=ExtendHin) in {
 
 lin PhrUttMark pconj utt voc mark = {s = CAPIT ++ pconj.s ++ utt.s ++ voc.s ++ SOFT_BIND ++ mark.s} ;
 
@@ -79,8 +79,6 @@ lin ComparAdv pol cadv adv comp = {
 lin TimeNP np = {s = \\_ => np.s ! NPC Dir} ;
     AdvAdv first second = {s = \\g => first.s ! g ++ second.s ! g} ;
 
-lin whatSgFem_IP = G.whatSg_IP ** {g = Fem} ;
-    whatSgNeut_IP = G.whatSg_IP ** {g = Masc} ;
 
 lin EmbedVP ant pol pron vp = {
       s = ant.s ++ neg pol ++ infOblique vp pron.a ; fromVP = True
@@ -138,7 +136,12 @@ oper
     vp.obj.s ++ vp.ad ++ vp.comp ! agr ++ vp.cvp ++ (vp.s ! VPInf).fin ;
 
   reciprocalNP : NP = {
-    s = \\_ => "एक-दूसरे" ; a = agrP3 Masc Pl ; lock_NP = <>
+    s = \\_ => "एक-दूसरे" ; a = agrP3 Masc Pl
     } ;
+
+
+lin
+  IdetIPMasc = Q.IdetIP ;
+  IdetIPFem idet = {s = \\c => idet.s ! Fem ! c ; n = idet.n ; g = Fem} ;
 
 }

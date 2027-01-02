@@ -4,7 +4,7 @@ concrete ParseExtendMlt of ParseExtend =
                       PiedPipingQuestSlash, PiedPipingRelSlash,
                       ReflA2RNP,
                       ReflPossPron, ApposNP, CompVP],
- NumeralMlt - [num], PunctuationX ** open Prelude, Maybe, ResMlt, GrammarMlt in {
+ NumeralMlt - [num], PunctuationX ** open (Q = QuestionMlt), Prelude, Maybe, ResMlt, GrammarMlt in {
 
 oper
   cnWithNum : Num -> CN -> Str = \num,cn ->
@@ -101,8 +101,6 @@ lin ComparAdv pol cadv adv comp = advSS (pol.s ++ cadv.s ++ adv.s ++ cadv.p ++ c
     FocusComp comp np =
       mkClause (comp.s ! np.a) np.a (insertObj (\\_ => np.s ! NPAcc) CopulaVP) ;
 
-lin whatSgFem_IP = GrammarMlt.whatSg_IP ;
-    whatSgNeut_IP = GrammarMlt.whatSg_IP ;
     that_RP = IdRP ;
 
 lin RecipVPSlash vp =
@@ -127,5 +125,9 @@ lin RecipVPSlash vp =
       s = \\gn => a2.s ! APosit gn ++ complRNP a2.c2 rnp (toAgr gn) ;
       isPre = False
       } ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

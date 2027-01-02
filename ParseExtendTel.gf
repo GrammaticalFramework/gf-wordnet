@@ -7,7 +7,7 @@ concrete ParseExtendTel of ParseExtend =
     PiedPipingQuestSlash, PiedPipingRelSlash
   ],
   NumeralTel - [num],
-  PunctuationX ** open Prelude, ResTel in {
+  PunctuationX ** open (Q = QuestionTel), Prelude, ResTel in {
 
   lincat CNN = {s : Str ; n : Number ; g : Gender} ;
 
@@ -40,8 +40,6 @@ concrete ParseExtendTel of ParseExtend =
       } ;
 
     that_RP = {s = "అది"} ;
-    whatSgFem_IP = {s = \\_ => "ఏది" ; n = Sg} ;
-    whatSgNeut_IP = {s = \\_ => "ఏమిటి" ; n = Sg} ;
 
     gen_Quant = {s = \\_,_,_ => []} ;
 
@@ -176,4 +174,8 @@ concrete ParseExtendTel of ParseExtend =
         } ;
       a = Ag Masc Pl P3
       } ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

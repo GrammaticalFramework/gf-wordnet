@@ -2,7 +2,7 @@ concrete ParseExtendSpa of ParseExtend =
   ExtendSpa - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash], NumeralSpa - [num], PunctuationSpa **
- open Prelude, CommonRomance, ResSpa, GrammarSpa, ExtendSpa in {
+ open (Q = QuestionSpa), Prelude, CommonRomance, ResSpa, GrammarSpa, ExtendSpa in {
 
 lin
     UttAP  p ap = {s = ap.s ! (genNum2Aform p.a.g p.a.n)} ;
@@ -128,8 +128,6 @@ lin
     TimeNP np = {s = (np.s ! Nom).ton} ;
     AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-    whatSgFem_IP = whatSg_IP ** {a = aagr Fem Sg} ;
-    whatSgNeut_IP = whatSg_IP ;
 
     InOrderToVP ant pol p vp = {
       s = "para" ++ ant.s ++ pol.s ++ infVP vp pol.p p.a
@@ -146,5 +144,10 @@ lin RelNP = GrammarSpa.RelNP ;
     ExtRelNP = GrammarSpa.RelNP ;
 
 lin BareN2 n = n ;
+
+
+lin
+  IdetIPMasc = Q.IdetIP ;
+  IdetIPFem idet = {s = \\c => idet.s ! Fem ! c ; a = aagr Fem idet.n} ;
 
 }

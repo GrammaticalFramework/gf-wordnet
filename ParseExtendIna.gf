@@ -6,7 +6,7 @@ concrete ParseExtendIna of ParseExtend =
                 AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                 PiedPipingQuestSlash, PiedPipingRelSlash],
    NumeralIna - [num], PunctuationX **
-open Prelude, ResIna, GrammarIna in {
+open (Q = QuestionIna), Prelude, ResIna, GrammarIna in {
 
 lin
   PhrUttMark pconj utt voc mark =
@@ -84,22 +84,20 @@ lin
   TimeNP np = {s = np.s ! Acc} ;
   AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-  whatSgFem_IP = {s = \\c => casePrep [] c ++ "que" ; n = Sg} ;
-  whatSgNeut_IP = {s = \\c => casePrep [] c ++ "que" ; n = Sg} ;
   that_RP = IdRP ;
 
   EmbedVP ant pol pron vp = {s = infAnt ant.a pol.p vp pron.a} ;
   ComplVV vv ant pol vp =
     insertInvarObj (infAnt ant.a pol.p vp Sp3) (predV vv) ;
   SlashVV vv ant pol vps =
-    insertInvarObj (infAnt ant.a pol.p (lin VP vps) Sp3) (predV vv) **
+    insertInvarObj (infAnt ant.a pol.p vps Sp3) (predV vv) **
       {p2 = vps.p2 ; c2 = vps.c2} ;
   SlashV2V v2v ant pol vp =
     insertInvarObj (infAnt ant.a pol.p vp Sp3) (predV v2v) **
       {p2 = v2v.p2 ; c2 = v2v.c2} ;
   SlashV2VNP v2v np ant pol vps =
     insertObj v2v.p2 v2v.c2 np
-      (insertInvarObj (infAnt ant.a pol.p (lin VP vps) Sp3) (predV v2v)) **
+      (insertInvarObj (infAnt ant.a pol.p vps Sp3) (predV v2v)) **
       {p2 = vps.p2 ; c2 = vps.c2} ;
   InOrderToVP ant pol pron vp =
     {s = "pro" ++ infAnt ant.a pol.p vp pron.a} ;
@@ -129,4 +127,8 @@ oper
     <Sg,P1> => "mi" ; <Sg,P2> => "tu" ; <Sg,P3> => "su" ;
     <Pl,P1> => "nostre" ; <Pl,P2> => "vostre" ; <Pl,P3> => "lor"
     } ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

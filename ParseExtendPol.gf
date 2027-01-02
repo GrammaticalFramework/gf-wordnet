@@ -90,13 +90,6 @@ lin
     TimeNP np = {s = np.dep ! AccNoPrep} ;
     AdvAdv a b = {s = a.s ++ b.s} ;
 
-    whatSgFem_IP = {
-      nom,voc = "co"; dep = \\_ => "co"; gn=FemSg; p=P3
-      } ;
-    whatSgNeut_IP = {
-      nom,voc = "co"; dep = \\_ => "co"; gn=NeutSg; p=P3
-      } ;
-
     EmbedVP ant pol pron vp = {
       s = vp.prefix ++ infinitive_form vp.verb vp.imienne pol.p pron.gn ++
           vp.sufix ! pol.p ! pron.gn
@@ -144,5 +137,10 @@ lin RelNP = GrammarPol.RelNP ;
 lin BareN2 n = n ;
 
 lin that_RP = IdRP ;
+
+
+lin
+  IdetIPMasc idet = {nom = idet.s ! Nom ! (Masc Personal) ; voc = idet.s ! VocP ! (Masc Personal) ; dep = \\cc => let c = extract_case ! cc in idet.s ! c ! (Masc Personal) ; gn = accom_gennum ! <idet.a, (Masc Personal), idet.n> ; p = P3} ;
+  IdetIPFem idet = {nom = idet.s ! Nom ! Fem ; voc = idet.s ! VocP ! Fem ; dep = \\cc => let c = extract_case ! cc in idet.s ! c ! Fem ; gn = accom_gennum ! <idet.a, Fem, idet.n> ; p = P3} ;
 
 }

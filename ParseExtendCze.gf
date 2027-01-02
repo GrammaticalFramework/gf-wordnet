@@ -87,8 +87,6 @@ lin
   TimeNP np = {s = np.s ! Acc} ;
   AdvAdv a b = {s = a.s ++ b.s} ;
   that_RP = G.IdRP ;
-  whatSgFem_IP = {s = coForms ; a = Ag Fem Sg P3} ;
-  whatSgNeut_IP = {s = coForms ; a = Ag Neutr Sg P3} ;
   AdnCAdv pol cadv = {s = pol.s ++ cadv.s} ;
   CAdvAP pol cadv ap comp = ap ** {
     s = \\g,n,c => pol.s ++ cadv.s ++ ap.s ! g ! n ! c ++ "než" ++ comp.s ! (Ag g n P3) ;
@@ -170,5 +168,10 @@ oper
     let quant = justDemPronFormsAdjective reflPossessivePron in
     quant.s ! nounGender cn (numSizeNumber num.size) ! numSizeNumber num.size ! c ++
     num.s ! nounGender cn (numSizeNumber num.size) ! c ++ numSizeForm cn.s num.size c ;
+
+
+lin
+  IdetIPMasc idet = {s = \\c => idet.s ! (Masc Anim) ! c ; a = numeralAgr (Masc Anim) idet P3} ;
+  IdetIPFem idet = {s = \\c => idet.s ! Fem ! c ; a = numeralAgr Fem idet P3} ;
 
 } ;

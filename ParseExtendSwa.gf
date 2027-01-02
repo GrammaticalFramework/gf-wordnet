@@ -4,7 +4,7 @@ concrete ParseExtendSwa of ParseExtend =
               CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP,
               UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
               PiedPipingQuestSlash, PiedPipingRelSlash],
- NumeralSwa - [num], PunctuationX ** open Prelude, ResSwa, GrammarSwa in {
+ NumeralSwa - [num], PunctuationX ** open (Q = QuestionSwa), Prelude, ResSwa, GrammarSwa in {
 
 lincat CNN = {s1,s2 : Str ; n1,n : Number ; g1,g2,g : Gender} ;
 
@@ -22,8 +22,6 @@ lin BareN2 n = n ;
 
 lin gen_Quant = {s = \\_,_ => []} ;
     that_RP = GrammarSwa.IdRP ;
-    whatSgFem_IP = {s = \\_ => "nani" ; n = Sg} ;
-    whatSgNeut_IP = {s = \\_ => "nini" ; n = Sg} ;
 
     BaseCNN n1 c1 n2 c2 = {
       s1 = c1.s ! n1.n ! Nom ++ c1.s2 ! n1.n ;
@@ -73,5 +71,9 @@ lin gen_Quant = {s = \\_,_ => []} ;
     FocusComp comp np = {s = \\_,_,_ => comp.s ! np.a ++ "ni" ++ np.s ! npNom} ;
 
 oper neg : Polarity -> Str = \p -> case p of {Pos => [] ; Neg => "si"} ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

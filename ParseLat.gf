@@ -5,7 +5,7 @@ concrete ParseLat of Parse =
   AdjectiveLat - [ReflA2,CAdvAP,AdjOrd],
   AdverbLat - [ComparAdvAdj,ComparAdvAdjS,AdnCAdv],
   SentenceLat - [EmbedVP],
-  QuestionLat,
+  QuestionLat - [IdetIP],
   RelativeLat,
   ConjunctionLat,
   PhraseLat - [UttAP, UttVP],
@@ -27,9 +27,13 @@ concrete ParseLat of Parse =
   NamesLat,
   ParseExtendLat,
   WordNetLat,
-  DocumentationLat ** {
+  DocumentationLat ** open ResLat, Prelude in {
 
 flags
   case_sensitive = off;
+
+
+lin
+  IdetIP idet = {s = idet.s ! Neutr ; n = idet.n} ;
 
 } ;

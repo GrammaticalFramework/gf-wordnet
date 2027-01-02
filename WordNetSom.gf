@@ -6137,9 +6137,8 @@ lin astray_A = mkA "habawsan" ; --guessed
 lin astray_1_Adv = mkAdv "habaw" ; --guessed
 lin astray_2_Adv = mkAdv "habaab" ; --guessed
 lin astride_A = mkA "dhinac kasta" ; --guessed
-lin astride_1_Adv = mkAdv "dhacal" ; --guessed
+lin astride_1_Prep = mkPrep "dhacal"; --guessed
 lin astride_2_Adv = mkAdv "lugaha oo kala furan" ; --guessed
-lin astride_Prep = variants {mkPrep "madii"; mkPrep "ku fadhiisasho lugaha oo kala furan"} ; --guessed
 lin astringency_1_N = mkN "qadhaadh" ; --guessed
 lin astringency_2_N = mkN "isku-jiidid" ; --guessed
 lin astringent_1_A = mkA "qadhaadh" ; --guessed
@@ -93115,7 +93114,7 @@ lin snobFem_N = mkN "kibirlow" ; --guessed
 lin snobbery_N = mkN "islawen" ; --guessed
 lin snobbish_A = mkA "kibir badan" ; --guessed
 lin snobbishness_N = mkN "is-weynaysi" ; --guessed
-lin snog_V = mkV "dhunko" ; --guessed
+lin snog_V2 = mkV2 "dhunko" ; --guessed
 lin snogging_N = variants {} ;
 lin snood_N = mkN "shabaq timo" ; --guessed
 lin snook_N = mkN "snook" ; --guessed
@@ -112283,8 +112282,10 @@ lin whang_3_V2 = mkV2 "garaacid" ; --guessed
 lin wharf_N = mkN "deked" ; --guessed
 lin wharfage_1_N = mkN "khidmadda dekedda" ; --guessed
 lin wharfage_2_N = mkN "deked" ; --guessed
-lin whatPl_IP = S.whatSg_IP ; --guessed
-lin whatSg_IP = S.whatSg_IP ;
+lin what_IQuant = mkIQuant "maxay" ** {
+  s = \\_,c => S.whatSg_IP.s ! c ;
+  sp = \\_,c => S.whatSg_IP.s ! c
+  } ;
 lin what_for_N = mkN "canaan" ; --guessed
 lin whate'er_A = mkA "kasta" ; --guessed
 lin whatever_A = mkA "kasta" ; --guessed

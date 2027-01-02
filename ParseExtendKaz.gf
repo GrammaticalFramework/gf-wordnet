@@ -6,7 +6,7 @@ concrete ParseExtendKaz of ParseExtend =
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralKaz - [num],
   PunctuationX **
-  open Prelude, ResKaz, ParadigmsKaz, GrammarKaz in {
+  open (Q = QuestionKaz), Prelude, ResKaz, ParadigmsKaz, GrammarKaz in {
 
   lincat CNN = {s : Case => Str; n : Number} ;
 
@@ -33,7 +33,7 @@ concrete ParseExtendKaz of ParseExtend =
     EnoughAP ap ant pol vp = {s=ap.s ++ "жеткілікті" ++ pol.s ++ vp.infinitive} ;
     EnoughAdv adv = {s=adv.s ++ "жеткілікті"} ;
     TimeNP np = {s=np.s ! Nom} ; AdvAdv a b = {s=a.s ++ b.s} ;
-    whatSgFem_IP={s="не"}; whatSgNeut_IP={s="не"}; that_RP={s=""};
+    that_RP={s=""};
     EmbedVP ant pol pron vp = {s=pron.s ! Nom ++ pol.s ++ vp.infinitive} ;
     ComplVV vv ant pol vp = prefixVerb (pol.s ++ vp.infinitive) vv ;
     SlashVV vv ant pol slash = prefixVerb (pol.s ++ slash.infinitive) vv ** {c2=slash.c2} ;
@@ -53,4 +53,8 @@ concrete ParseExtendKaz of ParseExtend =
       anter = \\_ => comp.s ++ np.s ! Nom
       } ;
     num n = {s=n.s} ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

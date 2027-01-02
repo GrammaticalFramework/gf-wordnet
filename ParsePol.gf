@@ -4,7 +4,7 @@ concrete ParsePol of Parse =
   AdjectivePol - [ReflA2, CAdvAP, AdjOrd],
   AdverbPol - [ComparAdvAdj, ComparAdvAdjS, AdnCAdv],
   SentencePol - [EmbedVP],
-  QuestionPol,
+  QuestionPol - [IdetIP],
   RelativePol,
   ConjunctionPol,
   PhrasePol - [UttAP, UttVP],
@@ -27,9 +27,13 @@ concrete ParsePol of Parse =
                   turkish_Language, urdu_Language, weather_adjCl],
   WordNetPol,
   DocumentationPol
-  ** {
+  ** open ResPol, Prelude in {
 
 flags
   case_sensitive = off;
+
+
+lin
+  IdetIP idet = {nom = idet.s ! Nom ! Neut ; voc = idet.s ! VocP ! Neut ; dep = \\cc => let c = extract_case ! cc in idet.s ! c ! Neut ; gn = accom_gennum ! <idet.a, Neut, idet.n> ; p = P3} ;
 
 } ;

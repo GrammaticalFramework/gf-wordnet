@@ -38,8 +38,6 @@ lin
     EnoughAdv adv = {s=adv.s++"dovolj"} ;
     TimeNP np = {s=np.s!Acc} ;
     AdvAdv a b = {s=a.s++b.s} ;
-    whatSgFem_IP = {s=\\_=>"kaj";a={g=Fem;n=Sg;p=P3}} ;
-    whatSgNeut_IP = {s=\\_=>"kaj";a={g=Neut;n=Sg;p=P3}} ;
     that_RP = {s=\\_,_,_=>"ki"} ;
 
     EmbedVP ant pol pron vp = {s=vp.s!pol.p!VInf++vp.s2!pron.a} ;
@@ -59,5 +57,10 @@ lin
 lin num x = x ;
 
 lin BareN2 n = n ;
+
+
+lin
+  IdetIPMasc idet = {s=\\_=>idet.s; a={g=Masc; n=Pl; p=P3}} ;
+  IdetIPFem idet = {s=\\_=>idet.s; a={g=Fem; n=Pl; p=P3}} ;
 
 }

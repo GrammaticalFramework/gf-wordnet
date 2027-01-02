@@ -1,13 +1,13 @@
 concrete WordNetEst of WordNet = CatEst ** open ConstructionEst, GrammarEst, ParadigmsEst, (S=StructuralEst), Prelude in {
 
 lin a_bomb_N = mkN "aatomi" (mkN "pomm" "pommi" "pommi" "pommisse" "pommide" "pomme") ;
-lin a_couple_Card = variants {(lin Card {s = \\_,_ => "paar" ; n = plural}) ; (lin Card {s = \\_,_ => "mõned" ; n = plural})} ; --guessed
-lin a_few_Card = variants {(lin Card {s = \\_,_ => "mõned" ; n = plural}) ; (lin Card {s = \\_,_ => "paar" ; n = plural})} ; --guessed
+lin a_couple_Card = variants {{s = \\_,_ => "paar" ; n = plural} ; {s = \\_,_ => "mõned" ; n = plural}} ; --guessed
+lin a_few_Card = variants {{s = \\_,_ => "mõned" ; n = plural} ; {s = \\_,_ => "paar" ; n = plural}} ; --guessed
 lin a_fortiori_Adv = variants {mkAdv "veelgi enam" ; mkAdv "a fortiori"} ; --guessed
 lin a_la_carte_Adv = mkAdv "à la carte" ;
 lin a_la_mode_Adv = mkAdv "jäätisega" ; --guessed
 lin a_level_N = mkN "A-tase" ; --guessed
-lin a_little_Card = variants {(lin Card {s = \\_,_ => "natuke" ; n = singular}) ; (lin Card {s = \\_,_ => "veidi" ; n = singular})} ; --guessed
+lin a_little_Card = variants {{s = \\_,_ => "natuke" ; n = singular} ; {s = \\_,_ => "veidi" ; n = singular}} ; --guessed
 lin a_lotSg_Card = {s = \\_,_ => "palju" ; n = singular} ; --guessed
 lin a_lotPl_Card = {s = \\_,_ => "palju" ; n = plural} ; --guessed
 lin a_lot_AdA = mkAdA "palju" ;
@@ -4072,8 +4072,8 @@ lin anorthopia_N = mkN "anortoopia" ; --guessed
 lin anosmia_N = mkN "anosmia" ;
 lin anosmic_1_A = mkA "anosmiline" ; --guessed
 lin anosmic_2_A = mkA "anosmiline" ; --guessed
-lin another_1_Quant = variants {(lin Quant {s = \\_,_ => "teine" ; sp = \\_,_ => "teine" ; isDef = False}) ; (lin Quant {s = \\_,_ => "muu" ; sp = \\_,_ => "muu" ; isDef = False})} ; --guessed
-lin another_2_Quant = variants {(lin Quant {s = \\_,_ => "veel üks" ; sp = \\_,_ => "veel üks" ; isDef = False}) ; (lin Quant {s = \\_,_ => "teine" ; sp = \\_,_ => "teine" ; isDef = False})} ; --guessed
+lin another_1_Quant = variants {{s = \\_,_ => "teine" ; sp = \\_,_ => "teine" ; isDef = False} ; {s = \\_,_ => "muu" ; sp = \\_,_ => "muu" ; isDef = False}} ; --guessed
+lin another_2_Quant = variants {{s = \\_,_ => "veel üks" ; sp = \\_,_ => "veel üks" ; isDef = False} ; {s = \\_,_ => "teine" ; sp = \\_,_ => "teine" ; isDef = False}} ; --guessed
 lin anovulation_N = mkN "anovulatsioon" ; --guessed
 lin anoxemia_N = mkN "anokseemia" ; --guessed
 lin anoxemic_A = mkA "anokseemiline" ; --guessed
@@ -4449,8 +4449,8 @@ lin anxious_2_A = mkA "kibelev" ;
 lin anxiousness_1_N = mkN "ärevus" "ärevuse" "ärevust" "ärevusesse" "ärevuste" "ärevusi" ; --guessed
 lin anxiousness_2_N = mkN "ärevus" "ärevuse" "ärevust" "ärevusesse" "ärevuste" "ärevusi" ; --guessed
 lin anyPl_1_Det = {s = \\_ => "ükskõik millised" ; sp = \\_ => "ükskõik millised" ; n = plural ; isNum = False ; isDef = False} ; --guessed
-lin anyPl_2_Det = variants {(lin Det {s = \\_ => "mistahes" ; sp = \\_ => "mistahes" ; n = plural ; isNum = False ; isDef = False}) ; (lin Det {s = \\_ => "igasuguseid" ; sp = \\_ => "igasuguseid" ; n = plural ; isNum = False ; isDef = False})} ; --guessed
-lin anySg_1_Det = variants {(lin Det {s = \\_ => "ükskõik milline" ; sp = \\_ => "ükskõik milline" ; n = singular ; isNum = False ; isDef = False}) ; (lin Det {s = \\_ => "suvaline" ; sp = \\_ => "suvaline" ; n = singular ; isNum = False ; isDef = False})} ; --guessed
+lin anyPl_2_Det = variants {{s = \\_ => "mistahes" ; sp = \\_ => "mistahes" ; n = plural ; isNum = False ; isDef = False} ; {s = \\_ => "igasuguseid" ; sp = \\_ => "igasuguseid" ; n = plural ; isNum = False ; isDef = False}} ; --guessed
+lin anySg_1_Det = variants {{s = \\_ => "ükskõik milline" ; sp = \\_ => "ükskõik milline" ; n = singular ; isNum = False ; isDef = False} ; {s = \\_ => "suvaline" ; sp = \\_ => "suvaline" ; n = singular ; isNum = False ; isDef = False}} ; --guessed
 lin anySg_2_Det = {s = \\_ => "ükskõik milline" ; sp = \\_ => "ükskõik milline" ; n = singular ; isNum = False ; isDef = False} ; --guessed
 lin any_AdA = variants {mkAdA "sugugi" ; mkAdA "vähimalgi määral"} ; --guessed
 lin anyhow_1_Adv = mkAdv "igatahes" ; --guessed
@@ -6137,9 +6137,8 @@ lin astray_A = mkA (mkN "eksinud" "eksinu" "eksinut" "eksinusse" "eksinute" "eks
 lin astray_1_Adv = mkAdv "eksiteele" ; --guessed
 lin astray_2_Adv = variants {mkAdv "eksiteele" ; mkAdv "mööda"} ; --guessed
 lin astride_A = mkA "harkisjalulu" ; --guessed
-lin astride_1_Adv = mkAdv "harkis" ; --guessed
+lin astride_1_Prep = mkPrep "harkis"; --guessed
 lin astride_2_Adv = mkAdv "harkisjalgu" ; --guessed
-lin astride_Prep = mkPrep "harkisjalu" ; --guessed
 lin astringency_1_N = mkN "kootavus" ; --guessed
 lin astringency_2_N = mkN "kootavus" ; --guessed
 lin astringent_1_A = mkA "kootav" ; --guessed
@@ -13766,7 +13765,7 @@ lin busybodyMasc_N = mkN "asjapulk" ; --guessed
 lin busybodyFem_N = variants {mkN "vahelesegaja" ; mkN "nina-iga-asja-vahele-toppija"} ; --guessed
 lin busyness_N = mkN "hõivatus" "hõivatuse" "hõivatust" "hõivatusesse" "hõivatuste" "hõivatusi" ;
 lin busywork_N = mkN "asendustegevus" ; --guessed
-lin but_Predet = variants {(lin Predet {s = \\_,_ => "vaid"}) ; (lin Predet {s = \\_,_ => "ainult"})} ; --guessed
+lin but_Predet = variants {{s = \\_,_ => "vaid"} ; {s = \\_,_ => "ainult"}} ; --guessed
 lin but_1_Conj = mkConj "aga" ; --guessed
 lin but_2_Conj = variants {mkConj "aga" ; mkConj "vaid"} ; --guessed
 lin but_PConj = S.but_PConj ;
@@ -53641,7 +53640,7 @@ lin just_5_Adv = mkAdv "vaevalt" ;
 lin just_6_Adv = mkAdv "ehk" ; --guessed
 lin just_7_Adv = mkAdv "just" ;
 lin just_8_Adv = mkAdv "napilt" ; --guessed
-lin just_1_Predet = variants {(lin Predet {s = \\_,_ => "vaid"}) ; (lin Predet {s = \\_,_ => "ainult"})} ; --guessed
+lin just_1_Predet = variants {{s = \\_,_ => "vaid"} ; {s = \\_,_ => "ainult"}} ; --guessed
 lin just_2_Predet = {s = \\_,_ => "täpselt"} ; --guessed
 lin just_because_Subj = ss "lihtsalt sellepärast" ; --guessed
 lin justice_1_N = mkN "õigus" "õiguse" "õigust" "õigusesse" "õiguste" "õigusi" ; --unchecked
@@ -79774,7 +79773,7 @@ lin quitclaim_1_N = mkN "loobumisakt" ; --guessed
 lin quitclaim_2_N = mkN "õigustest loobumine" ; --guessed
 lin quite_AdA = mkAdA "üsna" ;
 lin quite_2_Adv = mkAdv "täiesti" ;
-lin quite_3_Predet = variants {(lin Predet {s = \\_,_ => "päris"}) ; (lin Predet {s = \\_,_ => "tõeline"})} ; --guessed
+lin quite_3_Predet = variants {{s = \\_,_ => "päris"} ; {s = \\_,_ => "tõeline"}} ; --guessed
 lin quite_4_Predet = {s = \\_,_ => "täiesti"} ; --guessed
 lin quito_LN = mkLN "Quito" ;
 lin quits_A = mkA "tasa" ; --guessed
@@ -93115,7 +93114,7 @@ lin snobFem_N = mkN "snoob" "snoobi" "snoobi" "snoobisse" "snoobide" "snoobe" ;
 lin snobbery_N = mkN "snobism" ; --guessed
 lin snobbish_A = mkA "snobistlik" ; --guessed
 lin snobbishness_N = mkN "snobism" ; --guessed
-lin snog_V = mkV "suudlema" ; --guessed
+lin snog_V2 = mkV2 (mkV "suudlema") ; --guessed
 lin snogging_N = mkN "kaisutamine ja suudlemine" ; --guessed
 lin snood_N = mkN "juuksevõrk" ; --guessed
 lin snook_N = mkN "snook" ; --guessed
@@ -98467,7 +98466,7 @@ lin successorMasc_3_N = mkN "järel" (mkN "tulija" "tulija" "tulijat" "tulijasse
 lin successorFem_3_N = mkN "järel" (mkN "tulija" "tulija" "tulijat" "tulijasse" "tulijate" "tulijaid") ; --guessed
 lin succinct_A = mkA "lühidalt ja tabavalt" ; --guessed
 lin succinctness_N = mkN "lakoonilisus" "lakoonilisuse" "lakoonilisust" "lakoonilisusesse" "lakoonilisuste" "lakoonilisusi" ; --guessed
-lin succinic_A = variants {mkA "suktsiinne" ; mkA "merevaigu-"} ; --guessed
+lin succinic_A = mkA "suktsiinne" ; --guessed
 lin succinylcholine_N = mkN "suktsinüülkoliin" ; --guessed
 lin succorerMasc_1_N = mkN "abistaja" "abistaja" "abistajat" "abistajasse" "abistajate" "abistajaid" ; --guessed
 lin succorerFem_1_N = mkN "abistaja" "abistaja" "abistajat" "abistajasse" "abistajate" "abistajaid" ; --guessed
@@ -98481,8 +98480,8 @@ lin succulent_N = mkN "sukulent" "sukulendi" "sukulenti" "sukulendisse" "sukulen
 lin succumb_1_V = mkV "järele" (mkV "andma") ; --guessed
 lin succumb_2_V = variants {mkV "alistuma" "alistuda" "alistub" "alistutakse" "alistuge" "alistus" "alistunud" "alistutud" ; mkV "hinge" (mkV "heitma" "heita" "heidab" "heidetakse" "heitke" "heitis" "heitnud" "heidetud")} ; --guessed
 lin succussion_N = mkN "sukussioon" ; --guessed
-lin such_1_Predet = variants {(lin Predet {s = \\_,_ => "selline"}) ; (lin Predet {s = \\_,_ => "niisugune"})} ; --guessed
-lin such_2_Predet = variants {(lin Predet {s = \\_,_ => "nii"}) ; (lin Predet {s = \\_,_ => "selline"})} ; --guessed
+lin such_1_Predet = variants {{s = \\_,_ => "selline"} ; {s = \\_,_ => "niisugune"}} ; --guessed
+lin such_2_Predet = variants {{s = \\_,_ => "nii"} ; {s = \\_,_ => "selline"}} ; --guessed
 lin such_as_Prep = prePrep nominative  "nagu" ;
 lin suchlike_A = variants {mkA "taoline" ; mkA (mkN "sarnane" "sarnase" "sarnast" "sarnasesse" "sarnaste" "sarnaseid")} ; --guessed
 lin suchow_LN = mkLN "Suchów" ; --guessed
@@ -112286,8 +112285,7 @@ lin whang_3_V2 = mkV2 "materdama" ; --guessed
 lin wharf_N = mkN "dokk" "doki" "dokki" "dokisse" "dokkide" "dokke" ; --unchecked
 lin wharfage_1_N = mkN "kai" (mkN "maks" "maksa" "maksa" "maksasse" "maksade" "makse") ;
 lin wharfage_2_N = mkN "dokk" "doki" "dokki" "dokisse" "dokkide" "dokke" ; --unchecked
-lin whatPl_IP = S.whatPl_IP ;
-lin whatSg_IP = S.whatSg_IP ;
+lin what_IQuant = {s = \\n,c => case <n,c> of {<Acc,Pl> => "mida"; _ => mikaInt ! n ! c}} ;
 lin what_for_N = mkN "pea" (mkN "pesu" "pesu" "pesu" "pesusse" "pesude" "pesusid") ; --guessed
 lin whate'er_A = mkA "ükskõik milline" ; --guessed
 lin whatever_A = mkA "ükskõik milline" ; --guessed
@@ -112391,7 +112389,7 @@ lin whetstone_N = mkN "luisk" "luisu" "luisku" "luisusse" "luiskude" "luiske" ;
 lin whey_1_N = mkN "vadak" "vadaku" "vadakut" "vadakusse" "vadakute" "vadakuid" ;
 lin whey_2_N = mkN "vadak" "vadaku" "vadakut" "vadakusse" "vadakute" "vadakuid" ;
 lin which_IQuant = S.which_IQuant ;
-lin whichever_Quant = variants {(lin Quant {s = \\_,_ => "ükskõik milline" ; sp = \\_,_ => "ükskõik milline" ; isDef = False}) ; (lin Quant {s = \\_,_ => "kumb tahes" ; sp = \\_,_ => "kumb tahes" ; isDef = False})} ; --guessed
+lin whichever_Quant = variants {{s = \\_,_ => "ükskõik milline" ; sp = \\_,_ => "ükskõik milline" ; isDef = False} ; {s = \\_,_ => "kumb tahes" ; sp = \\_,_ => "kumb tahes" ; isDef = False}} ; --guessed
 lin whichsoever_A = mkA "ükskõik milline" ; --guessed
 lin whiff_1_N = mkN "tuule" (mkN "iil" "iili" "iili" "iilisse" "iilide" "iile") ; --guessed
 lin whiff_2_N = mkN "atlandi rombkambala" ; --guessed

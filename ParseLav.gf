@@ -5,7 +5,7 @@ concrete ParseLav of Parse =
   AdjectiveLav - [ReflA2,CAdvAP,AdjOrd],
   AdverbLav - [ComparAdvAdj,ComparAdvAdjS,AdnCAdv],
   SentenceLav - [EmbedVP],
-  QuestionLav,
+  QuestionLav - [IdetIP],
   RelativeLav,
   ConjunctionLav,
   PhraseLav - [UttAP, UttVP],
@@ -31,5 +31,9 @@ concrete ParseLav of Parse =
 
 flags
   case_sensitive = off;
+
+
+lin
+  IdetIP idet = {s = \\c => idet.s ! Masc ; num = idet.num} ;
 
 } ;

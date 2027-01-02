@@ -4,7 +4,7 @@ concrete ParseIce of Parse =
   AdjectiveIce - [ReflA2, CAdvAP, AdjOrd],
   AdverbIce - [ComparAdvAdj, ComparAdvAdjS, AdnCAdv],
   SentenceIce - [EmbedVP],
-  QuestionIce,
+  QuestionIce - [IdetIP],
   RelativeIce,
   ConjunctionIce,
   PhraseIce - [UttAP, UttVP],
@@ -27,9 +27,13 @@ concrete ParseIce of Parse =
   ParseExtendIce,
   WordNetIce,
   DocumentationIce
-  ** {
+  ** open ResIce, Prelude in {
 
 flags
   case_sensitive = off;
+
+
+lin
+  IdetIP idet = {s = \\g,c => idet.s ! Neutr ! c ; n = idet.n} ;
 
 } ;

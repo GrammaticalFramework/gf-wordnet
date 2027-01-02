@@ -7,7 +7,7 @@ concrete ParseExtendTha of ParseExtend =
     PiedPipingQuestSlash, PiedPipingRelSlash
   ],
   NumeralTha - [num], PunctuationX **
-  open Prelude, GrammarTha, ResTha in {
+  open (Q = QuestionTha), Prelude, GrammarTha, ResTha in {
 
 lin PhrUttMark pconj utt voc mark = {s = CAPIT ++ pconj.s ++ utt.s ++ voc.s ++ SOFT_BIND ++ mark.s} ;
 
@@ -75,8 +75,6 @@ lin ReflVPSlash vp rnp = GrammarTha.ComplSlash vp rnp ;
 
 lin FocusComp comp np = GrammarTha.PredVP np (GrammarTha.UseComp comp) ;
 
-lin whatSgFem_IP = GrammarTha.whatSg_IP ;
-    whatSgNeut_IP = GrammarTha.whatSg_IP ;
 
 oper fixedVP : Ant -> Pol -> VP -> VP = \ant,pol,vp -> lin VP {
        s = \\_ => thbind ant.s (vp.s ! pol.p) ;
@@ -85,5 +83,9 @@ oper fixedVP : Ant -> Pol -> VP -> VP = \ant,pol,vp -> lin VP {
 
      fixedVPSlash : Ant -> Pol -> VPSlash -> VPSlash = \ant,pol,vp ->
        lin VPSlash (fixedVP ant pol vp ** {c2 = vp.c2}) ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

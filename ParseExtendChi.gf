@@ -3,7 +3,7 @@ concrete ParseExtendChi of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralChi - [num], PunctuationX **
-  open Prelude, ResChi, GrammarChi, (G=GrammarChi), (E=ExtendChi) in {
+  open (Q = QuestionChi), Prelude, ResChi, GrammarChi, (G=GrammarChi), (E=ExtendChi) in {
 
 lin gen_Quant = DefArt ;
 
@@ -62,7 +62,6 @@ lin TimeNP np = {
       } ;
     AdvAdv adv1 adv2 = adv2 ** {s = adv1.s ++ adv2.s} ;
 
-lin whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
     that_RP = IdRP ;
 
 lin EmbedVP ant pol pron vp = {
@@ -126,5 +125,9 @@ lin num x = x ;
 
 lin RelNP = GrammarChi.RelNP ;
     ExtRelNP = GrammarChi.RelNP ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

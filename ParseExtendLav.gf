@@ -85,8 +85,6 @@ lin ComparAdv pol cadv adv comp = {
 lin TimeNP np = {s = np.s ! Acc ; isPron = False} ;
     AdvAdv x y = {s = x.s ++ y.s ; isPron = False} ;
 
-lin whatSgFem_IP = G.whatSg_IP ;
-    whatSgNeut_IP = G.whatSg_IP ;
 
 lin ComplVV vv ant pol vp = {
       v        = vv ;
@@ -162,5 +160,10 @@ lin EmbedVP ant pol p vp = { s = ant.s ++ pol.s ++ buildVP vp pol.p VInf p.agr }
 lin num x = x ;
 
 lin that_RP = G.IdRP ;
+
+
+lin
+  IdetIPMasc idet = {s = \\c => idet.s ! Masc ; num = idet.num} ;
+  IdetIPFem idet = {s = \\c => idet.s ! Fem ; num = idet.num} ;
 
 }

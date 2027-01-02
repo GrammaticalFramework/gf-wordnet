@@ -3,7 +3,7 @@ concrete ParseExtendRon of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralRon - [num], PunctuationX **
- open Prelude, ResRon, GrammarRon in {
+ open (Q = QuestionRon), Prelude, ResRon, GrammarRon in {
 
 lin
     UttAP  p ap = {s = ap.s ! AF p.a.g p.a.n Indef ANomAcc} ;
@@ -83,8 +83,6 @@ lin gen_Quant = DefArt ;
     TimeNP np = {s = (np.s ! No).comp} ;
     AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-    whatSgFem_IP = whatSg_IP ** {a = aagr Fem Sg} ;
-    whatSgNeut_IP = whatSg_IP ** {a = aagr Masc Sg} ;
 
 lin
     EmbedVP ant pol p vp = {
@@ -105,7 +103,7 @@ lin
                flattenSimpleClitics vp.nrClit vp.clAcc vp.clDat (vp.isRefl ! a) ++
                conjVP vp a ++ vp.comp ! a ++ vp.ext ! pol.p)
         (useVerb vv)) ** {
-          c2 = vp.c2 ; needAgr = vp.needAgr ; needClit = vp.needClit ; lock_VPSlash = <>
+          c2 = vp.c2 ; needAgr = vp.needAgr ; needClit = vp.needClit
         } ;
 
     SlashV2V v ant pol vp =
@@ -114,7 +112,7 @@ lin
                flattenSimpleClitics vp.nrClit vp.clAcc vp.clDat (vp.isRefl ! a) ++
                conjVP vp a ++ vp.comp ! a ++ vp.ext ! pol.p)
         (useVerb v)) ** {
-          c2 = v.c2 ; needAgr = True ; needClit = True ; lock_VPSlash = <>
+          c2 = v.c2 ; needAgr = True ; needClit = True
         } ;
 
     SlashV2VNP v np ant pol vp =
@@ -123,7 +121,7 @@ lin
                flattenSimpleClitics vp.nrClit vp.clAcc vp.clDat (vp.isRefl ! a) ++
                conjVP vp a ++ vp.comp ! a ++ vp.ext ! pol.p)
         (useVerb v)) ** {
-          c2 = vp.c2 ; needAgr = vp.needAgr ; needClit = vp.needClit ; lock_VPSlash = <>
+          c2 = vp.c2 ; needAgr = vp.needAgr ; needClit = vp.needClit
         } ;
 
     InOrderToVP ant pol p vp = {
@@ -180,5 +178,10 @@ oper
         <Pl,P2> => youPl_Pron.poss ! n ! g ! ANomAcc ;
         <Pl,P3> => they_Pron.poss ! n ! g ! ANomAcc
         } ;
+
+
+lin
+  IdetIPMasc = Q.IdetIP ;
+  IdetIPFem idet = {s = \\c => idet.s ! Fem ! (convCase c) ; a = aagr Fem idet.n ; hasRef = True} ;
 
 }

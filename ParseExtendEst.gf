@@ -2,7 +2,7 @@ concrete ParseExtendEst of ParseExtend =
   ExtendEst - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash], NumeralEst - [num], PunctuationX ** 
-  open Prelude, ResEst, (P=ParadigmsEst), (G=GrammarEst), Coordination in {
+  open (Q = QuestionEst), Prelude, ResEst, (P=ParadigmsEst), (G=GrammarEst), Coordination in {
 
 lincat CNN = {
     s1,s2 : NPForm => Str ;
@@ -97,7 +97,6 @@ lin gen_Quant = G.DefArt ;
 
     EnoughAdv adv = {s = adv.s ++ "piisavalt"} ;
 
-    whatSgFem_IP, whatSgNeut_IP = G.whatSg_IP ;
 
     ExtAdvAP ap adv = ap ** {
       s = \\isMod,nf => ap.s ! isMod ! nf ++ SOFT_BIND ++ "," ++ adv.s
@@ -151,5 +150,9 @@ lin gen_Quant = G.DefArt ;
       mkClause (\_ -> comp.s ! np.a) np.a
         (insertObj (\\_,_,_ => linNP (NPCase Nom) np)
                    (predV (verbOlema ** {sc = NPCase Nom}))) ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

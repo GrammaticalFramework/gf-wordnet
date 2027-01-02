@@ -3,7 +3,7 @@ concrete ParseExtendHun of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralHun - [num], PunctuationX **
-  open Prelude, ResHun, NounHun, VerbHun, AdjectiveHun in {
+  open (Q = QuestionHun), Prelude, ResHun, NounHun, VerbHun, AdjectiveHun in {
 
 lincat
   CNN = {s : Str ; n : Number ; agr : Person*Number ; g : Gender} ;
@@ -79,8 +79,6 @@ lin AdvAdv adv1 adv2 = {
       s = adv1.s ++ adv2.s ;
       isPre = False
       } ;
-lin whatSgFem_IP = indeclNP "mi" ;
-lin whatSgNeut_IP = indeclNP "mi" ;
 lin that_RP = {s = \\_,_,_ => "ami"} ;
 lin EmbedVP ant pol p vp = {
       s = pol.s ++ if_then_Pol pol.p [] "nem" ++ infVP vp
@@ -116,5 +114,9 @@ lin UttVP ant pol p vp = {
       } ;
 lin RecipVPSlash slash = insertObj slash (indeclNP "egymást" ** {objdef = Def}) ;
 lin RecipVPSlashCN slash cn = insertObj slash (DetCN (DetQuant DefArt NumSg) cn) ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

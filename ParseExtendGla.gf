@@ -6,7 +6,7 @@ concrete ParseExtendGla of ParseExtend =
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralGla - [num],
   PunctuationX **
-  open Prelude, ResGla in {
+  open (Q = QuestionGla), Prelude, ResGla in {
 
   lincat CNN = {s : Case => Str ; n : Number} ;
 
@@ -45,8 +45,6 @@ concrete ParseExtendGla of ParseExtend =
     EnoughAdv adv = {s = adv.s ++ "gu leòr"} ;
     TimeNP np = {s = linNP np} ;
     AdvAdv a b = {s = a.s ++ b.s} ;
-    whatSgFem_IP = {s = "dè"} ;
-    whatSgNeut_IP = {s = "dè"} ;
     that_RP = {s = "a"} ;
     EmbedVP ant pol pron vp = {s = pron.s ! NOM ++ pol.s ++ "a" ++ vp.noun} ;
     ComplVV vv ant pol vp = appendVP vv (pol.s ++ "a" ++ vp.noun) ;
@@ -69,4 +67,8 @@ oper
     future = table {Indep => "bidh" ; Dep => "bi"} ; past = table {Indep => "bha" ; Dep => "robh"} ; noun = "bhith" ; participle = "air a bhith"
     ; copular = True ; complement = []
     } ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

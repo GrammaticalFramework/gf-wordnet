@@ -42,8 +42,6 @@ lin PhrUttMark pconj utt voc mark = {s = CAPIT ++ pconj.s ++ utt.s ++ voc.s ++ S
     ExtAdvAP ap adv = {s=\\a=>ap.s ! a ++ bindComma ++ adv.s ! Posit} ;
     TimeNP np = mkAdverb (combineNounPhrase np ! PronNonDrop ! APostN ! DPreN ! Acc) ;
     AdvAdv a b = mkAdverb (a.s ! Posit ++ b.s ! Posit) ;
-    whatSgFem_IP = {s=\\c=>(G.whatSg_IP).s ! c;n=Sg} ;
-    whatSgNeut_IP = {s=\\c=>(G.whatSg_IP).s ! c;n=Sg} ;
     ComparAdv pol cadv adv comp = mkAdverb (pol.s ++ cadv.s ++ adv.s ! Posit ++ cadv.p ++ comp.s ! Ag Neutr Sg Nom) ;
     CAdvAP pol cadv ap comp = {s=\\a=>pol.s ++ cadv.s ++ ap.s ! a ++ cadv.p ++ comp.s ! a} ;
     AdnCAdv pol cadv = {s=pol.s ++ cadv.s ++ cadv.p} ;
@@ -68,5 +66,10 @@ lin PhrUttMark pconj utt voc mark = {s = CAPIT ++ pconj.s ++ utt.s ++ voc.s ++ S
     FocusComp comp np = mkClause np (insertAdj comp.s (predV esseAux)) ;
 
 lin that_RP = G.IdRP ;
+
+
+lin
+  IdetIPMasc idet = {s = idet.s ! Masc ; n = idet.n} ;
+  IdetIPFem idet = {s = idet.s ! Fem ; n = idet.n} ;
 
 }

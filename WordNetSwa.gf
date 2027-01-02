@@ -6137,9 +6137,8 @@ lin astray_A = mkA "potevu" ; --guessed
 lin astray_1_Adv = variants {mkAdv "kombo" ; mkAdv "kupotoka"} ; --guessed
 lin astray_2_Adv = mkAdv "potea" ; --guessed
 lin astride_A = mkA "Kwa kutanua miguu" ; --guessed
-lin astride_1_Adv = mkAdv "kutambuka" ; --guessed
+lin astride_1_Prep = mkPrep "kutambuka"; --guessed
 lin astride_2_Adv = mkAdv "miguu pande mbili" ; --guessed
-lin astride_Prep = mkPrep "miguu upande kwa upande" ; --guessed
 lin astringency_1_N = mkN "Mnyweo" u_i ; --guessed
 lin astringency_2_N = mkN "Ukakamavu" u_zi ; --guessed
 lin astringent_1_A = mkEnyeA "kukonyeza" ; --guessed
@@ -93135,7 +93134,7 @@ lin snobFem_N = variants {mkN "mlina" a_wa ; mkN "mringo" a_wa} ; --guessed
 lin snobbery_N = mkN "Majivuno" a_wa ; --guessed
 lin snobbish_A = mkA "fidhuli" ; --guessed
 lin snobbishness_N = mkN "kiburi" ki_vi ; --guessed
-lin snog_V = mkV "busu" ; --guessed
+lin snog_V2 = mkV2 (mkV "busu") ; --guessed
 lin snogging_N = mkN "Kumbatiana na kubusu" i_zi ; --guessed
 lin snood_N = mkN "Wavu wa nywele" u_zi ; --guessed
 lin snook_N = mkN "Snook" i_zi ; --guessed
@@ -112303,8 +112302,7 @@ lin whang_3_V2 = mkV2 (mkV "piga kwa nguvu") ; --guessed
 lin wharf_N = mkN "gati" i_zi ; --guessed
 lin wharfage_1_N = mkN "Ushuru wa gati" u_zi ; --guessed
 lin wharfage_2_N = mkN "Gati" i_zi ; --guessed
-lin whatPl_IP = {s = \\_ => "nini" ; n = plural} ; --guessed
-lin whatSg_IP = {s = \\_ => "nini" ; n = singular} ; --guessed
+lin what_IQuant = {s = \\_ => "nini"} ;
 lin what_for_N = mkN "karipio kali" i_zi ; --guessed
 lin whate'er_A = mkA "ote" ; --guessed
 lin whatever_A = mkA "ote" ; --guessed

@@ -1,4 +1,4 @@
-concrete WordNetLat of WordNet = CatLat ** open ParadigmsLat, (G=GrammarLat), (S=StructuralLat), Prelude in {
+concrete WordNetLat of WordNet = CatLat ** open ParadigmsLat, (R=ResLat), (G=GrammarLat), (S=StructuralLat), Prelude in {
 
 lin a_bomb_N = compoundN (constN "bomba" feminine) (mkA "atomicus") ;
 lin a_couple_Card = ({s = \\_,_ => variants {"aliquot"; "pauci"}; n = plural}) ; --guessed
@@ -6137,9 +6137,8 @@ lin astray_A = mkA "errans" ; --guessed
 lin astray_1_Adv = variants {mkAdv "aberrans"; mkAdv "de via"} ; --guessed
 lin astray_2_Adv = variants {mkAdv "devius"; mkAdv "aberrans"} ; --guessed
 lin astride_A = mkA "varicus" ; --guessed
-lin astride_1_Adv = mkAdv "varicus" ; --guessed
+lin astride_1_Prep = mkPrep "varicus" acc; --guessed
 lin astride_2_Adv = variants {mkAdv "varice"; mkAdv "divaricatis cruribus"} ; --guessed
-lin astride_Prep = mkPrep "varicatim" acc ; --guessed
 lin astringency_1_N = constN "astrictio" feminine ; --guessed
 lin astringency_2_N = constN "astrictio" feminine ; --guessed
 lin astringent_1_A = mkA "astringens" ; --guessed
@@ -93115,7 +93114,7 @@ lin snobFem_N = compoundN (constN "femina" feminine) (mkA "fastidiosus") ; --gue
 lin snobbery_N = mkN "fastidium" ; --guessed
 lin snobbish_A = mkA "superbus" "superba" "superbum" ;
 lin snobbishness_N = variants {mkN "arrogantia"; mkN "fastidium"} ; --guessed
-lin snog_V = mkV "basiare" ;
+lin snog_V2 = mkV2 (mkV "basiare") ;
 lin snogging_N = mkN "basiatio et amplexus" ; --guessed
 lin snood_N = mkN "reticulum" ; --guessed
 lin snook_N = mkN "centropomus" ; --guessed
@@ -112283,8 +112282,7 @@ lin whang_3_V2 = mkV2 (mkV "vehementer ferire") ; --guessed
 lin wharf_N = constN "crepido" masculine ; --guessed
 lin wharfage_1_N = constN "vectigal crepidinis" masculine ; --guessed
 lin wharfage_2_N = constN "crepido" masculine ; --guessed
-lin whatPl_IP = S.whatPl_IP ;
-lin whatSg_IP = S.whatSg_IP ;
+lin what_IQuant = {s = \\a => case a of {R.Ag _ R.Sg c => S.whatSg_IP.s ! c ; R.Ag _ R.Pl c => S.whatPl_IP.s ! c}} ;
 lin what_for_N = variants {constN "obiurgatio" feminine; constN "castigatio" feminine} ; --guessed
 lin whate'er_A = mkA "quicumque" ; --guessed
 lin whatever_A = variants {mkA "quicumque"; mkA "quilibet"} ; --guessed

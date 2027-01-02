@@ -158631,8 +158631,8 @@ snivellerMasc_N + snivel_3_V + snivel_1_V + snivel_2_V f snivellerFem_N
 snivellerFem_N + snivel_3_V + snivel_1_V + snivel_2_V m snivellerMasc_N
 snobbish_A + snobbishness_N
 snobbishness_N + snobbish_A
-snog_V + snogging_N
-snogging_N + snog_V
+snog_V2 + snogging_N
+snogging_N + snog_V2
 snoopMasc_N + snoop_V f snoopFem_N
 snoopFem_N + snoop_V m snoopMasc_N
 snoop_V + snoopMasc_N + snoopFem_N + snooperMasc_N + snooperFem_N

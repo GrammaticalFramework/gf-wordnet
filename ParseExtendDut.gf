@@ -87,7 +87,6 @@ lin ExtAdvAP ap adv = {
     TimeNP np = {s = np.s ! NPAcc} ;
     AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-    whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
 
 lin EmbedVP ant pol p vp = {s = infVPFull False vp p.a ant.a pol.p} ;
 
@@ -158,5 +157,9 @@ oper
     s = \\_ => s ;
     a = agrP3 Sg
     } ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = \idet -> {s = \\_ => idet.s ! Utr ; n = idet.n ; mergesWithPrep = idet.mergesWithPrep ; mergeForm = idet.mergeForm} ;
 
 }

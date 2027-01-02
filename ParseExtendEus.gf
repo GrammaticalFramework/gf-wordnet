@@ -3,7 +3,7 @@ concrete ParseExtendEus of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralEus - [num], PunctuationX **
-  open Prelude, ResEus, (G=GrammarEus) in {
+  open (Q = QuestionEus), Prelude, ResEus, (G=GrammarEus) in {
 
 lincat CNN = {num1,num2 : Num ; cn1,cn2 : CN} ;
 
@@ -58,8 +58,6 @@ lin ComparAdv pol cadv adv comp = {
     TimeNP np = {s = np.s ! Ine} ;
     AdvAdv a b = {s = a.s ++ b.s} ;
 
-lin whatSgFem_IP = G.whatSg_IP ;
-    whatSgNeut_IP = G.whatSg_IP ;
 
 lin that_RP = G.IdRP ;
 
@@ -110,5 +108,9 @@ oper
       } ;
     stem = "elkar" ; agr = Hauek ; anim = Anim ; isDef = True
     } ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

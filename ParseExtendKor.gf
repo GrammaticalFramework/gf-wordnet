@@ -1,6 +1,6 @@
 concrete ParseExtendKor of ParseExtend =
   CatKor, ExtendKor,
-  NumeralKor - [num], PunctuationX ** open Prelude, ResKor, (G=GrammarKor) in {
+  NumeralKor - [num], PunctuationX ** open (Q = QuestionKor), Prelude, ResKor, (G=GrammarKor) in {
 
 lincat
   CNN = {num1,num2 : ResKor.Num ; cn1,cn2 : ResKor.CNoun} ;
@@ -73,9 +73,11 @@ lin BaseCNN n1 cn1 n2 cn2 = {num1=n1; cn1=cn1; num2=n2; cn2=cn2} ;
       (stringNP ("서로의" ++ cn.s ! Bare)) ;
 
     FocusComp comp np = predVP np (G.UseComp comp) ;
-    whatSgFem_IP = stringNP "무엇" ;
-    whatSgNeut_IP = stringNP "무엇" ;
 
 lin that_RP = G.IdRP ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

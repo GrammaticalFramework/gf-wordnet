@@ -5,7 +5,7 @@ concrete ParseExtendJpn of ParseExtend =
               ReflA2RNP,AdvIsNPAP,ExistCN,NominalizeVPSlashNP,
               PiedPipingQuestSlash,PiedPipingRelSlash],
   NumeralJpn - [num], PunctuationX **
-  open Prelude, ResJpn, ParadigmsJpn, (G=GrammarJpn) in {
+  open (Q = QuestionJpn), Prelude, ResJpn, ParadigmsJpn, (G=GrammarJpn) in {
 
 lincat
   CNN = {num1,num2 : ResJpn.Num ; cn1,cn2 : CN} ;
@@ -116,7 +116,6 @@ lin
   TimeNP np = {s = \\st => np.prepositive ! st ++ np.s ! st ++ "に" ; prepositive = True} ;
   AdvAdv adv1 adv2 = adv2 ** {s = \\st => adv1.s ! st ++ adv2.s ! st} ;
 
-  whatSgFem_IP, whatSgNeut_IP = G.whatSg_IP ;
   that_RP = G.IdRP ;
 
   EmbedVP ant pol pron vp = {
@@ -320,4 +319,8 @@ oper
     Inanim "つ" False True) ** {
       object = \\st => [] ; prepositive = \\st => [] ; hasAttr = False
     } ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

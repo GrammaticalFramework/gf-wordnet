@@ -119,8 +119,6 @@ lin ExtAdvAP ap adv = {
       isPre = False
     } ;
 lin AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
-lin whatSgFem_IP = {s = "која"; g = GSg Fem} ;
-lin whatSgNeut_IP = {s = "што"; g = GSg Neuter} ;
 
 lin ComplVV vv ant pol vp = vv ** {
       compl = \\agr => daVP ant pol agr vp ;
@@ -174,5 +172,10 @@ lin RecipVPSlashCN slash cn =
 lin FocusComp comp np = PredVP np (UseComp comp) ;
 
 lin TimeNP np = {s = np.s ! RSubj} ;
+
+
+lin
+  IdetIPMasc idet = {s = idet.s ! Masc ; g = genNum Masc idet.n} ;
+  IdetIPFem idet = {s = idet.s ! Fem ; g = genNum Fem idet.n} ;
 
 }

@@ -153,17 +153,6 @@ lin NumLess n = n ;
     TimeNP np = {s=np.s ! Acc} ;
     AdvAdv adv1 adv2 = {s=adv1.s ++ adv2.s} ;
 
-    whatSgFem_IP = {
-      nom="что"; gen="чего"; dat="чему"; acc="что"; ins="чем"; prep="чём";
-      poss=(reflexivePron (Ag (GSg Fem) P3)).poss;
-      anim=Inanimate; a=Ag (GSg Fem) P3
-    } ;
-    whatSgNeut_IP = {
-      nom="что"; gen="чего"; dat="чему"; acc="что"; ins="чем"; prep="чём";
-      poss=(reflexivePron (Ag (GSg Neut) P3)).poss;
-      anim=Inanimate; a=Ag (GSg Neut) P3
-    } ;
-
 lin EmbedVP ant pol p vp = {
       s=ant.s ++ pol.s
         ++ vp.adv ! p.a
@@ -217,5 +206,10 @@ lin EmbedVP ant pol p vp = {
       compl=\\_ => np.s ! Nom ;
       a=np.a
     } ;
+
+
+lin
+  IdetIPMasc idet = caseTableToRecord (\\cas => idet.s ! Masc ! Inanimate ! cas) (Ag (gennum Masc (numSizeNumber idet.size)) P3) Inanimate ;
+  IdetIPFem idet = caseTableToRecord (\\cas => idet.s ! Fem ! Inanimate ! cas) (Ag (gennum Fem (numSizeNumber idet.size)) P3) Inanimate ;
 
 }

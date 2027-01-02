@@ -1634,7 +1634,7 @@ def mkIP(*args):
     case types:
       raise __no_match__("mkIP",types)
 
-what_IP = w.whatSg_IP
+what_IP = w.IdetIP(w.IdetQuant(w.what_IQuant, w.NumSg))
 
 who_IP = w.whoSg_IP
 

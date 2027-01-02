@@ -70,8 +70,6 @@ lin
   TimeNP np = {s = np.s ! NCase Acc} ;
   AdvAdv first second = {s = first.s ++ second.s} ;
 
-  whatSgFem_IP = {s = \\_,c => S.whoSg_IP.s ! Fem ! c ; n = Sg} ;
-  whatSgNeut_IP = {s = \\_,c => S.whatSg_IP.s ! Neutr ! c ; n = Sg} ;
   that_RP = IdRP ;
 
   EmbedVP ant pol pron vp = {s = "að" ++ ant.s ++ pol.s ++ infPolVPAgr vp pol.p pron.a} ;
@@ -186,4 +184,9 @@ oper
     a = gennumperToAgr g dap.n P3 ;
     isPron = False
   } ;
+
+lin
+  IdetIPMasc idet = {s = \\g,c => idet.s ! Masc ! c ; n = idet.n} ;
+  IdetIPFem idet = {s = \\g,c => idet.s ! Fem ! c ; n = idet.n} ;
+
 }

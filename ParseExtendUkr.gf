@@ -67,8 +67,6 @@ lin
   TimeNP np = {s = np.s ! Acc} ;
   AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-  whatSgFem_IP = {s=\\_=>"що"; g=Fem; n=Sg; p=P3} ;
-  whatSgNeut_IP = {s=\\_=>"що"; g=Neuter; n=Sg; p=P3} ;
   that_RP = {s = \\_,_,_ => "що"} ;
 
   EmbedVP ant pol pron vp = {s = ant.s ++ pol.s ++ neg pol.p ++ vp.inf} ;
@@ -110,5 +108,10 @@ lin
   FocusComp comp np = {
     s = \\t,pol => comp.s ! np.g ! np.n ++ np.s ! Nom
   } ;
+
+
+lin
+  IdetIPMasc idet = {s = \\c => idet.s ! c ! Masc ; g=Masc ; n=idet.n ; p=P3} ;
+  IdetIPFem idet = {s = \\c => idet.s ! c ! Fem ; g=Fem ; n=idet.n ; p=P3} ;
 
 }

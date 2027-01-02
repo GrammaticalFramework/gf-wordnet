@@ -1260,7 +1260,7 @@ oper
       } ; --%
 
     what_IP : IP  -- what (singular)
-    = whatSg_IP ; --%
+    = IdetIP (IdetQuant what_IQuant NumSg) ; --%
     who_IP : IP   -- who (singular)
     = whoSg_IP ; --%
 

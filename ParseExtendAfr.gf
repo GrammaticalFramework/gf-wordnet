@@ -5,7 +5,7 @@ concrete ParseExtendAfr of ParseExtend =
                UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralAfr - [num], PunctuationX **
-  open Prelude, ResAfr, GrammarAfr, ExtendAfr in {
+  open (Q = QuestionAfr), Prelude, ResAfr, GrammarAfr, ExtendAfr in {
 
 lin UttAP  p ap  = {s = ap.s ! APred} ;
     UttVPS p vps = {s = vps.s ! Main ! p.a} ;
@@ -75,8 +75,6 @@ lin ExtAdvAP ap adv = {
     EnoughAdv adv = {s = adv.s ++ "genoeg"} ;
     TimeNP np = {s = np.s ! NPAcc} ;
     AdvAdv a b = {s = a.s ++ b.s} ;
-    whatSgFem_IP = whatSg_IP ;
-    whatSgNeut_IP = whatSg_IP ;
 
 lin EmbedVP ant pol pron vp = {s = infVPFull False vp pron.a ant.a pol.p} ;
     ComplVV vv ant pol vp = case <ant.a,pol.p> of {
@@ -148,5 +146,9 @@ oper
         Simul => verb ++ vp.ext ++ tail ;
         Anter => verb ++ vp.ext ++ tail
         } ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

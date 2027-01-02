@@ -6137,9 +6137,8 @@ lin astray_A = mkA "төөрсөн" ; --guessed
 lin astray_1_Adv = mkAdv "төөрөх" ; --guessed
 lin astray_2_Adv = mkAdv "замаа алдсан" ; --guessed
 lin astride_A = mkA "мордсон" ; --guessed
-lin astride_1_Adv = mkAdv "дамнан" ; --guessed
+lin astride_1_Prep = mkPrep Gen "дамнан"; --guessed
 lin astride_2_Adv = mkAdv "салтаагаа алдах" ; --guessed
-lin astride_Prep = mkPrep Gen "хөлөө алцайж" ; --guessed
 lin astringency_1_N = mkN "агшаах чанар" ; --guessed
 lin astringency_2_N = mkN "агшаах чанар" ; --guessed
 lin astringent_1_A = mkA "эхүүн" ; --guessed
@@ -93115,7 +93114,7 @@ lin snobFem_N = mkN "их зантай хүн" ; --guessed
 lin snobbery_N = mkN "их зан" ; --guessed
 lin snobbish_A = mkA "их зантай" ; --guessed
 lin snobbishness_N = mkN "их зан" ; --guessed
-lin snog_V = mkV "үнсэх" ;
+lin snog_V2 = mkV2 (mkV "үнсэх") ;
 lin snogging_N = mkN "үнсэлцэж тэврэлдэх" ; --guessed
 lin snood_N = mkN "үсний тор" ; --guessed
 lin snook_N = mkN "снүүк" ; --guessed
@@ -112283,8 +112282,7 @@ lin whang_3_V2 = mkV2 (mkV "хүчтэй цохих") ; --guessed
 lin wharf_N = mkN "усан онгоцны зогсоол" ; --guessed
 lin wharfage_1_N = mkN "усан зогсоолын хураамж" ; --guessed
 lin wharfage_2_N = mkN "усан онгоцны зогсоол" ; --guessed
-lin whatPl_IP = {s = \\_ => "юу"} ; --guessed
-lin whatSg_IP = {s = \\_ => "юу"} ; --guessed
+lin what_IQuant = {s = \\_ => "юу"} ;
 lin what_for_N = mkN "зэмлэл" ; --guessed
 lin whate'er_A = mkA "ямар ч" ; --guessed
 lin whatever_A = mkA "ямар ч" ; --guessed

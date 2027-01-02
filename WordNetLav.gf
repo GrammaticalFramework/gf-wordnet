@@ -6137,9 +6137,8 @@ lin astray_A = {s = \\_ => "Nomaldījies"} ; --guessed
 lin astray_1_Adv = variants {mkAdv "neceļā"; mkAdv "nomaldījies"} ; --guessed
 lin astray_2_Adv = mkAdv "nomaldījies" ; --guessed
 lin astride_A = {s = \\_ => "Ar kājām katrā pusē"} ; --guessed
-lin astride_1_Adv = mkAdv "jāšus" ; --guessed
+lin astride_1_Prep = mkPrep "jāšus" accusative dative; --guessed
 lin astride_2_Adv = variants {mkAdv "jāšus"; mkAdv "izplestām kājām"} ; --guessed
-lin astride_Prep = mkPrep "jāšus" accusative dative ; --guessed
 lin astringency_1_N = mkN "Savelkoša garša" ; --guessed
 lin astringency_2_N = mkN "Savilkšana" ; --guessed
 lin astringent_1_A = {s = \\_ => "Savelkošs"} ; --guessed
@@ -93115,7 +93114,7 @@ lin snobFem_N = mkN "snobs" ;
 lin snobbery_N = mkN "snobisms" masculine D1 ; --guessed
 lin snobbish_A = mkA "snobisks" ; --guessed
 lin snobbishness_N = mkN "snobisms" masculine D1 ; --guessed
-lin snog_V = mkV "skūpstīt" third_conjugation ;
+lin snog_V2 = mkV2 (mkV "skūpstīt" third_conjugation) ;
 lin snogging_N = mkN "Mīlināšanās" ; --guessed
 lin snood_N = mkN "Matu tīkliņš" ; --guessed
 lin snook_N = mkN "Snuks" ; --guessed
@@ -112283,8 +112282,7 @@ lin whang_3_V2 = {s = \\_,_ => "spēcīgi sist" ; leftVal = nominative ; rightVa
 lin wharf_N = mkN "piestātne" feminine D5 ; --guessed
 lin wharfage_1_N = mkN "Piestātnes maksa" ; --guessed
 lin wharfage_2_N = mkN "piestātne" feminine D5 ; --guessed
-lin whatPl_IP = S.whatPl_IP ;
-lin whatSg_IP = S.whatSg_IP ;
+lin what_IQuant = {s = \\_,_ => "kas"} ;
 lin what_for_N = mkN "rābiens" ; --guessed
 lin whate'er_A = variants {{s = \\_ => "Jebkurš"}; {s = \\_ => "Kāds vien"}} ; --guessed
 lin whatever_A = variants {{s = \\_ => "jebkurš"}; {s = \\_ => "jebkāds"}} ; --guessed

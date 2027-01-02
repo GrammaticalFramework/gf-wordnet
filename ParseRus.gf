@@ -4,7 +4,7 @@ concrete ParseRus of Parse =
   AdjectiveRus - [ReflA2,CAdvAP,AdjOrd],
   AdverbRus - [ComparAdvAdj,ComparAdvAdjS,AdnCAdv],
   SentenceRus - [EmbedVP],
-  QuestionRus,
+  QuestionRus - [IdetIP],
   RelativeRus,
   ConjunctionRus,
   PhraseRus - [UttAP, UttVP],
@@ -26,11 +26,12 @@ concrete ParseRus of Parse =
                      russian_Language, sindhi_Language, spanish_Language,
                      swahili_Language, swedish_Language, thai_Language,
                      turkish_Language, urdu_Language, weather_adjCl],
-  DocumentationRus ** {
+  DocumentationRus ** open ResRus, Prelude in {
 
 flags
   case_sensitive = off;
 
--- INJECT
+lin
+  IdetIP idet = caseTableToRecord (\\cas => idet.s ! Neut ! Inanimate ! cas) (Ag (gennum Neut (numSizeNumber idet.size)) P3) Inanimate ;
 
 } ;

@@ -2,7 +2,7 @@ concrete ParseExtendIta of ParseExtend =
   ExtendIta - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, ProgrVPSlash, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash], NumeralIta - [num], PunctuationX **
-  open Prelude, CommonRomance, ResIta, GrammarIta, ExtendIta in {
+  open (Q = QuestionIta), Prelude, CommonRomance, ResIta, GrammarIta, ExtendIta in {
 
 lin
     UttAP  p ap = {s = ap.s ! (genNum2Aform p.a.g p.a.n)} ;
@@ -22,8 +22,7 @@ lin BaseCNN num1 cn1 num2 cn2 = {
     DetCNN quant conj cnn = heavyNPpol quant.isNeg {
       s = \\c => quant.s ! False ! cnn.n1 ! cnn.g1 ! c ++
                   conj.s1 ++ cnn.s1 ! False ++ conj.s2 ++ cnn.s2 ;
-      a = agrP3 cnn.g1 cnn.n ;
-      hasClit = False
+      a = agrP3 cnn.g1 cnn.n
       } ;
     ReflPossCNN conj cnn = {
       s = \\agr,c => possCase cnn.g1 cnn.n1 c ++ he_Pron.poss ! cnn.n1 ! cnn.g1 ++
@@ -127,8 +126,6 @@ lin
     TimeNP np = {s = (np.s ! Nom).ton} ;
     AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-    whatSgFem_IP = whatSg_IP ** {a = aagr Fem Sg} ;
-    whatSgNeut_IP = whatSg_IP ;
 
     InOrderToVP ant pol p vp = {
       s = "per" ++ ant.s ++ pol.s ++ infVP vp pol.p p.a
@@ -145,5 +142,10 @@ lin RelNP = GrammarIta.RelNP ;
 lin BareN2 n = n ;
 
 lin that_RP = IdRP ;
+
+
+lin
+  IdetIPMasc = Q.IdetIP ;
+  IdetIPFem idet = {s = \\c => idet.s ! Fem ! c ; a = aagr Fem idet.n} ;
 
 }

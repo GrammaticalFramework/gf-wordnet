@@ -6137,9 +6137,8 @@ fun astray_A : A ;
 fun astray_1_Adv : Adv ;           -- 00207713-r	away from the right path or direction; "he was led astray"
 fun astray_2_Adv : Adv ;           -- 00498056-r	far from the intended target; "a bullet went astray and killed a bystander"
 fun astride_A : A ;
-fun astride_1_Adv : Adv ;          -- 00277404-r	with one leg on each side; "she sat astride the chair"
+fun astride_1_Prep : Prep ;        -- 00277404-r	with one leg on each side; "she sat astride the chair"
 fun astride_2_Adv : Adv ;          -- 00277506-r	with the legs stretched far apart
-fun astride_Prep : Prep ;
 fun astringency_1_N : N ;          -- 05725496-n	[food] a sharp astringent taste; the taste experience when a substance causes the mouth to pucker
 fun astringency_2_N : N ;          -- 05209302-n	the ability to contract or draw together soft body tissues to check blood flow or restrict secretion of fluids
 fun astringent_1_A : A ;           -- 02377595-a	sour or bitter in taste
@@ -22277,7 +22276,7 @@ fun cookham_LN : LN ;              -- Q1129607  	[geography] village and civil p
 fun cookhouse_1_N : N ;            -- 03417130-n	[buildings, nautical] the area for food preparation on a ship
 fun cookhouse_2_N : N ;            -- 03106026-n	a detached or outdoor shelter for cooking; "the circus used a tent as their cookhouse"
 fun cookie_1_N : N ;               -- 07650764-n	[chemistry, food] any of various small flat sweet cakes (`biscuit' is the British term)
-fun cookie_3_N : N ;               -- 06399181-n	[literature, publishing] a short line of text that a web site puts on your computer's hard drive when you access the web site
+fun cookie_3_N : N ;               -- 06399181-n	[computer science, publishing] a short line of text that a web site puts on your computer's hard drive when you access the web site
 fun cooking_N : N ;                -- 00244785-n	[gastronomy] the act of preparing something (as food) by the application of heat; "cooking can be a great art"
 fun cookout_N : N ;                -- 07592142-n	[gastronomy] an informal meal cooked and eaten outdoors
 fun cookstove_N : N ;              -- 03107022-n	[home] a stove for cooking (especially a wood- or coal-burning kitchen stove)
@@ -93115,7 +93114,7 @@ fun snobFem_N : N ;                -- 10636540-n	[person] a person regarded as a
 fun snobbery_N : N ;               -- 04896357-n	[psychological features] the trait of condescending to those of lower social status
 fun snobbish_A : A ;               -- 01864680-a	befitting or characteristic of those who incline to social exclusiveness and who rebuff the advances of people considered inferior
 fun snobbishness_N : N ;           -- 04896357-n	[psychological features] the trait of condescending to those of lower social status
-fun snog_V : V ;                   -- 01433863-v	[sexuality] touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.
+fun snog_V2 : V2 ;                 -- 01433863-v	[sexuality] touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.
 fun snogging_N : N ;               -- 00856023-n	[physiology, sexuality] (British informal) cuddle and kiss
 fun snood_N : N ;                  -- 04257802-n	[industry] an ornamental net in the shape of a bag that confines a woman's hair; pins or ties at the back of the head
 fun snook_N : N ;                  -- 02562741-n	[animals, biology] large tropical American food and game fishes of coastal and brackish waters; resemble pike
@@ -112283,8 +112282,7 @@ fun whang_3_V2 : V2 ;              -- 00865097-v	attack forcefully; "whang away 
 fun wharf_N : N ;                  -- 03939805-n	a platform built out from the shore into the water and supported by piles; provides access to ships and boats
 fun wharfage_1_N : N ;             -- 13345210-n	[commerce, economy] a fee charged for the use of a wharf or quay
 fun wharfage_2_N : N ;             -- 03939805-n	a platform built out from the shore into the water and supported by piles; provides access to ships and boats
-fun whatPl_IP : IP ;
-fun whatSg_IP : IP ;
+fun what_IQuant : IQuant ;
 fun what_for_N : N ;               -- 06725965-n	a strong reprimand
 fun whate'er_A : A ;
 fun whatever_A : A ;               -- 02275443-a	one or some or every or all without specification; "give me whatever peaches you don't want"

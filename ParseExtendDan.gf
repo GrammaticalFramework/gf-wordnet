@@ -124,7 +124,6 @@ lin TimeNP np = {s = np.s ! accusative} ;
 
 lin AdvAdv adv1 adv2 = {s=adv1.s ++ adv2.s} ;
 
-lin whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
 
 lin that_RP = IdRP ;
 
@@ -162,5 +161,9 @@ lin EmbedVP ant pol p vp = {s = infMark ++ ant.s ++ pol.s ++ infVPPlus vp p.a an
 
 lin RecipVPSlash slash = GrammarDan.ComplSlash slash (regNP "hinanden" "hinanden" Utr Sg);
     RecipVPSlashCN slash cn = GrammarDan.ComplSlash slash (DetCN (M.mkDet "hinandens" Pl) cn);
+
+
+lin
+  IdetIPMasc, IdetIPFem = \idet -> {s = \\c => idet.s ! utrum ; g = ngen2gen utrum ; n = idet.n} ;
 
 }

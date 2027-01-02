@@ -6137,9 +6137,8 @@ lin astray_A = mkA "адасқан" ; --guessed
 lin astray_1_Adv = mkAdv "адасу" ; --guessed
 lin astray_2_Adv = mkAdv "қисайып" ; --guessed
 lin astride_A = mkA "атша мініп" ; --guessed
-lin astride_1_Adv = mkAdv "атша" ; --guessed
+lin astride_1_Prep = mkPrep "атша"; --guessed
 lin astride_2_Adv = mkAdv "аяғын алшақ басып" ; --guessed
-lin astride_Prep = mkPrep "атша міну" ; --guessed
 lin astringency_1_N = mkN "кермектік" ; --guessed
 lin astringency_2_N = mkN "жиырушылық" ; --guessed
 lin astringent_1_A = mkA "бүрсіткіш" ; --guessed
@@ -93117,7 +93116,7 @@ lin snobFem_N = mkN "менмен" ; --guessed
 lin snobbery_N = mkN "снобизм" ; --guessed
 lin snobbish_A = mkA "менмен" ; --guessed
 lin snobbishness_N = mkN "менмендік" ; --guessed
-lin snog_V = mkV043 "сүю" ;
+lin snog_V2 = mkV2 (mkV043 "сүю") ;
 lin snogging_N = mkN "сүйісу мен құшақтасу" ; --guessed
 lin snood_N = mkN "шашқа арналған тор" ; --guessed
 lin snook_N = mkN "снук" ; --guessed
@@ -112285,8 +112284,7 @@ lin whang_3_V2 = mkV2 (mkV "қатты соғу") ; --guessed
 lin wharf_N = mkN "пирс" ;
 lin wharfage_1_N = mkN "причал алымы" ; --guessed
 lin wharfage_2_N = mkN001 "пристань" ; --guessed
-lin whatPl_IP = {s = "не"} ; --guessed
-lin whatSg_IP = {s = "не"} ; --guessed
+lin what_IQuant = {s = "не"} ;
 lin what_for_N = mkN "қатал сөгіс" ; --guessed
 lin whate'er_A = mkA "қандай болса да" ; --guessed
 lin whatever_A = mkA "қандай да бір" ; --guessed

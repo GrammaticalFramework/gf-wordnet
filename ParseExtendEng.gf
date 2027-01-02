@@ -2,7 +2,7 @@ concrete ParseExtendEng of ParseExtend =
   ExtendEng - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash, ProDrop], NumeralEng - [num], PunctuationX **
-  open Prelude, ResEng, MorphoEng, GrammarEng, (E = ExtraEng), ExtendEng, Coordination in {
+  open (Q = QuestionEng), Prelude, ResEng, MorphoEng, GrammarEng, (E = ExtraEng), ExtendEng, Coordination in {
 
 lin gen_Quant = {
       s  = \\hasCard,n => "" ;
@@ -93,7 +93,6 @@ lin TimeNP np = {s = np.s ! NPAcc} ;
 
 lin AdvAdv adv1 adv2 = {s=adv1.s ++ adv2.s} ;
 
-lin whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
 
 lin that_RP = E.that_RP ;
 
@@ -151,5 +150,9 @@ lin RecipVPSlash slash = GrammarEng.ComplSlash slash (variants {mkNP "each other
 lin num x = x ;
 
 lin ProDrop pron = pron ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

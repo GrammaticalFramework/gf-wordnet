@@ -1534,7 +1534,7 @@ swe: på alla redogörelser var de ett lyckligt par
 bul: по всичките сведения те бяха щастлива двойка
 key: 1 account_8_N 07232584-n
 
-abs+ PhrUtt NoPConj (UttImpSg PPos (ImpVP (ComplSlash (Slash2V3 send_V3 (UsePron i_Pron)) (DetCN (DetQuant IndefArt NumSg) (SentCN (UseN account_9_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP of_3_Prep whatSg_IP) (PredVP (UsePron i_Pron) (UseV owe_1_V)))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttImpSg PPos (ImpVP (ComplSlash (Slash2V3 send_V3 (UsePron i_Pron)) (DetCN (DetQuant IndefArt NumSg) (SentCN (UseN account_9_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP of_3_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PredVP (UsePron i_Pron) (UseV owe_1_V)))))))))) NoVoc
 eng: send me an account of what I owe
 swe: skicka mig en räkning för vad jag är skyldig
 bul: изпрати ми сметка за какъвто аз дължа
@@ -1576,7 +1576,7 @@ swe: regeringarna måste vara ansvariga till någon förutom sig
 bul: правителствата трябва да бъдат отговорни на някой освен на себе си
 key: 1 accountable_A 02003975-a /0@{Agent:10,Verb:17,Theme:20}
 
-abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdAP (PositAdAAdj full_3_A) (PositA accountable_A)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP for_Prep whatSg_IP) (PredVP (UsePron they_Pron) (UseV do_7_V))))))) NoVoc
+abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdAP (PositAdAAdj full_3_A) (PositA accountable_A)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP for_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PredVP (UsePron they_Pron) (UseV do_7_V))))))) NoVoc
 eng: fully accountable for what they did
 swe: fullt ansvarig för vad de dög
 bul: напълно отговорен за какъвто те стигнаха
@@ -2134,7 +2134,7 @@ swe: hon agerar som ordföranden
 bul: тя действа като председателката
 key: 1 act_4_V 01098310-v masquerade-29.6/15@{Agent:10,Verb:14,Attribute:17}
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (AdvIAdv (PrepIP in_1_Prep whatSgFem_IP) (TimeNP (MassNP (UseN capacity_5_N)))) (PredVP (UsePron youSgFem_Pron) (ProgrVP (UseV act_4_V)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP in_1_Prep (IdetCN (IdetQuant what_IQuant NumSg) (UseN capacity_5_N))) (PredVP (UsePron youSgFem_Pron) (ProgrVP (UseV act_4_V)))))) NoVoc QuestMark
 eng: In what capacity are you acting?
 swe: I vad roll håller du på att agera?
 bul: В каква длъжност действаш ти?
@@ -5848,7 +5848,7 @@ swe: traditionen var fortfarande levande
 bul: традицията все още беше жива
 key: 1 alive_5_A 00930614-a
 
-abs* PhrUtt NoPConj (UttAP he_Pron (SentAP (AdvAP (PositA alive_6_A) to_Adv) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSgNeut_IP (ProgrVP (UseV go_on_2_V))))))) NoVoc
+abs* PhrUtt NoPConj (UttAP he_Pron (SentAP (AdvAP (PositA alive_6_A) to_Adv) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ProgrVP (UseV go_on_2_V))))))) NoVoc
 eng: alive to what is going on
 swe: levande [to_Adv] vad som håller på att hända
 bul: жив [to_Adv] каквото става
@@ -7150,7 +7150,7 @@ swe: en pöbel är en amorf massa av människor utan ideal, en summa av individe
 bul: пасмина е аморфна тълпа от хора без идеали, сума от индивиди в което всеки живее за себе си
 key: 1 amorphous_3_A 01676810-a /0@{Agent:76,Verb:81,Theme:82}
 
-abs* PhrUtt NoPConj (UttNP (UseDAP (AdjDAP (DetDAP (DetQuant (PossPron she_Pron) NumSg)) (PositA vague_1_A)))) (VocNP (MassNP (SentCN (AdjCN (PositA amorphous_4_A) (RelCN (PartNP (UseN statement_2_N) (UsePron she_Pron)) (UseRCl (TTAnt TPastSimple ASimul) PPos (EmptyRelSlash (SlashPrep (PredVP (MassNP (UseN predicament_N)) (UseComp (CompAdv part_Adv))) of_1_Prep))))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (ComplSlash (SlashV2A make_2_V2A (SentAP (AdAP so_1_AdA (AdvAP (PositA hard_4_A) (PrepNP for_Prep (UsePron she_Pron)))) (EmbedVP ASimul PPos he_Pron (ComplSlash (SlashV2a solve_1_V2) (UsePron it_Pron))))) (UsePron it_Pron))))))))
+abs* PhrUtt NoPConj (UttNP (UseDAP (AdjDAP (DetDAP (DetQuant (PossPron she_Pron) NumSg)) (PositA vague_1_A)))) (VocNP (MassNP (SentCN (AdjCN (PositA amorphous_4_A) (RelCN (PartNP (UseN statement_2_N) (UsePron she_Pron)) (UseRCl (TTAnt TPastSimple ASimul) PPos (EmptyRelSlash (SlashPrep (PredVP (MassNP (UseN predicament_N)) (UseComp (CompAdv part_Adv))) of_1_Prep))))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2A make_2_V2A (SentAP (AdAP so_1_AdA (AdvAP (PositA hard_4_A) (PrepNP for_Prep (UsePron she_Pron)))) (EmbedVP ASimul PPos he_Pron (ComplSlash (SlashV2a solve_1_V2) (UsePron it_Pron))))) (UsePron it_Pron))))))))
 eng: Her vague, amorphous statement of her predicament was part of what made it so hard for her to solve it
 swe: hennes vaga , amorft argument henne predikament var [part_Adv] av vad som gjorde det så svårt för henne att lösa det ut
 bul: нейното неясно, аморфно твърдение от нея от което положение беше [part_Adv] каквото го направи толкова силно за нея да го реши
@@ -8014,7 +8014,7 @@ swe: vetenskapsmannen annoterade den tidiga upplagan av en berömd roman
 bul: ученият анотира ранното издание на известен роман
 key: 1 annotate_1_V2 01708812-v /0@{Agent:10,Verb:18,Theme:19}
 
-abs+ PhrUtt NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a annotate_2_V2)) on_3_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant (PossPron he_Pron) NumSg) (UseN teacherMasc_N)) (SlashV2a have_1_V2))))))) (PositA written_2_A)))))) NoVoc
+abs+ PhrUtt NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a annotate_2_V2)) on_3_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant (PossPron he_Pron) NumSg) (UseN teacherMasc_N)) (SlashV2a have_1_V2))))))) (PositA written_2_A)))))) NoVoc
 eng: He annotated on what his teacher had written
 swe: han ett annoterat på vad hans lärare hade skrivet
 bul: той анотирано включен какъвто неговият учител има написано
@@ -8728,7 +8728,7 @@ swe: Alice bor inte här längre
 bul: Алис не живее тук вече
 key: 1 anymore_Adv 00032002-r
 
-abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron i_Pron) (ComplVQ know_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (AdvVP (UseV happen_1_V) (PrepNP to_1_Prep (UsePron it_Pron))))))))) (PlusChunk semicolon_Chunk (OneChunk (S_Chunk (ExtAdvS anyway_1_Adv (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron it_Pron) (PassVPSlash (SlashV2a go_after_1_V2)))))))))
+abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron i_Pron) (ComplVQ know_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (UseV happen_1_V) (PrepNP to_1_Prep (UsePron it_Pron))))))))) (PlusChunk semicolon_Chunk (OneChunk (S_Chunk (ExtAdvS anyway_1_Adv (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron it_Pron) (PassVPSlash (SlashV2a go_after_1_V2)))))))))
 eng: I don't know what happened to it; anyway, it's gone
 swe: Jag vet inte vad som hände med det; i alla fall, det är borta
 bul: Не знам какво се е случило с него; Както и да е, това е изчезнало
@@ -11986,7 +11986,7 @@ swe: ångaren gick akterut vid halva av farten
 bul: параходът отиде назад на половината от скоростта
 key: 1 astern_1_Adv 00277302-r
 
-abs^ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN captain_1_N)) (AdvVP (AdvVP (AdvVP (UseV look_1_V) about_1_Adv) (InOrderToVP ASimul PPos he_Pron (ComplVQ see_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (UseN fuss_1_N))))))) astern_2_Adv)))) NoVoc
+abs^ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN captain_1_N)) (AdvVP (AdvVP (AdvVP (UseV look_1_V) about_1_Adv) (InOrderToVP ASimul PPos he_Pron (ComplVQ see_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (UseN fuss_1_N))))))) astern_2_Adv)))) NoVoc
 eng: the captain looked astern to see what the fuss was about
 swe: [captain_1_N] tittade [about_1_Adv] för att [see_VQ] [see_VQ] vad uppståndelset var akter
 bul: [captain_1_N] погледна [about_1_Adv] за да [see_VQ] какъв беше алармата на кърмата
@@ -12070,11 +12070,11 @@ swe: en kula gick vilse och dödade ett förbipasserare
 bul: куршум отиде настрани и уби минувач
 key: 1 astray_2_Adv 00498056-r /0@{Agent:5,Verb:21}
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPast ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (AdvVP (UseV sit_1_V) astride_1_Adv) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN chair_1_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPast ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (UseV sit_1_V) (PrepNP astride_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN chair_1_N))))))) NoVoc
 eng: she sat astride the chair
 swe: hon satt grensle stolen
 bul: тя седeше с крака от двете страни на стола
-key: 1 astride_1_Adv 00277404-r
+key: 1 astride_1_Prep 00277404-r
 
 abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumPl) (AdjCN (PositA astringent_2_A) (AdjCN (PositA cosmetic_2_A) (UseN lotion_1_N))))) NoVoc
 eng: astringent cosmetic lotions
@@ -15124,7 +15124,7 @@ swe: "I alla helt vackra objekt finns det en motsats av en del till en annan och
 bul: "Във всички съвършено красиви предмети се намира противопоставянето на една страна на друга и взаимното равновесие" - Джон Рускин
 key: 1 balance_3_N 05083996-n хармония пропорционалност
 
-abs* ChunkPhr (PlusChunk (S_Chunk (PredVPS (UsePron he_Pron) (UseVC (TTAnt TPastSimple ASimul) PPos (V2_V take_1_V2)))) (PlusChunk (IP_Chunk whatSg_IP) (OneChunk (S_Chunk (ConjS and_Conj (BaseS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (UseV want_V))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron i_Pron) (ComplSlash (SlashV2a get_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN balance_5_N)))))))))))
+abs* ChunkPhr (PlusChunk (S_Chunk (PredVPS (UsePron he_Pron) (UseVC (TTAnt TPastSimple ASimul) PPos (V2_V take_1_V2)))) (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (OneChunk (S_Chunk (ConjS and_Conj (BaseS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (UseV want_V))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron i_Pron) (ComplSlash (SlashV2a get_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN balance_5_N)))))))))))
 eng: he took what he wanted and I got the balance
 swe: Han tog vad han ville och jag fick balans
 bul: той взе това, което искаше, и аз имах баланс
@@ -15364,7 +15364,7 @@ swe: hans svar var inte även i det rätta området
 bul: неговият отговор дори не беше в правилната област
 key: 1 ballpark_2_N 05133331-n
 
-abs* ChunkPhr (PlusChunk (IP_Chunk whatSg_IP) (PlusChunk (Det_Chunk (DetQuant IndefArt NumSg)) (PlusChunk (Adv_Chunk bally_Adv) (PlusChunk lpar_Chunk (PlusChunk (Conj_Chunk or_Conj) (PlusChunk (VPI_Chunk (MkVPI (UseV blink_1_V))) (PlusChunk rpar_Chunk (OneChunk (CN_Sg_Chunk (UseN nuisance_1_N))))))))))
+abs* ChunkPhr (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PlusChunk (Det_Chunk (DetQuant IndefArt NumSg)) (PlusChunk (Adv_Chunk bally_Adv) (PlusChunk lpar_Chunk (PlusChunk (Conj_Chunk or_Conj) (PlusChunk (VPI_Chunk (MkVPI (UseV blink_1_V))) (PlusChunk rpar_Chunk (OneChunk (CN_Sg_Chunk (UseN nuisance_1_N))))))))))
 eng: what a bally (or blinking) nuisance
 swe: vad en boll (eller blinkande) olägenhet
 bul: какво представлява неудобство (или мигане)
@@ -17296,7 +17296,7 @@ swe: en vacker fest
 bul: хубаво парти
 key: 1 beautiful_1_A 00219320-a
 
-abs+ PhrUtt NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA beautiful_2_A) (UseN day_4_N)))))) NoVoc
+abs+ PhrUtt NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA beautiful_2_A) (UseN day_4_N)))))) NoVoc
 eng: what a beautiful day
 swe: vad en vacker dag
 bul: какъв хубав ден
@@ -17338,7 +17338,7 @@ swe: hennes före detta vän blev hennes sämsta fiende
 bul: нейният бивш приятел стана нейния най-лош враг
 key: 1 become_2_V2 02632685-v /0@{Agent:10,Verb:22,Theme:23}
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (UseV become_3_V)))) (ComplSlash (SlashV2a have_1_V2) (MassNP (UseN duration_2_N)))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (UseV become_3_V)))) (ComplSlash (SlashV2a have_1_V2) (MassNP (UseN duration_2_N)))))) NoVoc
 eng: What becomes has duration
 swe: vad som blir har varaktighet
 bul: какъвто възниква има продължителност
@@ -21490,7 +21490,7 @@ swe: rum och pension
 bul: стая и пансион
 key: 1 board_4_N 07580824-n
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (UseN feast_1_N)) (AdvVP (PassVPSlash (SlashV2a spread_1_V2)) (PrepNP upon_Prep (DetCN (DetQuant DefArt NumSg) (UseN board_6_N))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (UseN feast_3_N)) (AdvVP (PassVPSlash (SlashV2a spread_1_V2)) (PrepNP upon_Prep (DetCN (DetQuant DefArt NumSg) (UseN board_6_N))))))) NoVoc
 eng: a feast was spread upon the board
 swe: en fest spreds ut på bordet
 bul: пиршество беше разстелено по масата
@@ -22276,7 +22276,7 @@ swe: sångaren borde skjutsas upp på scenen genom en speciell anordning
 bul: певецът трябваше да бъде подбутван нагоре на сцената чрез специално приспособление
 key: 1 boost_5_V2 01518703-v
 
-abs: PhrUttMark NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (UseN boot_3_N))))) NoVoc ExclMark
+abs: PhrUttMark NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (UseN boot_3_N))))) NoVoc ExclMark
 eng: what a boot!
 swe: Vad en kick!
 bul: Какъв кеф!
@@ -22696,11 +22696,11 @@ swe: livfulla låtar
 bul: жизнени мелодии
 key: 1 bouncy_2_A 00808879-a
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSgNeut_IP (SlashVP (UsePron he_Pron) (SlashV2a do_1_V2))))) (UseComp (CompAdv (PrepNP beyond_1_Prep (DetCN (DetQuant DefArt NumPl) (PossNP (UseN bound_3_N) (MassNP (AdjCN (PositA acceptable_2_A) (UseN behaviour_1_N))))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashV2a do_1_V2))))) (UseComp (CompAdv (PrepNP beyond_1_Prep (DetCN (DetQuant DefArt NumPl) (PossNP (UseN bound_3_N) (MassNP (AdjCN (PositA acceptable_2_A) (UseN behaviour_1_N))))))))))) NoVoc
 eng: what he did was beyond the bounds of acceptable behavior
 swe: vad han gjorde var bortom gränsarna av acceptabelt beteende
 bul: каквото той направи беше отвъд границите на приемливо поведение
-key: 1 bound_3_N 05131322-n /0@{Verb:22}
+key: 1 bound_3_N 05131322-n /0@{Verb:25}
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN horse_1_N)) (AdvVP (AdvVP (UseV bound_1_V) across_1_Adv) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN meadow_N))))))) NoVoc
 eng: The horse bounded across the meadow
@@ -24028,7 +24028,7 @@ swe: rörde rum till landet att finna andning
 bul: придвижи на страната да намери дишане стая
 key: 1 breathing_space_2_N 13800301-n
 
-abs+ PhrUtt NoPConj (UttNP (MassNP (AdjCN (PastPartAP (VPSlashPrep (ComplVQ think_4_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron i_Pron) (SlashV2A have_5_V2A (PastPartAP (SlashV2a do_2_V2))))))) of_1_Prep)) (AdjCN (PositA breathless_1_A) (UseN at_2_N))))) NoVoc
+abs+ PhrUtt NoPConj (UttNP (MassNP (AdjCN (PastPartAP (VPSlashPrep (ComplVQ think_4_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron i_Pron) (SlashV2A have_5_V2A (PastPartAP (SlashV2a do_2_V2))))))) of_1_Prep)) (AdjCN (PositA breathless_1_A) (UseN at_2_N))))) NoVoc
 eng: breathless at thought of what I had done
 swe: andfådd at tänkt vad jag hade gjort
 bul: задъхан ат припомнен какъв имах направен аз
@@ -29614,7 +29614,7 @@ swe: killen håller bara på att göra det för någon docka
 bul: типът само го прави за някоя кукла
 key: 1 guy_1_N 10172934-n
 
-abs* ChunkPhr (PlusChunk (IP_Chunk whatSg_IP) (PlusChunk (NP_Acc_Chunk (DetCN (DetQuant IndefArt NumSg) (ApposCN (UseN cat_3_N) (UsePron she_Pron)))) (PlusChunk copula_Chunk (OneChunk exclmark_Chunk))))
+abs* ChunkPhr (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PlusChunk (NP_Acc_Chunk (DetCN (DetQuant IndefArt NumSg) (ApposCN (UseN cat_3_N) (UsePron she_Pron)))) (PlusChunk copula_Chunk (OneChunk exclmark_Chunk))))
 eng: what a cat she is!
 swe: vilken katt är hon!
 bul: каква котка е тя!
@@ -29740,7 +29740,7 @@ swe: katastrofal sjukdom
 bul: катастрофално заболяване
 key: 1 catastrophic_1_A 01165179-a
 
-abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron it_Pron) (AdvVP (ComplVA sound_1_VA (PositA good_1_A)) but_Adv)))) (PlusChunk (QS_Chunk (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (UseN catch_1_N))))) (OneChunk questmark_Chunk)))
+abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron it_Pron) (AdvVP (ComplVA sound_1_VA (PositA good_1_A)) but_Adv)))) (PlusChunk (QS_Chunk (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (UseN catch_1_N))))) (OneChunk questmark_Chunk)))
 eng: it sounds good but what's the catch?
 swe: det låter bra men vad är fångsten?
 bul: това звучи добре, но какъв е уловът?
@@ -29902,7 +29902,7 @@ swe: drabbas av stämningen
 bul: прихващай настроението
 key: 1 catch_12_V2 00544096-v
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (ComplVV manage_1_VV ASimul PPos (ReflVPSlash (SlashV2a catch_13_V2) ReflPron)) (PrepNP before_Prep (MassNP (SentCN (GerundCN (ComplSlash (SlashV2a tell_2_V2) (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN bossMasc_1_N)))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (UseComp (CompAdv (PrepNP on_1_Prep (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN mind_1_N))))))))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (ComplVV manage_1_VV ASimul PPos (ReflVPSlash (SlashV2a catch_13_V2) ReflPron)) (PrepNP before_Prep (MassNP (SentCN (GerundCN (ComplSlash (SlashV2a tell_2_V2) (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN bossMasc_1_N)))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (UseComp (CompAdv (PrepNP on_1_Prep (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN mind_1_N))))))))))))))) NoVoc
 eng: She managed to catch herself before telling her boss what was on her mind
 swe: hon lyckades att hejda sig sig före att berätta hennes chef vad som var på hennes sinne
 bul: тя успя да се спре преди казване нейния шеф какъвто беше на нейния ум
@@ -29998,7 +29998,7 @@ swe: Jag fångades i trafik och missade mötet
 bul: Аз бях хванат в трафик и пропуснах срещата
 key: 1 catch_29_V2 00461312-v /0@{Theme:5,Verb:18,Location:21} /0@{Experiencer:5,Verb:31,Stimulus:32}
 
-abs+ PhrUtt NoPConj (UttS (PredVPS (UsePron she_Pron) (ConjVPS but_2_Conj (BaseVPS (MkVPS (TTAnt TPastSimple ASimul) PNeg (ComplVQ know_1_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant (PossPron she_Pron) NumPl) (UseN classmateMasc_N)) (ProgrVPSlash (SlashV2a plot_1_V2))))))) (MkVPS (TTAnt TPastSimple ASimul) PPos (AdVVP finally_1_AdV (UseV catch_on_1_V))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (PredVPS (UsePron she_Pron) (ConjVPS but_2_Conj (BaseVPS (MkVPS (TTAnt TPastSimple ASimul) PNeg (ComplVQ know_1_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant (PossPron she_Pron) NumPl) (UseN classmateMasc_N)) (ProgrVPSlash (SlashV2a plot_1_V2))))))) (MkVPS (TTAnt TPastSimple ASimul) PPos (AdVVP finally_1_AdV (UseV catch_on_1_V))))))) NoVoc
 eng: She didn't know what her classmates were plotting but finally caught on
 swe: hon visste inte vad hennes klasskompisar smidade men fattade äntligen
 bul: тя не знаеше какъв заговорничиха нейните съученици а най-накрая схвана
@@ -30808,7 +30808,7 @@ swe: kände sig säker för framgången
 bul: почувства се уверен за успеха
 key: 1 certain_2_A 00337729-a уверен сигурен
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (UseComp (CompAP (PositA certain_3_A)))))) (UseComp (CompAdv (SubjS that_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN every_Det (UseN effect_1_N)) (ComplVV must_1_VV ASimul PPos (ComplSlash (SlashV2a have_1_V2) (DetCN (DetQuant IndefArt NumSg) (UseN cause_1_N)))))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (UseComp (CompAP (PositA certain_3_A)))))) (UseComp (CompAdv (SubjS that_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN every_Det (UseN effect_1_N)) (ComplVV must_1_VV ASimul PPos (ComplSlash (SlashV2a have_1_V2) (DetCN (DetQuant IndefArt NumSg) (UseN cause_1_N)))))))))))) NoVoc
 eng: what is certain is that every effect must have a cause
 swe: vad som är säkert är att varje effekt måste ha en orsak
 bul: какъвто е сигурен е че всеки ефект трябва да има причина
@@ -31282,7 +31282,7 @@ swe: ett inbitet förändrare av menyn
 bul: закоренял изменител на менюта
 key: 1 changerMasc_1_N 09632901-n
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (UseN channel_1_N)) (AdVVP (PositAdVAdj typical_3_A) (AdvVP (UseComp (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron youSgFem_Pron) (SlashV2a rent_4_V2)))))) (PrepNP from_Prep (DetCN (DetQuant IndefArt NumSg) (UseN (CompoundN telephone_1_N company_1_N))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (UseN channel_1_N)) (AdVVP (PositAdVAdj typical_3_A) (AdvVP (UseComp (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron youSgFem_Pron) (SlashV2a rent_4_V2)))))) (PrepNP from_Prep (DetCN (DetQuant IndefArt NumSg) (UseN (CompoundN telephone_1_N company_1_N))))))))) NoVoc
 eng: a channel is typically what you rent from a telephone company
 swe: en kanal är typiskt [CompQS] vad hyr du från ett telefonbolag
 bul: канал типично е [CompQS] какъв наемаш ти от телефонна компания
@@ -31528,7 +31528,7 @@ swe: den här dikten kan karakteriseras som en klagolåt för en död älskare
 bul: Тази поема може да бъде характеризирана като вопъл за мъртъв обожател
 key: 1 characterize_1_V2 00958719-v /0@{Agent:10,Verb:19,Theme:22,Attribute:27,Beneficiary:35} /0@{Theme:10,Verb:24,Attribute:27,Beneficiary:35}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (ComplSlash (SlashV2a characterize_2_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA venetian_A) (UseN painting_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2a characterize_2_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA venetian_A) (UseN painting_1_N))))))) NoVoc QuestMark
 eng: What characterizes a Venetian painting?
 swe: Vad kännetecknar en venetiansk målning?
 bul: Какъв характеризира венецианска картина?
@@ -34312,7 +34312,7 @@ swe: ett komplicerat problem krävande ett klart huvud
 bul: сложен проблем изискващ ясна глава
 key: 1 clear_2_A 00436905-a
 
-abs* ChunkPhr (PlusChunk neg_Chunk (PlusChunk (AP_Chunk (AdvAP (PositA clear_2_A) about_1_Adv)) (OneChunk (QS_Chunk (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (AdvVP (PassVPSlash (SlashV2a expect_1_V2)) (PrepNP of_1_Prep (UsePron we_Pron)))))))))
+abs* ChunkPhr (PlusChunk neg_Chunk (PlusChunk (AP_Chunk (AdvAP (PositA clear_2_A) about_1_Adv)) (OneChunk (QS_Chunk (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (PassVPSlash (SlashV2a expect_1_V2)) (PrepNP of_1_Prep (UsePron we_Pron)))))))))
 eng: not clear about what is expected of us
 swe: inte klart om vad som förväntas av oss
 bul: не е ясно какво се очаква от нас
@@ -38698,11 +38698,11 @@ swe: affärsrörelsekonkurrensen kan vara djävulsk emellanåt
 bul: бизнес конкуренцията може да бъде душегубеща понякога
 key: 1 competition_1_N 13859208-n
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplVV want_VV ASimul PPos (ComplVQ know_1_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant DefArt NumSg) (UseN competitionMasc_4_N)) (ProgrVPSlash (SlashV2a do_2_V2)))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplVV want_VV ASimul PPos (ComplVQ know_1_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant DefArt NumSg) (UseN competitionMasc_4_N)) (ProgrVPSlash (SlashV2a do_2_V2)))))))))) NoVoc
 eng: he wanted to know what the competition was doing
 swe: han ville veta vad konkurrenten gjorde
 bul: той поиска да знае какъв прави конкурентът
-key: 1 competitionMasc_4_N 10552570-n /0@{Experiencer:10,Verb:13,Theme:16} /0@{Experiencer:10,Verb:17,Topic:18} /0@{Agent:10,Verb:34}
+key: 1 competitionMasc_4_N 10552570-n /0@{Experiencer:10,Verb:13,Theme:16} /0@{Experiencer:10,Verb:17,Topic:18} /0@{Agent:10,Verb:37}
 
 abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumPl) (AdjCN (PositA competitive_1_A) (UseN game_1_N)))) NoVoc
 eng: competitive games
@@ -41152,7 +41152,7 @@ swe: betalningen består i mat
 bul: плащането се състои в храна
 key: 1 consist_2_V 02756729-v /0@{Agent:10,Verb:18,Location:21}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashPrep (PredVP (DetCN (DetQuant gen_Quant NumSg) (UseN love_1_N)) (UseV consist_2_V)) in_1_Prep)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashPrep (PredVP (DetCN (DetQuant gen_Quant NumSg) (UseN love_1_N)) (UseV consist_2_V)) in_1_Prep)))) NoVoc QuestMark
 eng: What does love consist in?
 swe: Vad består kärleken i?
 bul: В какъв се състои любовта?
@@ -41164,11 +41164,11 @@ swe: önskningar Are att tillfredsställas bara sol som långt stämmer överens
 bul: желания Аре да бъде задоволен само сол далеч се състоят с одобрен край
 key: 1 consist_3_V 02664128-v
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSgNeut_IP (SlashPrep (PredVP (DetCN (DetQuant this_Quant NumSg) (UseN dish_2_N)) (UseV consist_4_V)) of_1_Prep)))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashPrep (PredVP (DetCN (DetQuant this_Quant NumSg) (UseN dish_2_N)) (UseV consist_4_V)) of_1_Prep)))) NoVoc QuestMark
 eng: What does this dish consist of?
 swe: Vad består den här rätten av?
 bul: От какво се състои това ястие?
-key: 1 consist_4_V 02639437-v /0@{Agent:13,Verb:20}
+key: 1 consist_4_V 02639437-v /0@{Agent:16,Verb:23}
 
 abs: PhrUtt NoPConj (UttS (AdvS (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN dough_1_N)) (ComplSlash (SlashV2a have_1_V2) (DetCN (DetQuant IndefArt (NumCard enoughSg_Card)) (UseN consistency_1_N)))))) (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron it_Pron) (AdvVP ready_VP (InOrderToVP ASimul PPos he_Pron (UseV bake_3_V))))))) NoVoc
 eng: when the dough has enough consistency it is ready to bake
@@ -43738,10 +43738,10 @@ swe: korrektt beteende
 bul: правилно поведение
 key: 1 correct_2_A 01885314-a
 
-abs+ PhrUttMark NoPConj (UttIP (AdvIP (AdvIP (IdetIP (IdetQuant (GenIP whatSg_IP) NumSg)) (TimeNP (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA right_10_A) (UseN word_1_N))))) (PrepNP for_Prep (UseDAP (DetDAP (DetQuant this_Quant NumSg)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPFem (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (AdvCN (AdjCN (PositA right_10_A) (UseN word_1_N)) (PrepNP for_Prep (UseDAP (DetDAP (DetQuant this_Quant NumSg))))))))) NoVoc QuestMark
 eng: what's the right word for this?
-swe: [GenIP] Vad det rätta ordet för det här?
-bul: [GenIP] Какъв правилната дума за това?
+swe: Vad är det rätta ordet för det här?
+bul: Каква е правилната дума за това?
 key: 1 right_10_A 01885517-a
 
 abs: PhrUtt NoPConj (UttImpSg PPos (ImpVP (ComplSlash (SlashV2a correct_1_V2) (DetCN (DetQuant DefArt NumPl) (UseN mistake_1_N))))) NoVoc
@@ -43828,7 +43828,7 @@ swe: jag kan inte korrelera de här två bitarna av information
 bul: аз не мога да съотнасям тези две парчета на информация
 key: 1 correlate_2_V2 00715901-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (AdvNP (DetCN (DetQuant DefArt NumSg) (UseN correlation_2_N)) (PrepNP between_Prep (DetCN (DetQuant that_Quant (NumCard (NumNumeral (num (pot4as5 (pot3as4 (pot2as3 (pot1as2 (pot0as1 (pot0 n2)))))))))) (UseN variable_2_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (AdvNP (DetCN (DetQuant DefArt NumSg) (UseN correlation_2_N)) (PrepNP between_Prep (DetCN (DetQuant that_Quant (NumCard (NumNumeral (num (pot4as5 (pot3as4 (pot2as3 (pot1as2 (pot0as1 (pot0 n2)))))))))) (UseN variable_2_N))))))) NoVoc QuestMark
 eng: what is the correlation between those two variables?
 swe: Vad är korrelationen mellan de där två variablerna?
 bul: Какъв е корелацията между онези две променливи?
@@ -46522,11 +46522,11 @@ swe: byggnaden föll sönder efter explosionen
 bul: сградата се разпадна след експлозията
 key: 1 crumble_1_V 02045722-v
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumPl) (UseN cookie_3_N)) (UseV crumble_2_V)))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumPl) (UseN cookie_1_N)) (UseV crumble_2_V)))) NoVoc
 eng: The cookies crumbled
-swe: kakorna sönderdelade
-bul: бисквитките се разпаднаха
-key: 1 crumble_2_V 00398311-v upplösa söndersmula sönderdela smula smula sönder lösa upp
+swe: kexen sönderdelades
+bul: курабиите се разпаднаха
+key: 1 crumble_2_V 00398311-v
 
 abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN sphinx_3_N)) (ProgrVP (UseV crumble_2_V))))) NoVoc
 eng: The Sphinx is crumbling
@@ -46534,10 +46534,10 @@ swe: Sfinxen håller på att sönderdela
 bul: Сфинксът се разпада
 key: 1 crumble_2_V 00398311-v other_cos-45.4/37@{Patient:10,Verb:18}
 
-abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumPl) (AdjCN (PositA crumbly_A) (UseN cookie_3_N)))) NoVoc
+abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumPl) (AdjCN (PositA crumbly_A) (UseN cookie_1_N)))) NoVoc
 eng: crumbly cookies
-swe: smuliga kakor
-bul: ронливи бисквитки
+swe: smuliga kexen
+bul: ронливи курабии
 key: 1 crumbly_A 00712182-a
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdvVP (ComplSlash (SlashV2a hear_1_V2) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN crunch_1_N) (DetCN (DetQuant IndefArt NumPl) (UseN footstep_1_N))))) (PrepNP on_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN (CompoundN gravel_N path_2_N)))))))) NoVoc
@@ -47452,7 +47452,7 @@ swe: dämpa slaget
 bul: смекчи удара
 key: 1 cushion_V2 01579748-v /0@{Verb:8,Theme:9}
 
-abs: PhrUttMark NoPConj (UttIP (AdvIP whatSgFem_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA cushy_A) (UseN job_2_N)))))) NoVoc ExclMark
+abs: PhrUttMark NoPConj (UttIP (AdvIP (IdetIPFem (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA cushy_A) (UseN job_2_N)))))) NoVoc ExclMark
 eng: what a cushy job!
 swe: vad ett bekvämt jobb!
 bul: каква лека задача!
@@ -48814,7 +48814,7 @@ swe: "en konkret och dödlig händelse" - C.W.Shumaker
 bul: "конкретно и датиращо събитие" - C.W.Shumaker
 key: 1 datable_A 00684686-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (AdvNP (DetCN (DetQuant DefArt NumSg) (UseN date_1_N)) today_2_Adv)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (AdvNP (DetCN (DetQuant DefArt NumSg) (UseN date_1_N)) today_2_Adv)))) NoVoc QuestMark
 eng: what is the date today?
 swe: Vad är datumet idag?
 bul: Какъв е датата днес?
@@ -51070,11 +51070,11 @@ swe: Definiera "sorg"
 bul: Определете "тъга"
 key: 1 define_2_V2 00959410-v определям определя дефинирам ge definition definiera
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSgNeut_IP (ComplSlash (SlashV2a define_3_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA good_1_A) (UseN wine_1_N))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2a define_3_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA good_1_A) (UseN wine_1_N))))))) NoVoc QuestMark
 eng: What defines a good wine?
 swe: Vad definierar ett bra vin?
 bul: Какво определя добро вино?
-key: 1 define_3_V2 02704161-v /0@{Agent:10,Verb:13,Theme:14}
+key: 1 define_3_V2 02704161-v /0@{Agent:10,Verb:16,Theme:17}
 
 abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN tree_1_N)) (UseComp (CompAP (AdAP (PositAdAAdj clear_9_A) (PastPartAgentAP (SlashV2a define_4_V2) (DetCN (DetQuant DefArt NumSg) (UseN light_1_N))))))))) NoVoc
 eng: The tree was clearly defined by the light
@@ -53836,7 +53836,7 @@ swe: senaste utvecklingar i Irak
 bul: неотдавнашни развития в Ирак
 key: 1 development_4_N 07438160-n
 
-abs+ PhrUttMark NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PresPartAP (UseV revolt_1_V)) (UseN development_4_N)))))) NoVoc ExclMark
+abs+ PhrUttMark NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PresPartAP (UseV revolt_1_V)) (UseN development_4_N)))))) NoVoc ExclMark
 eng: what a revolting development!
 swe: Vad en upprörande utveckling!
 bul: Какъв въставащо развитие!
@@ -53920,7 +53920,7 @@ swe: han kändes igen av devisen på sin sköld
 bul: той беше разпознат от девиза на своя щит
 key: 1 device_5_N 03190246-n
 
-abs+ PhrUtt NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN devil_3_N))))) NoVoc
+abs+ PhrUtt NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN devil_3_N))))) NoVoc
 eng: what the devil
 swe: vad djävulen
 bul: какъв дявола
@@ -55156,7 +55156,7 @@ swe: vi stannade i ett fjuttigt gammalt hotell
 bul: ние останахме в незначителен стар хотел
 key: 1 dinky_1_A 01395848-a
 
-abs+ PhrUtt NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA dinky_2_A) (AdjCN (PositA little_8_A) (UseN hat_1_N))))))) NoVoc
+abs+ PhrUtt NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA dinky_2_A) (AdjCN (PositA little_8_A) (UseN hat_1_N))))))) NoVoc
 eng: what a dinky little hat
 swe: vad en nätt liten hatt
 bul: какъв изящна малка шапка
@@ -55798,7 +55798,7 @@ swe: han beklagade grekiska försvinnande från läroplaner
 bul: той изрази съжаление относно изчезването на гръцки от учебните програми
 key: 1 disappearance_4_N 07350946-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (AdvVP (AdvVP (UseComp (CompAP (PositA responsible_2_A))) (PrepNP for_Prep (DetCN (DetQuant DefArt NumSg) (UseN disappearance_4_N)))) (PrepNP of_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN rainforest_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (AdvVP (UseComp (CompAP (PositA responsible_2_A))) (PrepNP for_Prep (DetCN (DetQuant DefArt NumSg) (UseN disappearance_4_N)))) (PrepNP of_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN rainforest_1_N))))))) NoVoc QuestMark
 eng: what was responsible for the disappearance of the rainforest?
 swe: Vad var ansvarigt för försvinnandet av regnskogen?
 bul: Какъв беше отговорен за изчезването от дъждовната гора?
@@ -56032,11 +56032,11 @@ swe: modern var stående och disciplinär
 bul: майката беше строга и дисциплинарна
 key: 1 disciplinary_3_A 01303596-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIAdv (PrepIP in_5_Prep (AdvIP whatSg_IP (TimeNP (MassNP (UseN discipline_1_N)))))) (DetCN (DetQuant (PossPron he_Pron) NumSg) (UseN doctorate_N))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIAdv (PrepIP in_5_Prep (IdetCN (IdetQuant what_IQuant NumSg) (UseN discipline_1_N)))) (DetCN (DetQuant (PossPron he_Pron) NumSg) (UseN doctorate_N))))) NoVoc QuestMark
 eng: in what discipline is his doctorate?
 swe: I vad disciplin är hans doktorsgrad?
-bul: В какъв дисциплина е неговият докторат?
-key: 1 discipline_1_N 06005806-n предмет дисциплина ämnesområde verksamhetsområde sektor område kunskapsområde gren fack disciplin bransch
+bul: В каква дисциплина е неговият докторат?
+key: 1 discipline_1_N 06005806-n
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdVVP (PositAdVAdj quick_1_A) (ComplSlash (SlashV2a learn_1_V2) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN discipline_2_N) (DetCN (DetQuant gen_Quant NumSg) (UseN (CompoundN prison_1_N routine_1_N)))))))))) NoVoc
 eng: he quickly learned the discipline of prison routine
@@ -58216,7 +58216,7 @@ swe: jag gjorde den här delen i trä för att uttrycka min kärlek för skogen
 bul: аз правих това парче в дърво за да изразя своята любов за гората
 key: 1 do_8_V2 01622033-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (ComplSlash (SlashV2V make_4_V2V ASimul PPos (ComplSlash (SlashV2a do_9_V2) (DetCN (DetQuant this_Quant NumSg) (UseN way_1_N)))) (UsePron she_Pron))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2V make_4_V2V ASimul PPos (ComplSlash (SlashV2a do_9_V2) (DetCN (DetQuant this_Quant NumSg) (UseN way_1_N)))) (UsePron she_Pron))))) NoVoc QuestMark
 eng: What makes her do this way?
 swe: Vad får henne att göra det här sättet?
 bul: Какъв я накарва да се държи като този начин?
@@ -58600,7 +58600,7 @@ swe: att göra en hobby av huslighet
 bul: правене хоби на домашен бит
 key: 1 domesticity_2_N 00409896-n
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSgNeut_IP) (DetCN (DetQuant (PossPron he_Pron) NumSg) (AdjCN (PositA legal_1_A) (UseN residence_1_N)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant (PossPron he_Pron) NumSg) (AdjCN (PositA legal_1_A) (UseN residence_1_N)))))) NoVoc QuestMark
 eng: what's his legal residence?
 swe: vad är hans lagliga residens?
 bul: какво е неговото легално местожителство?
@@ -60868,7 +60868,7 @@ swe: hon håller på att sträva vid sin doktorala avhandling på
 bul: тя се труа постоянно на своя докторски тезис
 key: 1 drive_10_V 02412046-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashPrep (PredVP (UsePron youSgFem_Pron) (ProgrVP (UseV drive_11_V))) at_7_Prep)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashPrep (PredVP (UsePron youSgFem_Pron) (ProgrVP (UseV drive_11_V))) at_7_Prep)))) NoVoc QuestMark
 eng: What are you driving at?
 swe: Vad håller du på att köra mot?
 bul: По какъв намекваш ти?
@@ -61600,7 +61600,7 @@ swe: han har en tvivelaktig meritlista verkligen
 bul: той има съмнителна постижения наистина
 key: 1 dubious_2_A 01923360-a
 
-abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (UseDAP (DetDAP (DetQuant IndefArt NumSg))) (SlashV2A find_5_V2A (PositA uncertain_1_A))) (TimeNP (DetCN (DetQuant DefArt NumSg) (AdjCN (PastPartAP (SlashV2A find_5_V2A (ConjAP or_Conj (BaseAP (PositA dubious_2_A) (AdvAP (PositA downright_2_A) false_Adv))))) (UseN other_N)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UseDAP (DetDAP (DetQuant IndefArt NumSg))) (SlashV2A find_5_V2A (PositA uncertain_1_A))) (TimeNP (DetCN (DetQuant DefArt NumSg) (AdjCN (PastPartAP (SlashV2A find_5_V2A (ConjAP or_Conj (BaseAP (PositA dubious_2_A) (AdvAP (PositA downright_2_A) false_Adv))))) (UseN other_N)))))))) NoVoc
 eng: what one found uncertain the other found dubious or downright false
 swe: vad fann ett det tvivelaktig eller rättfram trolöst funna andra osäkert
 bul: какъв намери за несигурен едно другия намерен за съмнителен или отявлен вероломно
@@ -63130,7 +63130,7 @@ swe: hon höll på att äta en banan
 bul: тя яде банан
 key: 1 eat_1_V2 01170802-v eat-39.1-1/988@{Agent:10,Verb:15,Patient:16}
 
-abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (ComplSlash (SlashV2a do_1_V2) (UsePron youSgFem_Pron))))) (ComplSlash (AdvVPSlash (SlashV2a eat_1_V2) (PrepNP for_Prep (MassNP (UseN dinner_1_N)))) (DetCN (DetQuant gen_Quant NumSg) (AdjCN (PositA last_1_A) (UseN night_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2a do_1_V2) (UsePron youSgFem_Pron))))) (ComplSlash (AdvVPSlash (SlashV2a eat_1_V2) (PrepNP for_Prep (MassNP (UseN dinner_1_N)))) (DetCN (DetQuant gen_Quant NumSg) (AdjCN (PositA last_1_A) (UseN night_1_N))))))) NoVoc QuestMark
 eng: What did you eat for dinner last night?
 swe: Vad som gjorde dig äter den förra natten för middag?
 bul: Каквото те направи яде за вечеря миналата нощ?
@@ -63154,13 +63154,13 @@ swe: den här hunden äter inte vissa slag av kött
 bul: това куче не яде определени видове месо
 key: 1 eat_3_V2 01182162-v eat-39.1-1/988@{Agent:10,Verb:18,Patient:19}
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSgNeut_IP (SlashVP (DetCN (DetQuant gen_Quant NumPl) (UseN whale_2_N)) (SlashV2a eat_3_V2))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant gen_Quant NumPl) (UseN whale_2_N)) (SlashV2a eat_3_V2))))) NoVoc QuestMark
 eng: What do whales eat?
 swe: vad äter valarna?
 bul: какво ядат китовете?
 key: 1 eat_3_V2 01182162-v
 
-abs+ PhrUttMark NoPConj (UttIP (GenModIP NumSg whatSgNeut_IP (GerundCN (ComplSlash (SlashV2a eat_4_V2) (UsePron youSgFem_Pron))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttIP (GenModIP NumSg (IdetIP (IdetQuant what_IQuant NumSg)) (GerundCN (ComplSlash (SlashV2a eat_4_V2) (UsePron youSgFem_Pron))))) NoVoc QuestMark
 eng: What's eating you?
 swe: [GenModIP] Vad att gnaga dig?
 bul: [GenModIP] Какво ядяне?
@@ -64780,7 +64780,7 @@ swe: tjuven undgådde polisen
 bul: крадецът избягна полицията
 key: 1 elude_1_V2 02078305-v avoid-52/144@{Agent:10,Verb:18,Theme:19}
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSgNeut_IP (AdvSlash (SlashVP (UsePron youSgFem_Pron) (ProgrVPSlash (SlashV2a see_2_V2))) (PrepNP in_1_Prep (UsePron he_Pron)))))) (ComplSlash (SlashV2a elude_2_V2) (UsePron i_Pron))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron youSgFem_Pron) (ProgrVPSlash (SlashV2a see_2_V2))) (PrepNP in_1_Prep (UsePron he_Pron)))))) (ComplSlash (SlashV2a elude_2_V2) (UsePron i_Pron))))) NoVoc
 eng: What you are seeing in him eludes me
 swe: vad du inser i honom undgår mig ens förstånd
 bul: каквото ти виждаш в него ме убягва
@@ -65062,7 +65062,7 @@ swe: figurinerna förutser uppkomsten av skulptering i Grekland
 bul: фигурките предвещават възникването на скулптура в Гърция
 key: 1 emergence_1_N 07339273-n indicate-78/96@{Cause:10,Verb:18,Topic:19}
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdVVP never_1_AdV (ComplVQ know_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (AdvVP (ComplSlash (SlashV2a do_1_V2) (DetCN (DetQuant IndefArt NumSg) (UseN emergency_1_N))) in_2_Adv)))))))) NoVoc
+abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (AdVVP never_1_AdV (ComplVQ know_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (AdvVP (ComplSlash (SlashV2a do_1_V2) (DetCN (DetQuant IndefArt NumSg) (UseN emergency_1_N))) in_2_Adv)))))))) NoVoc
 eng: he never knew what to do in an emergency
 swe: han [know_VQ] aldrig [know_VQ] vilka [to_Adv] som gör ett nödfall [in_2_Adv]
 bul: той никога не [know_VQ] какви [to_Adv] правят спешност [in_2_Adv]
@@ -66322,7 +66322,7 @@ swe: Den här sparslanten ska säkerställa en trevlig pension för oss
 bul: Този спестовен фонд ще осигури хубаво пенсиониране за нас
 key: 1 ensure_1_V2 00892111-v ensure-99/546@{Cause:10,Verb:19,Theme:20,Beneficiary:31}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant this_Quant NumSg) (UseN move_1_N)) (SlashV2a entail_2_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant this_Quant NumSg) (UseN move_1_N)) (SlashV2a entail_2_V2))))) NoVoc QuestMark
 eng: What does this move entail?
 swe: Vad medför det här draget?
 bul: Какъв налага този ход?
@@ -66748,7 +66748,7 @@ swe: epilitiska mossor
 bul: епилитни мъхове
 key: 1 epilithic_A 02731701-a
 
-abs+ PhrUtt NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (AdjCN (SentAP (PastPartAP (SlashV2a tell_3_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (AdvVP (AdVVP eventually_AdV (UseV happen_1_V)) (PrepNP to_3_Prep (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA main_2_A) (UseN character_1_N))))))))) (UseN epilogue_2_N)))) NoVoc
+abs+ PhrUtt NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (AdjCN (SentAP (PastPartAP (SlashV2a tell_3_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (AdVVP eventually_AdV (UseV happen_1_V)) (PrepNP to_3_Prep (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA main_2_A) (UseN character_1_N))))))))) (UseN epilogue_2_N)))) NoVoc
 eng: the epilogue told what eventually happened to the main characters
 swe: den epilogen berättade vad som i slutet hände till de huvudsakliga karaktärerna
 bul: епилогът казан какъвто накрая се случи към основните герои
@@ -67480,7 +67480,7 @@ swe: uppskattande tillgångar
 bul: оценими активи
 key: 1 estimable_3_A 00302292-a
 
-abs* ChunkPhr (PlusChunk (NP_Acc_Chunk (DetCN (DetQuant IndefArt NumSg) (UseN estimate_1_N))) (PlusChunk (IAdv_Chunk (PrepIP of_1_Prep whatSg_IP)) (OneChunk (S_Chunk (UseCl (TTAnt TCond ASimul) PPos (PredVP (UsePron it_Pron) (UseV cost_V)))))))
+abs* ChunkPhr (PlusChunk (NP_Acc_Chunk (DetCN (DetQuant IndefArt NumSg) (UseN estimate_1_N))) (PlusChunk (IAdv_Chunk (PrepIP of_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg)))) (OneChunk (S_Chunk (UseCl (TTAnt TCond ASimul) PPos (PredVP (UsePron it_Pron) (UseV cost_V)))))))
 eng: an estimate of what it would cost
 swe: en uppskattning av vad det skulle kosta
 bul: оценка за това какво би струвало
@@ -71680,7 +71680,7 @@ swe: en nyckelfaktor i hennes framgång
 bul: ключов фактор в нейния успех
 key: 1 factor_2_N 05877576-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatPl_IP) (AdvNP (DetCN (DetQuant DefArt (NumCard (NumDecimal (PosDecimal (IDig D_4))))) (UseN factor_3_N)) (PrepNP of_3_Prep (UseDAP (DetDAP (DetQuant IndefArt (NumCard (NumDecimal (PosDecimal (IDig D_6)))))))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumPl))) (AdvNP (DetCN (DetQuant DefArt (NumCard (NumDecimal (PosDecimal (IDig D_4))))) (UseN factor_3_N)) (PrepNP of_3_Prep (UseDAP (DetDAP (DetQuant IndefArt (NumCard (NumDecimal (PosDecimal (IDig D_6)))))))))))) NoVoc QuestMark
 eng: what are the 4 factors of 6?
 swe: Vilka är de 4 faktorerna för 6?
 bul: Какви са 4те фактора за 6?
@@ -74602,7 +74602,7 @@ swe: jag ogillade honom och känslan var ömsesidig
 bul: аз го мразих и чувството беше взаимно
 key: 1 feeling_1_N 00026390-n admire-31.2/1373@{Experiencer:13,Verb:17,Stimulus:18}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatPl_IP) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumPl) (UseN feeling_2_N)) (PrepNP about_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN crisis_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumPl))) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumPl) (UseN feeling_2_N)) (PrepNP about_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN crisis_1_N))))))) NoVoc QuestMark
 eng: what are your feelings about the crisis?
 swe: Vilka är dina känslor om krisen?
 bul: Какви са твоите чувства за кризата?
@@ -74722,7 +74722,7 @@ swe: han valdes en medlem av den amerikanska fysiologiska föreningen
 bul: той беше избран член на американската физиологична асоциация
 key: 1 fellowMasc_5_N 10103295-n /0@{Theme:10,Verb:14,Recipient:15}
 
-abs+ PhrUttMark NoPConj (UttQS (SQuestVPS (MassNP (UseN say_N)) (ConjVPS comma_Conj (BaseVPS (MkVPS ? ? (UseComp (CompNP (DetCN (ConjDet comma_Conj (BaseDAP (DetDAP (DetQuant IndefArt NumPl)) (DetDAP (DetQuant gen_Quant NumSg)))) (UseN fellow_6_N))))) (MkVPS ? ? (UseComp (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (AdvVP (UseComp (CompNP (UsePron youSgFem_Pron))) (GerundAdv (UseV do_7_V)))))))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (SQuestVPS (MassNP (UseN say_N)) (ConjVPS comma_Conj (BaseVPS (MkVPS ? ? (UseComp (CompNP (DetCN (ConjDet comma_Conj (BaseDAP (DetDAP (DetQuant IndefArt NumPl)) (DetDAP (DetQuant gen_Quant NumSg)))) (UseN fellow_6_N))))) (MkVPS ? ? (UseComp (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (UseComp (CompNP (UsePron youSgFem_Pron))) (GerundAdv (UseV do_7_V)))))))))))) NoVoc QuestMark
 eng: Say, fellow, what are you doing?
 swe: [SQuestVPS] Talan ? ? är?
 bul: [SQuestVPS] Дума ? ? съм [ConjDet], [BaseDAP] едни той приятел, ? ? съм [CompQS] какъв е теб стигайки?
@@ -82102,7 +82102,7 @@ swe: hon fick ett anseende som en omodern och tråkig kvinna
 bul: тя получи репутация като повлекана
 key: 1 frump_N 10133978-n
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (AdVVP (PositAdVAdj ultimate_2_A) (ComplSlash (SlashV2a frustrate_1_V2) (DetCN every_Det (UseN challengerMasc_N))))))) (UseComp (CompNP (GenModNP NumSg (UsePN ruth_2_PN) (AdjCN (PositA amazing_2_A) (UseN (CompoundN (monthN september_Month) surge_2_N))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdVVP (PositAdVAdj ultimate_2_A) (ComplSlash (SlashV2a frustrate_1_V2) (DetCN every_Det (UseN challengerMasc_N))))))) (UseComp (CompNP (GenModNP NumSg (UsePN ruth_2_PN) (AdjCN (PositA amazing_2_A) (UseN (CompoundN (monthN september_Month) surge_2_N))))))))) NoVoc
 eng: What ultimately frustrated every challenger was Ruth's amazing September surge
 swe: vad som slutligt omintetgjorde varje utmanare var Ruths fantastiska septembersvallvåg
 bul: какъвто крайно осуети всеки предизвикател беше удивителната септемврийска вълна на Рут
@@ -82126,7 +82126,7 @@ swe: steka pannkakorna
 bul: пържи палачинките
 key: 1 fry_2_V2 00326129-v cooking-45.3/960@{Verb:8,Patient:9}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (AdvVP (AdvVP (ComplSlash (SlashV2a take_2_V2) (UsePron youSgFem_Pron)) (AdAdv so_1_AdA fucking_Adv)) (PositAdvAdj long_1_A))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (AdvVP (ComplSlash (SlashV2a take_2_V2) (UsePron youSgFem_Pron)) (AdAdv so_1_AdA fucking_Adv)) (PositAdvAdj long_1_A))))) NoVoc QuestMark
 eng: what took you so fucking long?
 swe: Vad tog dig så jävla långt?
 bul: Какъв те отне толкова шибано дълго?
@@ -84520,7 +84520,7 @@ swe: slaget träffade honom i ryggen
 bul: ударът го улучва в гърба
 key: 1 get_19_V2 01403769-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a get_20_V2)) (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (ComplSlash (SlashV2a add_up_3_V2) (DetCN (DetQuant this_Quant NumPl) (UseN number_2_N)))))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a get_20_V2)) (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (ComplSlash (SlashV2a add_up_3_V2) (DetCN (DetQuant this_Quant NumPl) (UseN number_2_N)))))))))) NoVoc QuestMark
 eng: What do you get when you add up these numbers?
 swe: Vad får du när du lägger ihop de här talen?
 bul: Какъв получаваш ти когато ти събираш тези числа?
@@ -84538,7 +84538,7 @@ swe: Var anskaffade hon de här nyheterna?
 bul: Къде придоби тези новини тя?
 key: 1 get_21_V2 02364339-v
 
-abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (ComplSlash (SlashV2a do_1_V2) (UsePron youSgFem_Pron))))) (ComplSlash (AdvVPSlash (SlashV2a get_22_V2) (PrepNP at_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN toy_1_N)))) (MassNP (UseN store_1_N)))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2a do_1_V2) (UsePron youSgFem_Pron))))) (ComplSlash (AdvVPSlash (SlashV2a get_22_V2) (PrepNP at_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN toy_1_N)))) (MassNP (UseN store_1_N)))))) NoVoc QuestMark
 eng: What did you get at the toy store?
 swe: Vad som gjorde dig köpar affär vid leksaken?
 bul: Какъвто те направи купува на играчката магазин?
@@ -85192,7 +85192,7 @@ swe: hon gav mig en smutsig framtoning
 bul: тя ми даде мръсен изглед
 key: 1 give_7_V3 01062189-v
 
-abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (ComplSlash (SlashV2a will_2_V2) (UsePron youSgFem_Pron))))) (AdvVP (ComplSlash (SlashV2a give_8_V2) (UsePron she_Pron)) (PrepNP for_Prep (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN birthday_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (ComplSlash (SlashV2a will_2_V2) (UsePron youSgFem_Pron))))) (AdvVP (ComplSlash (SlashV2a give_8_V2) (UsePron she_Pron)) (PrepNP for_Prep (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN birthday_1_N))))))) NoVoc QuestMark
 eng: What will you give her for her birthday?
 swe: Vad som önskar dig skänkar henne för hennes födelsedag?
 bul: Какъвто те желае я дава за нейния рожден ден?
@@ -85432,7 +85432,7 @@ swe: Domaren gav mig 10 år
 bul: Съдията ми даде 10 години
 key: 1 give_41_V3 00750622-v /0@{Agent:10,Verb:18,Recipient:19,Theme:21}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (UseV give_42_V)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (UseV give_42_V)))) NoVoc QuestMark
 eng: what gives?
 swe: Vad förekommer?
 bul: Какъв се случва?
@@ -85924,7 +85924,7 @@ swe: den dystra skogen
 bul: мрачната гора
 key: 1 gloomy_1_A 00276630-a
 
-abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdvAP (PositA gloomy_2_A) (PrepNP at_5_Prep (DetCN (DetQuant DefArt NumSg) (UseN thought_1_N)))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP of_1_Prep whatSg_IP) (PredVP (UsePron he_Pron) (ComplVV have_5_VV ASimul PPos (UseV face_V)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdvAP (PositA gloomy_2_A) (PrepNP at_5_Prep (DetCN (DetQuant DefArt NumSg) (UseN thought_1_N)))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP of_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PredVP (UsePron he_Pron) (ComplVV have_5_VV ASimul PPos (UseV face_V)))))))) NoVoc
 eng: gloomy at the thought of what he had to face
 swe: dyster vid tanken av vad han borde våga
 bul: потискащ пред мисълта от какъвто той трябваше да гледа
@@ -87016,7 +87016,7 @@ swe: för din egna nytta
 bul: за твоята собствена полза
 key: 1 good_1_N 05167108-n
 
-abs+ PhrUttMark NoPConj (UttIP (AdvIP (IdetIP (IdetQuant (GenIP whatSg_IP) NumSg)) (TimeNP (DetCN (DetQuant DefArt NumSg) (PossNP (UseN good_1_N) (MassNP (GerundCN (UseV worry_1_V)))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttIP (AdvIP (IdetIP (IdetQuant (GenIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) NumSg)) (TimeNP (DetCN (DetQuant DefArt NumSg) (PossNP (UseN good_1_N) (MassNP (GerundCN (UseV worry_1_V)))))))) NoVoc QuestMark
 eng: what's the good of worrying?
 swe: [GenIP] Vad nyttan av att oroa sig?
 bul: [GenIP] Какъв ползата на притесняване?
@@ -87472,11 +87472,11 @@ swe: vete är en säd som odlas i Kansas
 bul: пшеница е зърно което е отгледано в Канзас
 key: 1 grain_8_N 12161902-n
 
-abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (ExistNPAdv (DetCN (DetQuant IndefArt NumSg) (UseN grain_9_N)) (PrepNP of_1_Prep (MassNP (SentCN (UseN truth_2_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP in_1_Prep whatSg_IP) (PredVP (UsePron he_Pron) (UseV say_5_V))))))))))) NoVoc
+abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (ExistNPAdv (DetCN (DetQuant IndefArt NumSg) (UseN grain_9_N)) (PrepNP of_1_Prep (MassNP (SentCN (UseN truth_2_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP in_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PredVP (UsePron he_Pron) (UseV say_5_V))))))))))) NoVoc
 eng: there was a grain of truth in what he said
 swe: det fanns en gnutta av sanning i vad han sade
 bul: има зрънце от истина в какъвто той каза
-key: 1 grain_9_N 05114622-n /0@{Agent:33,Verb:36}
+key: 1 grain_9_N 05114622-n /0@{Agent:36,Verb:39}
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a have_1_V2) (DetCN (DetQuant IndefArt NumSg) (PossNP (UseN grain_9_N) (MassNP (UseN sense_4_N)))))))) NoVoc
 eng: he does not have a grain of sense
@@ -88108,10 +88108,10 @@ swe: lysten för berömmelse
 bul: алчен за слава
 key: 1 greedy_for_A2 00891770-a
 
-abs: PhrUtt NoPConj (UttImpSg PNeg (ImpVP (AdvVP (UseComp (CompAP (PositA greedy_3_A))) (PrepNP with_Prep (DetCN (DetQuant DefArt NumPl) (UseN cookie_3_N)))))) NoVoc
+abs: PhrUtt NoPConj (UttImpSg PNeg (ImpVP (AdvVP (UseComp (CompAP (PositA greedy_3_A))) (PrepNP with_Prep (DetCN (DetQuant DefArt NumPl) (UseN cookie_1_N)))))) NoVoc
 eng: don't be greedy with the cookies
-swe: var inte glupsk med kakorna
-bul: не бъди алчен с бисквитките
+swe: var inte glupsk med kexen
+bul: не бъди алчен с курабиите
 key: 1 greedy_3_A 00011179-a
 
 abs: PhrUtt NoPConj (UttNP (MassNP (AdjCN (PositA greek_A) (UseN mythology_1_N)))) NoVoc
@@ -90352,7 +90352,7 @@ swe: en förrådd av ett ord av en händelse överhörd
 bul: издаден от дума случайно дочут
 key: 1 haply_Adv 00355281-r
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (ProgrVP (UseV happen_1_V))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (ProgrVP (UseV happen_1_V))))) NoVoc QuestMark
 eng: What is happening?
 swe: Vad håller på att hända?
 bul: Какъв се случва?
@@ -90562,7 +90562,7 @@ swe: han går knappt någonsin fiske
 bul: той едва някога отива риболов
 key: 1 hardly_2_AdV 00003317-r
 
-abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVV can_2_VV ASimul PPos (AdVVP hardly_2_AdV (UseV hear_1_V)))))) (PlusChunk (IP_Chunk whatSg_IP) (OneChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron she_Pron) (UseComp (CompNP (MassNP (UseN saying_N))))))))))
+abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVV can_2_VV ASimul PPos (AdVVP hardly_2_AdV (UseV hear_1_V)))))) (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (OneChunk (S_Chunk (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron she_Pron) (UseComp (CompNP (MassNP (UseN saying_N))))))))))
 eng: I can hardly hear what she is saying
 swe: Jag kan knappt höra vad hon säger
 bul: Едва ли чувам какво казва тя
@@ -91084,7 +91084,7 @@ swe: de har kvar två mera år innan de går i pension
 bul: те остават ми още две години преди те се пенсионират
 key: 1 have_9_V2 02209880-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (UsePron we_Pron) (SlashV2a have_10_V2)) here_1_Adv)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron we_Pron) (SlashV2a have_10_V2)) here_1_Adv)))) NoVoc QuestMark
 eng: What do we have here?
 swe: Vad har vi här?
 bul: Какъв имаме ние тук?
@@ -92428,7 +92428,7 @@ swe: så uppmärksam en författare
 bul: толкова внимателен писател
 key: 1 heedful_1_A 01198026-a
 
-abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (PositA heedful_1_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP of_1_Prep whatSg_IP) (PredVP (UsePron they_Pron) (ProgrVP (UseV do_7_V)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (PositA heedful_1_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP of_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PredVP (UsePron they_Pron) (ProgrVP (UseV do_7_V)))))))) NoVoc
 eng: heedful of what they were doing
 swe: uppmärksam av vad de höll på att duga
 bul: внимателен от какъвто те стигаха
@@ -92932,11 +92932,11 @@ swe: radiovågor tog emot här på jord
 bul: вълни радио приеха тук на земя
 key: 1 here_1_Adv 00109247-r
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSgNeut_IP (AdvSlash (SlashVP (UsePron we_Pron) (SlashV2a have_1_V2)) here_2_Adv)))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron we_Pron) (SlashV2a have_1_V2)) here_2_Adv)))) NoVoc QuestMark
 eng: what do we have here?
 swe: vad har vi här?
 bul: какво имаме ние тук?
-key: 1 here_2_Adv 00109541-r /0@{Verb:16}
+key: 1 here_2_Adv 00109541-r /0@{Verb:19}
 
 abs+ PhrUtt NoPConj (UttS (AdvS here_2_Adv (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVV must_2_VV ASimul PPos (UseV disagree_2_V)))))) NoVoc
 eng: here I must disagree
@@ -94336,7 +94336,7 @@ swe: strålen bärar taket upp
 bul: лъчът държи горе покрива
 key: 1 hold_10_V2 01219607-v подпра подпирам stödja stöda
 
-abs+ PhrUttMark NoPConj (UttIP (IdetCN (IdetQuant (GenIP whatSgNeut_IP) NumSg) (GerundCN (ComplSlash (SlashV2a hold_10_V2) (DetCN (DetQuant that_Quant NumSg) (UseN mirror_1_N)))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttIP (IdetCN (IdetQuant (GenIP (IdetIP (IdetQuant what_IQuant NumSg))) NumSg) (GerundCN (ComplSlash (SlashV2a hold_10_V2) (DetCN (DetQuant that_Quant NumSg) (UseN mirror_1_N)))))) NoVoc QuestMark
 eng: What's holding that mirror?
 swe: [GenIP] Vad att bära den där spegeln?
 bul: [GenIP] Какво държене онова огледало?
@@ -94708,7 +94708,7 @@ swe: han ropade ute för att överlämna våra vapen
 bul: той викна силно навън за да предаде нашите оръжия
 key: 1 holler_1_V 00917376-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashPrep (PredVP (UsePron he_Pron) (ProgrVP (UseV holler_3_V))) about_1_Prep)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashPrep (PredVP (UsePron he_Pron) (ProgrVP (UseV holler_3_V))) about_1_Prep)))) NoVoc QuestMark
 eng: What was he hollering about?
 swe: Vad höll han på att oja sig om?
 bul: За какъв вдига врява той?
@@ -101722,7 +101722,7 @@ swe: likgiltig till hennes supplik
 bul: безразличен към нейната молба
 key: 1 indifferent_2_A 00548672-a
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant IndefArt NumPl) (UseN other_N)) (SlashV2a think_V2))))) (UseComp (CompAP (AdAP altogether_AdA (ComplA2 indifferent_to_4_A2 (UsePron he_Pron)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant IndefArt NumPl) (UseN other_N)) (SlashV2a think_V2))))) (UseComp (CompAP (AdAP altogether_AdA (ComplA2 indifferent_to_4_A2 (UsePron he_Pron)))))))) NoVoc
 eng: what others think is altogether indifferent to him
 swe: vad de andra tänker är helt likgiltigt honom
 bul: какъвто други мислят е съвсем безразличен към него
@@ -101980,7 +101980,7 @@ swe: ett oklart minne
 bul: неотчетлив спомен
 key: 1 indistinct_A 00784727-a
 
-abs+ PhrUtt NoPConj (UttNP (PredetNP only_Predet (DetCN (DetQuant IndefArt NumPl) (SentCN (AdjCN (PositA indistinct_A) (UseN notion_1_N)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP of_3_Prep whatSgNeut_IP) (UseV do_7_V)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttNP (PredetNP only_Predet (DetCN (DetQuant IndefArt NumPl) (SentCN (AdjCN (PositA indistinct_A) (UseN notion_1_N)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP of_3_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))) NoVoc
 eng: only indistinct notions of what to do
 swe: bara oklara begrepp för vad man dög
 bul: само неотчетливи понятия [PredIAdvVP] за какво стигам
@@ -103546,7 +103546,7 @@ swe: bläcka en penna
 bul: намазвай с мастило химикал
 key: 1 ink_3_V2 00454635-v
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPast ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlashPartLast (AdvVPSlash (SlashV2a have_1_V2) (InOrderToVP ASimul PPos he_Pron (UseV happen_1_V))) (DetCN (DetQuant no_Quant NumSg) (SentCN (UseN inkling_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (UseComp (CompAdv about_3_Adv))))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPast ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlashPartLast (AdvVPSlash (SlashV2a have_1_V2) (InOrderToVP ASimul PPos he_Pron (UseV happen_1_V))) (DetCN (DetQuant no_Quant NumSg) (SentCN (UseN inkling_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (UseComp (CompAdv about_3_Adv))))))))))) NoVoc
 eng: he had no inkling what was about to happen
 swe: han hade ingen aning vad som var omkring för att hända
 bul: той не имаше за да се случи никаква бегла представа каквото беше наоколо
@@ -106744,7 +106744,7 @@ swe: Jakobs karaktärs känslighet, deras uppenbara inwardness
 bul: чувствителността на героите на Джеймс, привидната им външност
 key: 1 inwardness_2_N 05795180-n inåtvändhet
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (MassNP (UseN inwardness_2_N)) (AdvVP (ExtAdvVP (UseComp (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSgNeut_IP (SlashVP (AdvNP (DetCN (DetQuant IndefArt NumSg) (UseN englishMasc_N)) (AdAdv quite_AdA (PositAdvAdj simple_3_A))) (SlashV2a have_1_V2)))))) (PositAdvAdj painless_2_A)) (PrepNP as_Prep (DetCN (DetQuant IndefArt NumSg) (UseN birthright_1_N))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (MassNP (UseN inwardness_2_N)) (AdvVP (ExtAdvVP (UseComp (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashVP (AdvNP (DetCN (DetQuant IndefArt NumSg) (UseN englishMasc_N)) (AdAdv quite_AdA (PositAdvAdj simple_3_A))) (SlashV2a have_1_V2)))))) (PositAdvAdj painless_2_A)) (PrepNP as_Prep (DetCN (DetQuant IndefArt NumSg) (UseN birthright_1_N))))))) NoVoc
 eng: inwardness is what an Englishman quite simply has, painlessly, as a birthright
 swe: inåtvändhet är [CompQS] vad har en engelman ganska enkelt som en födselsrätt, smärtfritt
 bul: вглъбеност е [CompQS] какво има англичанин доста просто, безболезнено, като рождено право
@@ -107218,11 +107218,11 @@ swe: oemotståndliga (eller resistless) impulser
 bul: неустоими (или устойчиви) импулси
 key: 1 irresistible_1_A 01996257-a
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (AdvVP (UseV happen_1_V) (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA irresistible_1_A) (UseN force_1_N))) (ComplSlash (SlashV2a meet_1_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA immovable_1_A) (UseN object_1_N))))))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (UseV happen_1_V) (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA irresistible_1_A) (UseN force_1_N))) (ComplSlash (SlashV2a meet_1_V2) (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA immovable_1_A) (UseN object_1_N))))))))))) NoVoc QuestMark
 eng: what happens when an irresistible force meets an immovable object?
 swe: Vad händer när en oemotståndlig kraft möter ett fast objekt?
 bul: какъв се случва когато стремителна сила среща неподвижен предмет?
-key: 1 irresistible_1_A 01996257-a meet-36.3-1/1231@{Agent:22,Verb:33,CoAgent:34} /0@{Agent:10,Verb:13}
+key: 1 irresistible_1_A 01996257-a meet-36.3-1/1231@{Agent:25,Verb:36,CoAgent:37} /0@{Agent:10,Verb:16}
 
 abs: PhrUtt NoPConj (UttNP (MassNP (AdjCN (PositA irresistible_2_A) (UseN beauty_1_N)))) NoVoc
 eng: irresistible beauty
@@ -108598,7 +108598,7 @@ swe: vid sådana tidpunkter hade han alltid en impuls för att avgå
 bul: на такива критични моменти той винаги имаше импулс за да напусне
 key: 1 juncture_1_N 07431314-n kritiskt ögonblick
 
-abs* PhrUtt NoPConj (UttS (AdvS (PrepNP at_2_Prep (DetCN (DetQuant that_Quant NumSg) (UseN juncture_2_N))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a have_1_V2) (DetCN (DetQuant no_Quant NumSg) (SentCN (UseN idea_1_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))))) NoVoc
+abs* PhrUtt NoPConj (UttS (AdvS (PrepNP at_2_Prep (DetCN (DetQuant that_Quant NumSg) (UseN juncture_2_N))) (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron he_Pron) (ComplSlash (SlashV2a have_1_V2) (DetCN (DetQuant no_Quant NumSg) (SentCN (UseN idea_1_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))))) NoVoc
 eng: at that juncture he had no idea what to do
 swe: i den där vändpunkten hade han ingen idé vilka [to_Adv] som duger
 bul: в онзи повратен момент той не има никаква идея каквито [to_Adv] стигат
@@ -109630,7 +109630,7 @@ swe: vår granne var väldigt saktmodig om fönstret vår son slog sönder
 bul: нашият съсед беше много дълготърпелив за прозореца който нашият син счупи
 key: 1 kind_3_A 01044891-a
 
-abs+ PhrUttMark NoPConj (UttQS (ExistIPQS (TTAnt TPres ASimul) PPos (AdvIP whatPl_IP (TimeNP (DetCN (DetQuant IndefArt NumPl) (ComplN2 kind_of_N2 (DetCN (DetQuant IndefArt NumPl) (UseN dessert_N)))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (ExistIPQS (TTAnt TPres ASimul) PPos (IdetCN (IdetQuant what_IQuant NumPl) (ComplN2 kind_of_N2 (DetCN (DetQuant IndefArt NumPl) (UseN dessert_N)))))) NoVoc QuestMark
 eng: what kinds of desserts are there?
 swe: Vilka slag av efterrätter finns det?
 bul: [ExistIPQS] Какви видове десерти?
@@ -110044,7 +110044,7 @@ swe: knyt skosnörena
 bul: вържи връзките
 key: 1 knot_2_V2 01302730-v tape-22.4/1142@{Verb:8,Patient:9}
 
-abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron i_Pron) (ComplSlash (SlashV2a face_1_V2) (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA knotty_1_A) (UseN problem_1_N))))))) (OneChunk (IAdv_Chunk (AdvIAdv (PrepIP of_1_Prep whatSg_IP) (InOrderToVP ASimul PPos he_Pron (AdvVP (UseV have_2_V) (PrepNP for_Prep (MassNP (UseN breakfast_N)))))))))
+abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron i_Pron) (ComplSlash (SlashV2a face_1_V2) (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA knotty_1_A) (UseN problem_1_N))))))) (OneChunk (IAdv_Chunk (AdvIAdv (PrepIP of_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (InOrderToVP ASimul PPos he_Pron (AdvVP (UseV have_2_V) (PrepNP for_Prep (MassNP (UseN breakfast_N)))))))))
 eng: I faced the knotty problem of what to have for breakfast
 swe: Jag mötte det knottiga problemet med vad man skulle äta till frukost
 bul: Сблъсках се с проблема с това какво да имам за закуска
@@ -110212,7 +110212,7 @@ swe: en kunnig publik
 bul: осведомна аудитория
 key: 1 knowledgeable_1_A 00833590-a
 
-abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdAP (PositAdAAdj surprising_A) (AdvAP (PositA knowledgeable_2_A) about_2_Adv)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (ProgrVP (UseV go_on_2_V))))))) NoVoc
+abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdAP (PositAdAAdj surprising_A) (AdvAP (PositA knowledgeable_2_A) about_2_Adv)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ProgrVP (UseV go_on_2_V))))))) NoVoc
 eng: surprisingly knowledgeable about what was going on
 swe: överraskande kunnig omkring vad som höll på att hända
 bul: изненадващо осведомен наоколо каквото става
@@ -113428,10 +113428,10 @@ swe: en god skådespelare kommunicerar på flera nivåar
 bul: добър актьор общува на няколко нива
 key: 1 level_7_N 06257026-n равнище ниво
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (AdvIP whatSg_IP (TimeNP (MassNP (UseN level_8_N))))) (AdvNP (DetCN (DetQuant DefArt NumSg) (UseN office_1_N)) on_3_Adv)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetCN (IdetQuant what_IQuant NumSg) (UseN level_8_N))) (AdvNP (DetCN (DetQuant DefArt NumSg) (UseN office_1_N)) on_3_Adv)))) NoVoc QuestMark
 eng: what level is the office on?
 swe: Vad nivå är kontoret på?
-bul: Какъв ниво е офисът включен?
+bul: Какво ниво е офисът включен?
 key: 1 level_8_N 03370837-n етаж plan nivå
 
 abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumPl) (AdvCN (UseN acre_1_N) (PrepNP of_1_Prep (MassNP (AdjCN (PositA level_1_A) (UseN farmland_1_N))))))) NoVoc
@@ -115750,7 +115750,7 @@ swe: en liten grupp
 bul: малка група
 key: 1 little_1_A 01394303-a
 
-abs+ PhrUtt NoPConj (UttIP (AdvIP (AdvIP (AdvIP whatSgNeut_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA big_1_A) (AdjCN (PositA little_3_A) (UseN boy_1_N)))))) (TimeNP (UsePron youSgFem_Pron))) (TimeNP (UseLN are_3_LN)))) NoVoc
+abs+ PhrUtt NoPConj (UttIP (AdvIP (AdvIP (AdvIP (IdetIP (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA big_1_A) (AdjCN (PositA little_3_A) (UseN boy_1_N)))))) (TimeNP (UsePron youSgFem_Pron))) (TimeNP (UseLN are_3_LN)))) NoVoc
 eng: what a big little boy you are
 swe: vad en stor liten pojke dig Are
 bul: какво голямо малко момче теб Аре
@@ -115822,7 +115822,7 @@ swe: smutsiga små trick
 bul: кирливи малки трикове
 key: 1 little_8_A 00858857-a
 
-abs+ PhrUtt NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA nasty_2_A) (AdjCN (PositA little_8_A) (UseN situation_3_N))))))) NoVoc
+abs+ PhrUtt NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA nasty_2_A) (AdjCN (PositA little_8_A) (UseN situation_3_N))))))) NoVoc
 eng: what a nasty little situation
 swe: vad en otäck liten situation
 bul: какъв гадна малка ситуация
@@ -117346,7 +117346,7 @@ swe: en lös organisation av de lokala lantbrukarna
 bul: свободна организация на местните фермери
 key: 1 loose_4_A 01638070-a
 
-abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (SentCN (AdjCN (PositA loose_5_A) (UseN interpretation_1_N)) (EmbedQS (UseQCl (TTAnt TPastSimple AAnter) PPos (QuestIAdv (PrepIP of_1_Prep whatSgNeut_IP) (PredVP (UsePron she_Pron) (PassVPSlash (SlashV2a tell_2_V2))))))))) NoVoc
+abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (SentCN (AdjCN (PositA loose_5_A) (UseN interpretation_1_N)) (EmbedQS (UseQCl (TTAnt TPastSimple AAnter) PPos (QuestIAdv (PrepIP of_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (PredVP (UsePron she_Pron) (PassVPSlash (SlashV2a tell_2_V2))))))))) NoVoc
 eng: a loose interpretation of what she had been told
 swe: en lös tolkning av vad hon hade berättats
 bul: свободно тълкуване от каквото тя беше била казана
@@ -117616,7 +117616,7 @@ swe: jag förlorade möjligheten att tillbringa ett år utomlands
 bul: аз загубих възможността да прекара година в чужбина
 key: 1 lose_7_V2 02293000-v /0@{Agent:10,Verb:15,Theme:16}
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron we_Pron) (ComplSlash (SlashV2a lose_8_V2) (MassNP (SentCN (UseN part_9_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP of_1_Prep whatSg_IP) (PredVP (UsePron he_Pron) (UseV say_5_V))))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron we_Pron) (ComplSlash (SlashV2a lose_8_V2) (MassNP (SentCN (UseN part_9_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP of_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PredVP (UsePron he_Pron) (UseV say_5_V))))))))))) NoVoc
 eng: We lost part of what he said
 swe: vi förlorade del av vad han sade
 bul: ние загубихме част от какъвто той каза
@@ -118480,10 +118480,10 @@ swe: mån- modul
 bul: лунен модул
 key: 1 lunar_A 02768088-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP at_6_Prep (AdvIP whatSg_IP (TimeNP (MassNP (UseN time_5_N))))) (PredVP (UsePron youSgFem_Pron) (ProgrVP (UseV lunch_V)))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP at_6_Prep (IdetCN (IdetQuant what_IQuant NumSg) (UseN time_5_N))) (PredVP (UsePron youSgFem_Pron) (ProgrVP (UseV lunch_V)))))) NoVoc QuestMark
 eng: At what time are you lunching?
 swe: Vid vad tid håller du på att luncha?
-bul: При какъв време обядваш ти?
+bul: При какво време обядваш ти?
 key: 1 lunch_V 01187837-v
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (ComplSlash (SlashV2a lunch_V2) (UsePron we_Pron)) (PositAdvAdj good_1_A))))) NoVoc
@@ -119224,11 +119224,11 @@ swe: många medeltida manuskript är i versal skrift
 bul: много средновековни ръкописи са в главен ръкопис
 key: 1 majuscule_2_A 01470834-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (AdvIP whatSg_IP (TimeNP (MassNP (PossNP (UseN make_1_N) (MassNP (UseN car_1_N))))))) (UseDAP (DetDAP (DetQuant that_Quant NumSg)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetCN (IdetQuant what_IQuant NumSg) (PossNP (UseN make_1_N) (MassNP (UseN car_1_N))))) (UseDAP (DetDAP (DetQuant that_Quant NumSg)))))) NoVoc QuestMark
 eng: what make of car is that?
 swe: Vad märke av bil är det där?
-bul: Какъв марка на кола е онова?
-key: 1 make_1_N 05853667-n марка
+bul: Каква марка на кола е онова?
+key: 1 make_1_N 05853667-n
 
 abs* ?
 eng: make love, not war
@@ -119308,7 +119308,7 @@ swe: gör en uppskattning
 bul: направете преценка
 key: 1 make_7_V2 00732743-v /0@{Verb:8,Theme:9}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a make_7_V2)) (PrepNP of_1_Prep (DetCN (DetQuant (PossPron he_Pron) NumPl) (UseN remark_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a make_7_V2)) (PrepNP of_1_Prep (DetCN (DetQuant (PossPron he_Pron) NumPl) (UseN remark_1_N))))))) NoVoc QuestMark
 eng: What do you make of his remarks?
 swe: Vad gör du av hans anmärkningar?
 bul: Какъв правиш ти от неговите забележки?
@@ -119800,10 +119800,10 @@ swe: klumpig propaganda
 bul: неумела пропаганда
 key: 1 maladroit_A 00063536-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP (TimeNP (DetCN (DetQuant IndefArt NumPl) (UseN malady_1_N)))) (ComplSlash (SlashV2a afflict_2_V2) (DetCN (DetQuant (PossPron we_Pron) NumSg) (UseN nation_1_N)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetCN (IdetQuant what_IQuant NumPl) (UseN malady_1_N)) (ComplSlash (SlashV2a afflict_2_V2) (DetCN (DetQuant (PossPron we_Pron) NumSg) (UseN nation_1_N)))))) NoVoc QuestMark
 eng: what maladies afflict our nation?
 swe: Vilka onden plågar vår nation?
-bul: Какви недъгове поразяват нашата нация?
+bul: Какви недъзи поразяват нашата нация?
 key: 1 malady_1_N 14587509-n
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (UseV answer_1_V) malapropos_Adv)))) NoVoc
@@ -120310,7 +120310,7 @@ swe: hans snabba sätt av att prata
 bul: неговият бърз начин на говорене
 key: 1 manner_1_N 04936080-n vis sätt avseende
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (AdvIP whatSg_IP (TimeNP (MassNP (PossNP (UseN manner_3_N) (MassNP (UseN man_1_N))))))) (UsePron youSgFem_Pron)))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetCN (IdetQuant what_IQuant NumSg) (PossNP (UseN manner_3_N) (MassNP (UseN man_1_N))))) (UsePron youSgFem_Pron)))) NoVoc QuestMark
 eng: what manner of man are you?
 swe: Vad slag av man är du?
 bul: Какъв вид на мъж си ти?
@@ -121888,7 +121888,7 @@ swe: en snål person
 bul: стиснат човек
 key: 1 mean_6_A 01117549-a
 
-abs* PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (AdVVP never_1_AdV (ComplVS understand_4_VS (DirectComplVS (TTAnt TPres ASimul) (UsePron i_Pron) mean_1_VS (UttIP whatSg_IP))))))) NoVoc ExclMark
+abs* PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (AdVVP never_1_AdV (ComplVS understand_4_VS (DirectComplVS (TTAnt TPres ASimul) (UsePron i_Pron) mean_1_VS (UttIP (IdetIPMasc (IdetQuant what_IQuant NumSg))))))))) NoVoc ExclMark
 eng: You never understand what I mean!
 swe: Du förstår aldrig att [DirectComplVS] jag mena vad!
 bul: Ти никога не разбираш, че [DirectComplVS] аз означавам какъв!
@@ -121906,7 +121906,7 @@ swe: "maison" betyder "hus" på franska
 bul: "maison" означава "house" на френски език
 key: 1 mean_3_V2 00933814-v означавам знача svara mot betyda
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TCond ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (UseN (CompoundN example_1_N sentence_1_N))) (ComplVQ show_5_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant this_Quant NumSg) (UseN word_1_N)) (SlashV2a mean_3_V2)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TCond ASimul) PPos (PredVP (DetCN (DetQuant IndefArt NumSg) (UseN (CompoundN example_1_N sentence_1_N))) (ComplVQ show_5_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant this_Quant NumSg) (UseN word_1_N)) (SlashV2a mean_3_V2)))))))) NoVoc
 eng: An example sentence would show what this word means
 swe: en exempelsats skulle visa vad det här ordet betyder
 bul: примерно изречение би показало какъв означава тази дума
@@ -121972,13 +121972,13 @@ swe: floden rann slingrande genom dalen
 bul: реката течеше криволичейки през долината
 key: 1 meanderingly_Adv 00399101-r
 
-abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSgNeut_IP) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN meaning_1_N) (DetCN (DetQuant this_Quant NumSg) (UseN sentence_1_N))))))) NoVoc
+abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN meaning_1_N) (DetCN (DetQuant this_Quant NumSg) (UseN sentence_1_N))))))) NoVoc
 eng: what is the meaning of this sentence
 swe: vad är meningen av den här satsen
 bul: какво е значението на това изречение
 key: 1 meaning_1_N 06613680-n смисъл значение betydelse
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN meaning_2_N) (DetCN (DetQuant this_Quant NumSg) (UseN proverb_N))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN meaning_2_N) (DetCN (DetQuant this_Quant NumSg) (UseN proverb_N))))))) NoVoc QuestMark
 eng: What is the meaning of this proverb?
 swe: Vad är meningen av det här ordspråket?
 bul: Какъв е смисълът на тази пословица?
@@ -129898,7 +129898,7 @@ swe: Fort Worth är ett granne av Dallas
 bul: Форт Уорт е съсед на Далас
 key: 1 neighbour_2_N 09391121-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (AdvNP (DetCN (DetQuantOrd DefArt NumSg (OrdSuperl close_1_A)) (UseN neighbour_2_N)) (PrepNP to_3_Prep (DetCN (DetQuant DefArt NumSg) (UseN earth_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (AdvNP (DetCN (DetQuantOrd DefArt NumSg (OrdSuperl close_1_A)) (UseN neighbour_2_N)) (PrepNP to_3_Prep (DetCN (DetQuant DefArt NumSg) (UseN earth_1_N))))))) NoVoc QuestMark
 eng: what is the closest neighbor to the Earth?
 swe: Vad är det närmsta grannet till jorden?
 bul: Какъв е най-близкият съсед към земята?
@@ -130342,7 +130342,7 @@ swe: det där ska aldrig duga
 bul: онова никога няма да стигне
 key: 2 never_2_Adv never_2_AdV 00021452-r
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSgNeut_IP (AdVVP (PositAdVAdj moral_2_A) is_wrong_VP)))) (AdVVP never_1_AdV (ComplVV can_2_VV ASimul PPos (UseComp (CompAP (AdAP (PositAdAAdj political_1_A) (PositA right_6_A))))))))) NoVoc
+abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (AdVVP (PositAdVAdj moral_2_A) is_wrong_VP)))) (AdVVP never_1_AdV (ComplVV can_2_VV ASimul PPos (UseComp (CompAP (AdAP (PositAdAAdj political_1_A) (PositA right_6_A))))))))) NoVoc
 eng: what is morally wrong can never be politically right
 swe: vad som moraliskt har fel kan aldrig vara politiskt rätt
 bul: каквото морално е грешно никога не може да бъде политически правилен
@@ -136114,11 +136114,11 @@ swe: en optimal avkastning på kapitalet
 bul: оптимална възвращаемост на капитала
 key: 1 optimum_A 00230237-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (AdvIP whatSgFem_IP (TimeNP (MassNP (UseN option_2_N)))) (SlashVP (UsePron i_Pron) (SlashV2a have_1_V2))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetCN (IdetQuant what_IQuant NumSg) (UseN option_2_N)) (SlashVP (UsePron i_Pron) (SlashV2a have_1_V2))))) NoVoc QuestMark
 eng: what option did I have?
 swe: Vad val hade jag?
 bul: Каква опция имах аз?
-key: 1 option_2_N 05798949-n избор алтернатива val
+key: 1 option_2_N 05798949-n
 
 abs+ PhrUtt NoPConj (UttAP he_Pron (SentAP (AdvAP (PositA able_1_A) (PrepNP by_1_Prep (MassNP (AdjCN (PositA oracular_1_A) (UseN means_1_N))))) (EmbedVP ASimul PPos he_Pron (ComplSlash (SlashV2a expose_2_V2) (DetCN (DetQuant IndefArt NumSg) (UseN witch_2_N)))))) NoVoc
 eng: able by oracular means to expose a witch
@@ -137620,10 +137620,10 @@ swe: den här säljaren säljar mer än sina kollegor
 bul: този продавач продава повече от своите колежки
 key: 1 outsell_2_V2 01108788-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (DetCN (DetQuant gen_Quant NumSg) (UseN starFem_6_N)) (SlashV2a outshine_1_V2)) (TimeNP (DetCN (DetQuant DefArt NumSg) (UseN sun_4_N))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetCN (IdetQuant what_IQuant NumSg) (UseN starFem_6_N)) (ComplSlash (SlashV2a outshine_1_V2) (DetCN (DetQuant DefArt NumSg) (UseN sun_4_N)))))) NoVoc QuestMark
 eng: What star outshines the sun?
-swe: Vad överstrålar stjärnan solen?
-bul: Какъв засенчва звездата слънцето?
+swe: Vad stjärn överstrålar solen?
+bul: Каква звезда засенчва слънцето?
 key: 1 outshine_1_V2 02769124-v
 
 abs: PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant this_Quant NumSg) (UseN film_1_N)) (AdvVP (ComplSlash (SlashV2a outshine_2_V2) (PredetNP all_1_Predet (DetCN (DetQuant DefArt NumPl) (UseN other_N)))) (PrepNP in_5_Prep (MassNP (UseN quality_2_N))))))) NoVoc
@@ -137824,7 +137824,7 @@ swe: Flytta nålen längre utåt!
 bul: Придвижи стрелката по-далеч навън!
 key: 1 outward_Adv 00260109-r
 
-abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (PossNP (PossNP (PossNP (UseN origin_5_N) (DetCN (DetQuant DefArt NumSg) (UseN outwardness_1_N))) (DetCN (DetQuant (PossPron we_Pron) NumPl) (UseN sensation_1_N))) (ConjNP or_Conj (BaseNP (ExtAdvNP (MassNP (UseN sound_1_N)) (TimeNP (MassNP (UseN smell_1_N)))) (MassNP (UseN taste_1_N))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (PossNP (PossNP (PossNP (UseN origin_5_N) (DetCN (DetQuant DefArt NumSg) (UseN outwardness_1_N))) (DetCN (DetQuant (PossPron we_Pron) NumPl) (UseN sensation_1_N))) (ConjNP or_Conj (BaseNP (ExtAdvNP (MassNP (UseN sound_1_N)) (TimeNP (MassNP (UseN smell_1_N)))) (MassNP (UseN taste_1_N))))))))) NoVoc
 eng: what is the origin of the outwardness of our sensations of sound, smell, or taste
 swe: vad är ursprunget av utåtvändheten av våra sensationer av ljud, lukt, eller smak
 bul: какъв е произходът на външността на нашите усещания на звук, миризма или вкус
@@ -139738,7 +139738,7 @@ swe: paranasal sinus
 bul: околоносен синус
 key: 1 paranasal_A 02784971-a
 
-abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatPl_IP (ComplVV seem_1_VV ASimul PPos (UseComp (CompNP (DetCN (DetQuant IndefArt NumPl) (AdjCN (PositA paranormal_2_A) (UseN manifestation_2_N))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumPl)) (ComplVV seem_1_VV ASimul PPos (UseComp (CompNP (DetCN (DetQuant IndefArt NumPl) (AdjCN (PositA paranormal_2_A) (UseN manifestation_2_N))))))))) NoVoc
 eng: what seemed to be paranormal manifestations
 swe: vilka verkade vara paranormala utslag
 bul: какви изглеждаха да са паранормални прояви
@@ -144844,7 +144844,7 @@ swe: tog hans plats
 bul: зае неговото място
 key: 1 place_5_N 00722683-n /0@{Verb:12,Theme:13}
 
-abs* ChunkPhr (PlusChunk (Adv_Chunk (SubjS if_Subj (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron youSgFem_Pron) (UseComp (CompAdv (PrepNP in_1_Prep (DetCN (DetQuant (PossPron i_Pron) NumSg) (UseN place_6_N))))))))) (PlusChunk (QS_Chunk (UseQCl (TTAnt TCond ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron youSgFem_Pron) (SlashV2a do_1_V2))))) (OneChunk questmark_Chunk)))
+abs* ChunkPhr (PlusChunk (Adv_Chunk (SubjS if_Subj (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron youSgFem_Pron) (UseComp (CompAdv (PrepNP in_1_Prep (DetCN (DetQuant (PossPron i_Pron) NumSg) (UseN place_6_N))))))))) (PlusChunk (QS_Chunk (UseQCl (TTAnt TCond ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron youSgFem_Pron) (SlashV2a do_1_V2))))) (OneChunk questmark_Chunk)))
 eng: If you were in my place what would you do?
 swe: Om du var på min plats vad skulle du göra?
 bul: Ако бяхте на мое място, какво бихте направили?
@@ -145750,7 +145750,7 @@ swe: Jag spelade i `En julkollektion '
 bul: Играх в "Коледна песен"
 key: 1 play_25_V 01723780-v играя
 
-abs+ PhrUttMark NoPConj (UttIP (GenModIP NumSg (AdvIP whatSg_IP (GerundAdv (AdvVP (UseV play_26_V) (PrepNP in_1_Prep (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA local_2_A) (UseN movie_N))))))) (UseN theatre_1_N))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttIP (GenModIP NumSg (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (GerundAdv (AdvVP (UseV play_26_V) (PrepNP in_1_Prep (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA local_2_A) (UseN movie_N))))))) (UseN theatre_1_N))) NoVoc QuestMark
 eng: What's playing in the local movie theater?
 swe: [GenModIP] Vad gående i den lokala filmen teater?
 bul: [GenModIP] Какъв прожектирайки в местния филм театър?
@@ -146914,11 +146914,11 @@ swe: en punkt för information
 bul: точка за информация
 key: 1 point_4_N 05825971-n
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN point_7_N) (GerundNP (ComplSlash (SlashV2a discuss_1_V2) (UsePron it_Pron)))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN point_7_N) (GerundNP (ComplSlash (SlashV2a discuss_1_V2) (UsePron it_Pron)))))))) NoVoc QuestMark
 eng: what is the point of discussing it?
 swe: vad är meningen av att diskutera det?
 bul: какъв е смисълът на да го обсъждам?
-key: 1 point_7_N 05992951-n /0@{Verb:22,Theme:23}
+key: 1 point_7_N 05992951-n /0@{Verb:25,Theme:26}
 
 abs: PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdvCN (UseN row_1_N) (PrepNP of_1_Prep (DetCN (DetQuant IndefArt NumPl) (UseN point_9_N)))))) NoVoc
 eng: a row of points
@@ -147076,7 +147076,7 @@ swe: en riktad kritik
 bul: насочена критика
 key: 1 pointed_2_A 00769422-a
 
-abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA pointed_2_A) (SentCN (AdvCN (UseN allusion_N) to_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (ProgrVP (UseV go_on_2_V))))))))) NoVoc
+abs* PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA pointed_2_A) (SentCN (AdvCN (UseN allusion_N) to_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ProgrVP (UseV go_on_2_V))))))))) NoVoc
 eng: a pointed allusion to what was going on
 swe: en riktad allusion [to_Adv] vad som höll på att hända
 bul: насочена алюзия [to_Adv] каквото става
@@ -148348,10 +148348,10 @@ swe: bilarna var i position
 bul: колите бяха в позиция
 key: 1 position_8_N 08639776-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (AdvIP whatSg_IP (TimeNP (MassNP (UseN position_9_N)))) (SlashVP (UsePron he_Pron) (SlashV2a play_33_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetCN (IdetQuant what_IQuant NumSg) (UseN position_9_N)) (SlashVP (UsePron he_Pron) (SlashV2a play_33_V2))))) NoVoc QuestMark
 eng: what position does he play?
 swe: Vad position spelar han?
-bul: Какъв позиция пуска той?
+bul: Каква позиция пуска той?
 key: 1 position_9_N 00723730-n
 
 abs+ PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (AdvVP (AdvVP (UseV move_13_V) (PrepNP from_Prep (UseDAP (DetDAP (DetQuantOrd IndefArt NumPl (OrdNumeral (num (pot4as5 (pot3as4 (pot2as3 (pot1as2 (pot0as1 (pot0 n3))))))))))))) (PrepNP to_2_Prep (DetCN (DetQuantOrd gen_Quant NumSg (OrdNumeral (num (pot4as5 (pot3as4 (pot2as3 (pot1as2 (pot0as1 (pot0 n5))))))))) (UseN position_14_N)))))) NoVoc
@@ -148450,7 +148450,7 @@ swe: han äger stor kunskap om Mellanöstern
 bul: той притежава голямо знание за Близкия изток
 key: 1 possess_1_V2 02638248-v /0@{Agent:10,Verb:14,Theme:15}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSg_IP (AdvVP (ComplSlash (SlashV2a possess_3_V2) (UsePron youSgFem_Pron)) (InOrderToVP ASimul PPos he_Pron (ComplSlash (SlashV2a buy_1_V2) (DetCN (DetQuant this_Quant NumSg) (UseN house_1_N)))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (ComplSlash (SlashV2a possess_3_V2) (UsePron youSgFem_Pron)) (InOrderToVP ASimul PPos he_Pron (ComplSlash (SlashV2a buy_1_V2) (DetCN (DetQuant this_Quant NumSg) (UseN house_1_N)))))))) NoVoc QuestMark
 eng: What possessed you to buy this house?
 swe: Vad grep dig för att köpa det här huset?
 bul: Какъв те завладя за да купи тази къща?
@@ -150952,11 +150952,11 @@ swe: Priset av framgången är hårt arbete
 bul: цената на успеха е усилна работа
 key: 1 price_3_N 05171334-n
 
-abs+ PhrUttMark NoPConj (UttIP (AdvIP (AdvIP whatSgFem_IP (TimeNP (MassNP (UseN price_3_N)))) (TimeNP (MassNP (UseN glory_1_N))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttIP (AdvIP (IdetCN (IdetQuant what_IQuant NumSg) (UseN price_3_N)) (TimeNP (MassNP (UseN glory_1_N))))) NoVoc QuestMark
 eng: what price glory?
 swe: Vad pris ära?
 bul: Каква цена величие?
-key: 1 price_3_N 05171334-n цена pris kostnad
+key: 1 price_3_N 05171334-n
 
 abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (DetCN (DetQuant (PossPron she_Pron) NumSg) (UseN price_4_N)) (UseComp (CompAdv (AdAdv far_AdA (PrepNP above_Prep (DetCN (DetQuant IndefArt NumPl) (UseN ruby_1_N))))))))) NoVoc
 eng: her price is far above rubies
@@ -151660,7 +151660,7 @@ swe: vår hemläxa bestod av de tio uppgifterna [to_Adv] löser ut
 bul: нашата домашна работа се състоя от десетте които проблемите [to_Adv] решават
 key: 1 problem_2_N 06796860-n задача uppgift problem kärnfråga knep och knåp
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (UseN problem_3_N))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (UseN problem_3_N))))) NoVoc QuestMark
 eng: what's the problem?
 swe: vad är problemet?
 bul: какъв е проблемът?
@@ -152872,7 +152872,7 @@ swe: frestelse-tät
 bul: -устойчив от изкушение
 key: 1 proof_A 01779265-a
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplSlash (SlashV2a have_1_V2) (ExtAdvNP (DetCN anySg_2_Det (SentCN (UseN proof_1_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP for_Prep whatSgNeut_IP) (PredVP (UsePron youSgFem_Pron) (UseV say_5_V))))))) now_3_Adv)))))) (AdvVP (UseComp (CompNP (DetCN (DetQuant DefArt NumSg) (UseN time_5_N)))) (InOrderToVP ASimul PPos he_Pron (ComplSlash (SlashV2a produce_1_V2) (UsePron it_Pron))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredSCVP (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplSlash (SlashV2a have_1_V2) (ExtAdvNP (DetCN anySg_2_Det (SentCN (UseN proof_1_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP for_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (PredVP (UsePron youSgFem_Pron) (UseV say_5_V))))))) now_3_Adv)))))) (AdvVP (UseComp (CompNP (DetCN (DetQuant DefArt NumSg) (UseN time_5_N)))) (InOrderToVP ASimul PPos he_Pron (ComplSlash (SlashV2a produce_1_V2) (UsePron it_Pron))))))) NoVoc
 eng: if you have any proof for what you say, now is the time to produce it
 swe: om du har något bevis för vad du säger, nu, är tiden för att producera det
 bul: ако ти имаш каквото и да е доказателство за каквото ти казваш, сега е времето за да го даде
@@ -158740,7 +158740,7 @@ swe: det fanns en kemisk reaktion av limen med markvattnet
 bul: има химическа реакция на лайма с подпочвната вода
 key: 1 reaction_1_N 13468534-n реакция kemisk reaktion
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (AdvNP (DetCN (DetQuant (PossPron he_Pron) NumSg) (UseN reaction_2_N)) (PrepNP to_2_Prep (DetCN (DetQuant DefArt NumPl) (UseN news_1_N)))) (UseComp (CompVP ASimul PPos ? (ComplSlash (SlashV2a start_11_V2) (MassNP (SentCN (UseN planning_2_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V)))))))))))) NoVoc
+abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (AdvNP (DetCN (DetQuant (PossPron he_Pron) NumSg) (UseN reaction_2_N)) (PrepNP to_2_Prep (DetCN (DetQuant DefArt NumPl) (UseN news_1_N)))) (UseComp (CompVP ASimul PPos ? (ComplSlash (SlashV2a start_11_V2) (MassNP (SentCN (UseN planning_2_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V)))))))))))) NoVoc
 eng: his reaction to the news was to start planning what to do
 swe: hans reaktion till nyheterna var att starta planering vilka [to_Adv] som duger
 bul: неговата реакция на новините беше да започна планиране каквито [to_Adv] стигат
@@ -163474,7 +163474,7 @@ swe: händelserna idag var en upprepning av gårdagens
 bul: събитията днес бяха повторение на вчерашния
 key: 1 repeat_N 07356649-n повторение
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PNeg (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSgNeut_IP (SlashVP (UsePron he_Pron) (SlashV2a say_8_V2))))) (AdvVP (UseComp (CompAP (PositA repeatable_A))) (PrepNP in_1_Prep (MassNP (AdjCN (PositA polite_2_A) (UseN company_6_N)))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PNeg (PredSCVP (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashV2a say_8_V2))))) (AdvVP (UseComp (CompAP (PositA repeatable_A))) (PrepNP in_1_Prep (MassNP (AdjCN (PositA polite_2_A) (UseN company_6_N)))))))) NoVoc
 eng: what he said was not repeatable in polite company
 swe: vad han sade var inte upprepbart i artigt främmande
 bul: каквото той каза не беше повторим в учтива компания
@@ -167182,7 +167182,7 @@ swe: stringensarna av stövelläger
 bul: строгостите на ботуш лагер
 key: 1 rigour_3_N 04647089-n skärpa hårdhet bisterhet barskhet
 
-abs+ PhrUttMark NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA queer_1_A) (UseN rigout_N)))))) NoVoc ExclMark
+abs+ PhrUttMark NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA queer_1_A) (UseN rigout_N)))))) NoVoc ExclMark
 eng: What a queer rigout!
 swe: Vad en underlig utrustning!
 bul: Какъв странна премяна!
@@ -167878,7 +167878,7 @@ swe: spela dess roll
 bul: играй неговата роля
 key: 1 role_1_N 00721817-n /0@{Verb:8}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN role_4_N)) (PrepNP on_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN team_1_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN role_4_N)) (PrepNP on_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN team_1_N))))))) NoVoc QuestMark
 eng: what is your role on the team?
 swe: Vad är din roll på laget?
 bul: Какъв е твоята роля на отбора?
@@ -169372,7 +169372,7 @@ swe: vi rotade genom lådorna
 bul: ние бърникахме в чекмеджетата
 key: 1 rummage_through_V2 01321709-v /0@{Agent:10,Verb:14,Theme:15}
 
-abs: PhrUtt NoPConj (UttIP (AdvIP whatSg_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA rummy_1_A) (UseN fellow_1_N)))))) NoVoc
+abs: PhrUtt NoPConj (UttIP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA rummy_1_A) (UseN fellow_1_N)))))) NoVoc
 eng: what a rum fellow
 swe: vad en besynnerlig karl
 bul: какъв странен човек
@@ -171382,7 +171382,7 @@ swe: Låt oss säga att du hade mycket pengar - vad skulle du göra?
 bul: Да речем, че сте имали много пари - какво ще направите?
 key: 1 say_3_VS 00919271-v
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant DefArt NumSg) (UseN law_1_N)) (SlashV2a say_4_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant DefArt NumSg) (UseN law_1_N)) (SlashV2a say_4_V2))))) NoVoc QuestMark
 eng: What does the law say?
 swe: Vad säger lagen?
 bul: Какъв казва законът?
@@ -171394,7 +171394,7 @@ swe: Jag kan inte säga `zip wire '
 bul: Не мога да кажа "цип тел"
 key: 1 say_6_V2 00980581-v uttala säja säga skorra
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant this_Quant NumSg) (UseN painting_1_N)) (SlashV2a say_7_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant this_Quant NumSg) (UseN painting_1_N)) (SlashV2a say_7_V2))))) NoVoc QuestMark
 eng: What does this painting say?
 swe: Vad säger den här målningen?
 bul: Какъв казва тази картина?
@@ -172042,7 +172042,7 @@ swe: han gick till skola varje morgon
 bul: той вървя до училище всяка сутрин
 key: 1 school_2_N 04153115-n училище skolhus skolbyggnad skola
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TFut ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a do_1_V2)) (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (ComplSlash (SlashV2a finish_1_V2) (DetCN (DetQuant gen_Quant NumSg) (UseN school_3_N)))))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TFut ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a do_1_V2)) (SubjS when_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron youSgFem_Pron) (ComplSlash (SlashV2a finish_1_V2) (DetCN (DetQuant gen_Quant NumSg) (UseN school_3_N)))))))))) NoVoc QuestMark
 eng: what will you do when you finish school?
 swe: Vad ska du göra när du avslutar skolan?
 bul: Какъв ще направиш ти когато ти довършваш училището?
@@ -172276,7 +172276,7 @@ swe: det var brännande ett hett
 bul: беше парещ горещо
 key: 1 scorching_Adv 00448735-r
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP whatSg_IP) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN score_1_N)) (PrepNP on_2_Prep (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN homework_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN score_1_N)) (PrepNP on_2_Prep (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN homework_N))))))) NoVoc QuestMark
 eng: what was your score on your homework?
 swe: Vad var ditt betyg på din hemläxa?
 bul: Какъв беше твоята точка по твоята домашна работа?
@@ -173824,7 +173824,7 @@ swe: Jag kan inte se mig honom framför på hästrygg!
 bul: Аз не мога да го видя на кон!
 key: 1 see_4_V2 01638974-v visualisera tänka sig se framför sig göra sig en bild
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVV can_1_VV ASimul PPos (ComplVQ see_VQ (UseQCl (TTAnt TFut ASimul) PPos (QuestVP whatSg_IP (UseV happen_1_V)))))))) NoVoc
+abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVV can_1_VV ASimul PPos (ComplVQ see_VQ (UseQCl (TTAnt TFut ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (UseV happen_1_V)))))))) NoVoc
 eng: I can see what will happen
 swe: jag kan [see_VQ] [see_VQ] vad som ska hända
 bul: аз мога да [see_VQ] какъв ще се случи
@@ -173974,7 +173974,7 @@ swe: jag synade vadet av en av mina med-a spelare
 bul: аз видях облога на едно от моите сни играчи
 key: 1 see_23_V2 01159034-v
 
-abs* PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (AdvIP whatSgNeut_IP (TimeNP (MassNP (UseN message_2_N)))) (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a see_24_V2)) (PrepNP in_1_Prep (DetCN (DetQuant this_Quant NumSg) (UseN letter_1_N))))))) NoVoc QuestMark
+abs* PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetCN (IdetQuant what_IQuant NumSg) (UseN message_2_N)) (AdvSlash (SlashVP (UsePron youSgFem_Pron) (SlashV2a see_24_V2)) (PrepNP in_1_Prep (DetCN (DetQuant this_Quant NumSg) (UseN letter_1_N))))))) NoVoc QuestMark
 eng: What message do you see in this letter?
 swe: Vad meddelande inser du i det här brevet?
 bul: Какво съобщение виждаш ти в това писмо?
@@ -178390,10 +178390,10 @@ swe: en kort uppfattning av problemet
 bul: късоглед възглед на проблема
 key: 1 short_9_A 01902113-a
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (MassNP (UseN shortbread_N)) (UseComp (CompNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA short_10_A) (AdjCN (PositA crumbly_A) (UseN cookie_3_N))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (MassNP (UseN shortbread_N)) (UseComp (CompNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA short_10_A) (AdjCN (PositA crumbly_A) (UseN cookie_1_N))))))))) NoVoc
 eng: shortbread is a short crumbly cookie
-swe: mördegskaka är en mör smulig kaka
-bul: маслена бисквита е ронлива ронлива бисквитка
+swe: mördegskaka är en mör smulig kex
+bul: маслена бисквита е ронлива ронлива курабия
 key: 1 short_10_A 00712466-a
 
 abs+ PhrUtt NoPConj (UttNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA short_10_A) (AdjCN (PositA flaky_2_A) (UseN (CompoundN pie_1_N crust_2_N)))))) NoVoc
@@ -179134,7 +179134,7 @@ swe: skala majs
 bul: лющи царевица
 key: 1 shuck_2_V2 00180104-v pit-10.7/1116@{Verb:8,Source:9}
 
-abs* ChunkPhr (PlusChunk (S_Chunk (ExtAdvS shudderingly_Adv (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (SelfAdvVP (ComplVS acknowledge_1_VS (PredVPS (UsePron she_Pron) (UseVC (TTAnt TPastSimple ASimul) PPos (V2_V dare_V2))))) to_Adv))))) (PlusChunk neg_Chunk (PlusChunk (CN_Sg_Chunk (UseN face_1_N)) (OneChunk (QS_Chunk (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatPl_IP (AdvVP (UseV lay_1_V) (PrepNP before_Prep (UsePron she_Pron))))))))))
+abs* ChunkPhr (PlusChunk (S_Chunk (ExtAdvS shudderingly_Adv (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (UsePron she_Pron) (AdvVP (SelfAdvVP (ComplVS acknowledge_1_VS (PredVPS (UsePron she_Pron) (UseVC (TTAnt TPastSimple ASimul) PPos (V2_V dare_V2))))) to_Adv))))) (PlusChunk neg_Chunk (PlusChunk (CN_Sg_Chunk (UseN face_1_N)) (OneChunk (QS_Chunk (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumPl)) (AdvVP (UseV lay_1_V) (PrepNP before_Prep (UsePron she_Pron))))))))))
 eng: shudderingly, she acknowledged to herself that she dared not face what lay before her
 swe: shudderingly, hon erkände för sig att hon vågade inte möta vad som låg framför henne
 bul: потрептящо, тя призна, че не се осмелява да се изправи пред онова, което е пред нея
@@ -179884,7 +179884,7 @@ swe: betydelsen av kinesiska tecken
 bul: смисълът на китайски знаци
 key: 1 signification_N 06613680-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant (PossPron he_Pron) NumSg) (AdjCN (PositA strange_1_A) (UseN behaviour_4_N))) (SlashV2a signify_2_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant (PossPron he_Pron) NumSg) (AdjCN (PositA strange_1_A) (UseN behaviour_4_N))) (SlashV2a signify_2_V2))))) NoVoc QuestMark
 eng: What does his strange behavior signify?
 swe: Vad betydar hans konstiga beteende?
 bul: Какъв означава неговото странно поведение?
@@ -185206,7 +185206,7 @@ swe: hon serverade en gräddig sort av efterrättsak
 bul: тя сервира кремообразен вид на десертно нещо
 key: 1 sort_2_N 04753502-n fulfilling-13.4.1/237@{Agent:10,Verb:14,Theme:15}
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (AdvIP whatSg_IP (TimeNP (MassNP (ComplN2 sort_of_N2 (MassNP (UseN person_1_N))))))) (UsePron he_Pron)))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetCN (IdetQuant what_IQuant NumSg) (ComplN2 sort_of_N2 (MassNP (UseN person_1_N))))) (UsePron he_Pron)))) NoVoc QuestMark
 eng: what sort of person is he?
 swe: vad sort av person är han?
 bul: какъв сорт човек е той?
@@ -188602,7 +188602,7 @@ swe: vi är i ett övergång skede i vilket många tidigare idéer måste vara r
 bul: ние сме в транзитен стадий в което много бивши идеи трябва да са ревизирани или отхвърлени
 key: 1 stage_1_N 15315573-n етап stadium stadie skede sekvens månfas fas delperiod
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIAdv (PrepIP at_1_Prep (AdvIP whatSg_IP (TimeNP (MassNP (UseN stage_2_N)))))) (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA social_1_A) (UseN science_1_N)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIAdv (PrepIP at_1_Prep (IdetCN (IdetQuant what_IQuant NumSg) (UseN stage_2_N)))) (DetCN (DetQuant DefArt NumPl) (AdjCN (PositA social_1_A) (UseN science_1_N)))))) NoVoc QuestMark
 eng: at what stage are the social sciences?
 swe: Vid vad skede är de sociala vetenskaperna?
 bul: На какъв стадий са социалните науки?
@@ -192244,7 +192244,7 @@ swe: ett konstigt fantastiskt sinne
 bul: странен фантастичен ум
 key: 1 strange_1_A 00970318-a странен
 
-abs+ PhrUtt NoPConj (UttIP (AdvIP whatSgNeut_IP (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA strange_1_A) (RelCN (PossNP (UseN sense_5_N) (MassNP (UseN humour_6_N))) (UseRCl (TTAnt TPres ASimul) PPos (EmptyRelSlash (SlashVP (UsePron she_Pron) (SlashV2a have_1_V2)))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttIP (AdvIP (IdetIP (IdetQuant what_IQuant NumSg)) (TimeNP (DetCN (DetQuant IndefArt NumSg) (AdjCN (PositA strange_1_A) (RelCN (PossNP (UseN sense_5_N) (MassNP (UseN humour_6_N))) (UseRCl (TTAnt TPres ASimul) PPos (EmptyRelSlash (SlashVP (UsePron she_Pron) (SlashV2a have_1_V2)))))))))) NoVoc
 eng: what a strange sense of humor she has
 swe: vad ett konstigt sinne av humör hon har
 bul: какво странно чувство на хумор което тя има
@@ -193894,7 +193894,7 @@ swe: nyheten förbluffade henne
 bul: новината я зашемети
 key: 1 stun_3_V2 02119913-v amuse-31.1/84@{Stimulus:10,Verb:18,Experiencer:19}
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN stunner_2_N)) (UseComp (CompQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (AdvVP (UseV happen_1_V) (weekdayPunctualAdv saturday_Weekday))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PPos (PredVP (DetCN (DetQuant DefArt NumSg) (UseN stunner_2_N)) (UseComp (CompQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (AdvVP (UseV happen_1_V) (weekdayPunctualAdv saturday_Weekday))))))))) NoVoc
 eng: the stunner was what happened on Saturday
 swe: knallen var [CompQS] vad hände på lördag
 bul: сензацията беше [CompQS] какво се случи в събота
@@ -194416,7 +194416,7 @@ swe: flera av hans föredragningar avslogs av förläggaren
 bul: няколко от неговите подавания бяха отхвърлени от издателки
 key: 1 submission_1_N 07182229-n подаване на документ föredragning framläggande
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP whatSgFem_IP) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN date_5_N) (MassNP (PossNP (UseN submission_1_N) (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN proposal_1_N))))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP (IdetIPFem (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN date_5_N) (MassNP (PossNP (UseN submission_1_N) (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN proposal_1_N))))))))) NoVoc QuestMark
 eng: what was the date of submission of your proposal?
 swe: Vad var datumet av föredragning av ditt förslag?
 bul: Каква беше датата на подаване на твоето предложение?
@@ -195400,7 +195400,7 @@ swe: i bridge måste du följa färg
 bul: в бридж ти трябва да следваш боя
 key: 1 suit_6_N 04358311-n /0@{Agent:16,Verb:19,Theme:22}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatSgFem_IP (TimeNP (MassNP (UseN suit_6_N)))) (UseComp (CompCN (UseN trump_2_N)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetCN (IdetQuant what_IQuant NumSg) (UseN suit_6_N)) (UseComp (CompCN (UseN trump_2_N)))))) NoVoc QuestMark
 eng: what suit is trumps?
 swe: Vad färg är en trus?
 bul: Каква боя е коз?
@@ -196708,7 +196708,7 @@ swe: trea fjärdedlar av yta av jorden täcks genom vatten
 bul: тройка четвърти на повърхност на земята е покрита чрез вода
 key: 1 surface_3_N 09474647-n
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PNeg (ImpersCl (UseComp (CompQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (AdvIP whatSg_IP (TimeNP (UsePron it_Pron))) (ComplVV appear_1_VV ASimul PPos (UseComp (CompAdv (PrepNP on_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN surface_4_N))))))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPastSimple ASimul) PNeg (ImpersCl (UseComp (CompQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (AdvIP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (TimeNP (UsePron it_Pron))) (ComplVV appear_1_VV ASimul PPos (UseComp (CompAdv (PrepNP on_1_Prep (DetCN (DetQuant DefArt NumSg) (UseN surface_4_N))))))))))))) NoVoc
 eng: it was not what it appeared to be on the surface
 swe: det var inte [CompQS] vad det verkade att vara på ytan
 bul: не беше [CompQS] какъв него изгледа да е на повърхността
@@ -197938,7 +197938,7 @@ swe: symbolisk konst
 bul: символично изкуство
 key: 1 symbolic_3_A 02817986-a
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (SlashVP (DetCN (DetQuant DefArt NumSg) (PossNP (UseN statue_N) (DetCN (DetQuant gen_Quant NumSg) (UseN liberty_1_N)))) (SlashV2a symbolize_1_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (DetCN (DetQuant DefArt NumSg) (PossNP (UseN statue_N) (DetCN (DetQuant gen_Quant NumSg) (UseN liberty_1_N)))) (SlashV2a symbolize_1_V2))))) NoVoc QuestMark
 eng: What does the Statue of Liberty symbolize?
 swe: Vad symboliserar statyn av friheten?
 bul: Какъв символизира статуята на свободата?
@@ -198640,10 +198640,10 @@ swe: det tog tre timmar att börja arbeta den här morgonen
 bul: отне три часа да започне да работи тази сутрин
 key: 1 take_2_V2 02272834-v
 
-abs: PhrUttMark NoPConj (UttImpSg PPos (ImpVP (ComplSlash (SlashV2a take_4_V2) (DetCN (DetQuant IndefArt NumSg) (UseN cookie_3_N))))) NoVoc ExclMark
+abs: PhrUttMark NoPConj (UttImpSg PPos (ImpVP (ComplSlash (SlashV2a take_4_V2) (DetCN (DetQuant IndefArt NumSg) (UseN cookie_1_N))))) NoVoc ExclMark
 eng: Take a cookie!
-swe: Ta en kaka!
-bul: Вземи бисквитка!
+swe: Ta ett kex!
+bul: Вземи курабия!
 key: 1 take_4_V2 01216829-v /0@{Verb:8,Theme:9}
 
 abs: PhrUtt NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplVV can_1_VV ASimul PPos (ComplSlash (SlashV2a take_4_V2) (DetCN (DetQuant this_Quant NumSg) (UseN bag_4_N)))))))) please_Voc
@@ -202060,7 +202060,7 @@ swe: vägar som leder därifrån
 bul: пътища които водят оттам
 key: 1 therefrom_2_Adv 00044018-r /0@{Agent:17,Verb:20}
 
-abs+ PhrUtt NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a read_1_V2)) therein_Adv) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant (PossPron we_Pron) NumPl) (UseN plan_1_N)))))) (UseN can_1_N)))))) NoVoc
+abs+ PhrUtt NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a read_1_V2)) therein_Adv) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant (PossPron we_Pron) NumPl) (UseN plan_1_N)))))) (UseN can_1_N)))))) NoVoc
 eng: they can read therein what our plans are
 swe: de burk läst däri vad våra planer är
 bul: те консерва прочетена на това място какъвто нашите планове са
@@ -202588,7 +202588,7 @@ swe: jag har varit tänkande all dag och hämtande ingenstans
 bul: аз съм бил мислещ всичкия ден и носещ дън земя
 key: 1 think_3_V 00630153-v мисля tänka
 
-abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron i_Pron) (ComplVV can_2_VV ASimul PPos (ComplVQ think_4_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant (PossPron she_Pron) NumSg) (AdjCN (PositA last_9_A) (UseN name_1_N)))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PNeg (PredVP (UsePron i_Pron) (ComplVV can_2_VV ASimul PPos (ComplVQ think_4_VQ (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant (PossPron she_Pron) NumSg) (AdjCN (PositA last_9_A) (UseN name_1_N)))))))))) NoVoc
 eng: I can't think what her last name was
 swe: jag kan inte tänka vad hennes sista namn var
 bul: аз не мога да си припомня какъв беше нейното последно име
@@ -202618,7 +202618,7 @@ swe: tänk tunn
 bul: мисли слаб
 key: 1 think_VA 00725018-v
 
-abs* PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplVV can_1_VV ASimul PPos (ComplVQ think_8_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (ComplSlash (SlashV2a do_9_V2) (AdjAsNP (PositA next_3_A))))))))))) NoVoc QuestMark
+abs* PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplVV can_1_VV ASimul PPos (ComplVQ think_8_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (ComplSlash (SlashV2a do_9_V2) (AdjAsNP (PositA next_3_A))))))))))) NoVoc QuestMark
 eng: Can you think what to do next?
 swe: Kan du överväga vilka [to_Adv] som gör [AdjAsNP] nästa?
 bul: Ти можеш ли да мислиш какви [to_Adv] се държат като [AdjAsNP] следващ?
@@ -202804,7 +202804,7 @@ swe: Darwinistisk tanke
 bul: Дарвиновата мисъл
 key: 1 thought_3_N 05963348-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatPl_IP) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumPl) (UseN thought_4_N)) (PrepNP on_1_Prep (UseLN haiti_1_LN)))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumPl))) (AdvNP (DetCN (DetQuant (PossPron youSgFem_Pron) NumPl) (UseN thought_4_N)) (PrepNP on_1_Prep (UseLN haiti_1_LN)))))) NoVoc QuestMark
 eng: what are your thoughts on Haiti?
 swe: Vilka är dina tankar på Haiti?
 bul: Какви са твоите мнения на Хаити?
@@ -203986,7 +203986,7 @@ swe: de hade en bra tid tillsammans
 bul: те имаха полезно време заедно
 key: 1 time_6_N 07302920-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplVQ know_1_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (AdvIP whatSg_IP (TimeNP (MassNP (UseN time_7_N))))) (UsePron it_Pron)))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestCl (PredVP (UsePron youSgFem_Pron) (ComplVQ know_1_VQ (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetCN (IdetQuant what_IQuant NumSg) (UseN time_7_N))) (UsePron it_Pron)))))))) NoVoc QuestMark
 eng: do you know what time it is?
 swe: Vet du vad tid det är?
 bul: Ти знаеш ли какъв час е то?
@@ -204712,7 +204712,7 @@ swe: ett tomentöst löv
 bul: томентозно листо
 key: 1 tomentose_2_A 00217747-a
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatPl_IP) (AdvNP (DetCN (DetQuant (PossPron we_Pron) NumPl) (UseN task_1_N)) (PrepNP for_Prep (MassNP (UseN tomorrow_1_N))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumPl))) (AdvNP (DetCN (DetQuant (PossPron we_Pron) NumPl) (UseN task_1_N)) (PrepNP for_Prep (MassNP (UseN tomorrow_1_N))))))) NoVoc QuestMark
 eng: what are our tasks for tomorrow?
 swe: vilka är våra uppgifter för morgondag?
 bul: какви са нашите задачи за утре?
@@ -208036,7 +208036,7 @@ swe: de fick bråk
 bul: те [ComplVPS2] [MkVPS2] накарам да се трудя безредици
 key: 1 trouble_2_N 07387165-n uppträde rabalder bråk
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant DefArt NumSg) (UseN trouble_3_N))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (UseN trouble_3_N))))) NoVoc QuestMark
 eng: what is the trouble?
 swe: vad är problemet?
 bul: какъв е проблемът?
@@ -209710,7 +209710,7 @@ swe: priset ökade tvåfalt det förra året
 bul: цената се увеличи двойно миналата година
 key: 1 twofold_Adv 00484504-r
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (AdvIP whatSg_IP (TimeNP (MassNP (PossNP (UseN type_1_N) (MassNP (UseN sculpture_1_N)))))) (SlashVP (UsePron youSgFem_Pron) (SlashV2a prefer_1_V2))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetCN (IdetQuant what_IQuant NumSg) (PossNP (UseN type_1_N) (MassNP (UseN sculpture_1_N)))) (SlashVP (UsePron youSgFem_Pron) (SlashV2a prefer_1_V2))))) NoVoc QuestMark
 eng: what type of sculpture do you prefer?
 swe: Vad typ av skulptur föredrar du?
 bul: Какъв тип на скулптура предпочиташ ти?
@@ -210256,7 +210256,7 @@ swe: flera oanpassade flyktingar
 bul: няколко неадаптирани бежанци
 key: 1 unadjusted_2_A 00353092-a
 
-abs: PhrUtt NoPConj (UttNP (MassNP (AdjCN (PositA unadulterated_1_A) (UseN (CompoundN maple_1_N syrup_N))))) NoVoc
+abs: PhrUtt NoPConj (UttNP (MassNP (AdjCN (PositA unadulterated_1_A) (UseN (CompoundN maple_2_N syrup_N))))) NoVoc
 eng: unadulterated maple syrup
 swe: ren lönnsirap
 bul: чист кленов сироп
@@ -212392,7 +212392,7 @@ swe: hon förstod inte sin make
 bul: тя не разбра своя съпруг
 key: 1 understand_1_V2 00590283-v /0@{Experiencer:10,Verb:14,Stimulus:15}
 
-abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVS understand_4_VS (DirectComplVS (TTAnt TPres ASimul) (UsePron she_Pron) mean_1_VS (UttIP whatSg_IP)))))) NoVoc
+abs* PhrUtt NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (ComplVS understand_4_VS (DirectComplVS (TTAnt TPres ASimul) (UsePron she_Pron) mean_1_VS (UttIP (IdetIPMasc (IdetQuant what_IQuant NumSg)))))))) NoVoc
 eng: I understand what she means
 swe: jag förstår att [DirectComplVS] hon mena vad
 bul: аз разбирам, че [DirectComplVS] тя означавам какъв
@@ -216550,7 +216550,7 @@ swe: en oregistrerad medborgare
 bul: нерегистриран гражданин
 key: 1 unregistered_2_A 01965469-a
 
-abs+ PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (UseComp (CompAP (SentAP (AdAP (PositAdAAdj complete_1_A) (AdvAP (PositA unregretful_A) about_3_Adv)) (EmbedQS (QuestVPS whatSgNeut_IP (MkVPS (TTAnt TPastSimple AAnter) PPos (UseV happen_1_V))))))))) NoVoc
+abs+ PhrUtt NoPConj (UttVPS he_Pron (MkVPS (TTAnt TPastSimple ASimul) PPos (UseComp (CompAP (SentAP (AdAP (PositAdAAdj complete_1_A) (AdvAP (PositA unregretful_A) about_3_Adv)) (EmbedQS (QuestVPS (IdetIP (IdetQuant what_IQuant NumSg)) (MkVPS (TTAnt TPastSimple AAnter) PPos (UseV happen_1_V))))))))) NoVoc
 eng: was completely unregretful about what had happened
 swe: var helt utan ånger omkring [QuestVPS] vad hade
 bul: беше напълно неразкайващ се наоколо [QuestVPS] какво бях се случил
@@ -219106,7 +219106,7 @@ swe: den översta boken på högen
 bul: най-горната книга на купището
 key: 1 uppermost_A 02449665-a
 
-abs+ PhrUtt NoPConj (UttNP (MassNP (SentCN (UseN say_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP whatSg_IP (AdvVP (UseV come_17_V) uppermost_1_Adv))))))) NoVoc
+abs+ PhrUtt NoPConj (UttNP (MassNP (SentCN (UseN say_N) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvVP (UseV come_17_V) uppermost_1_Adv))))))) NoVoc
 eng: say what comes uppermost
 swe: talan vad som faller en in främst
 bul: дума какъвто хрумве на преден план
@@ -219562,7 +219562,7 @@ swe: han varnade droger mot användningen av narkotik
 bul: той предупреди срещу употребата на наркотик дроги
 key: 1 use_1_N 00948944-n utnyttjande nyttjande bruk begagnande användning
 
-abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (MassNP (UseN ballet_1_N)) (AdvVP (UseComp (ConjComp but_1_Conj (BaseComp (CompAP (PositA beautiful_1_A)) (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSg_IP) (DetCN (DetQuant gen_Quant NumSg) (UseN use_2_N)))))))) (TimeNP (UsePron it_Pron)))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttS (UseCl (TTAnt TPres ASimul) PPos (PredVP (MassNP (UseN ballet_1_N)) (AdvVP (UseComp (ConjComp but_1_Conj (BaseComp (CompAP (PositA beautiful_1_A)) (CompQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIPMasc (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant gen_Quant NumSg) (UseN use_2_N)))))))) (TimeNP (UsePron it_Pron)))))) NoVoc QuestMark
 eng: ballet is beautiful but what use is it?
 swe: Balett är vacker men [CompQS] vad är användningen det?
 bul: Балет е хубав но [CompQS] какъв е употребата него?
@@ -225268,7 +225268,7 @@ swe: kugghjularna [UseVC] [V2_V] [wear_out_2_V2] [UseVC] [V2_V] [wear_out_2_V2]
 bul: зъбчатите колела [UseVC] [V2_V] [wear_out_2_V2]
 key: 1 wear_out_2_V2 01372011-v счупя се счупвам се строшавам се строша се
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash whatSg_IP (AdvSlash (SlashVP (UsePron i_Pron) (SlashVV should_VV ASimul PPos (SlashV2a wear_9_V2))) today_2_Adv)))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (AdvSlash (SlashVP (UsePron i_Pron) (SlashVV should_VV ASimul PPos (SlashV2a wear_9_V2))) today_2_Adv)))) NoVoc QuestMark
 eng: What should I wear today?
 swe: Vad bör jag ha mig på idag?
 bul: Какъв трябва да нося аз днес?
@@ -229636,7 +229636,7 @@ swe: de öppnade en reparationsgård på kanten av staden
 bul: те отвориха ремонтен двор на ръба на града
 key: 1 yard_3_N 08702032-n
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSgNeut_IP) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN yardage_N) (DetCN (DetQuant this_Quant NumSg) (UseN golf_course_N))))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant DefArt NumSg) (PossNP (UseN yardage_N) (DetCN (DetQuant this_Quant NumSg) (UseN golf_course_N))))))) NoVoc QuestMark
 eng: what is the yardage of this golf course?
 swe: Vad är yardtalen av den här golfbanan?
 bul: Какво е разстоянието в ярдове на този голф игрище?
@@ -229654,7 +229654,7 @@ swe: en mycket offentliggörad räd på ett yardiefäste hade först simulerats 
 bul: много разгласяван набег на ярди крепост първо беше бил симулиран в размирен град
 key: 1 yardieMasc_N 10822225-n
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP on_1_Prep (AdvIP whatSg_IP (TimeNP (MassNP (ComplN2 kind_of_N2 (MassNP (UseN yardstick_1_N))))))) (PredVP (UsePron he_Pron) (ProgrVP (ReflVPSlash (SlashV2a base_1_V2) (ReflPoss NumSg (UseN judgment_1_N)))))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP on_1_Prep (IdetCN (IdetQuant what_IQuant NumSg) (ComplN2 kind_of_N2 (MassNP (UseN yardstick_1_N))))) (PredVP (UsePron he_Pron) (ProgrVP (ReflVPSlash (SlashV2a base_1_V2) (ReflPoss NumSg (UseN judgment_1_N)))))))) NoVoc QuestMark
 eng: on what kind of yardstick is he basing his judgment?
 swe: På vad slag av måttstock håller han på att basera sitt omdöme?
 bul: На какъв вид мерило базира своята преценка той?
@@ -229906,7 +229906,7 @@ swe: oka draghästarna tillsammans
 bul: впрегни теглителните коне заедно
 key: 1 yoke_3_V2 01493615-v
 
-abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP whatSgNeut_IP) (DetCN (DetQuant gen_Quant NumSg) (AdjCN (PositA yon_A) (UseN place_1_N)))))) NoVoc QuestMark
+abs: PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIComp (CompIP (IdetIP (IdetQuant what_IQuant NumSg))) (DetCN (DetQuant gen_Quant NumSg) (AdjCN (PositA yon_A) (UseN place_1_N)))))) NoVoc QuestMark
 eng: what is yon place?
 swe: Vad är den hina platsen?
 bul: Какво е отсрещното място?
@@ -231715,7 +231715,7 @@ frm* ?
 sem: indicate(during(E),Cause,?Recipient,Topic)
 key: indicate-78/98 designate_3_V2 imply_1_V2 imply_2_V2 imply_4_V2 predict_2_V2 prognosticate_2_V2 forebode_V2 anticipate_4_V2 explain_2_V2 indicate_2_V2 say_11_V2 demonstrate_2_V2 establish_3_V2 prove_2_V2 show_2_V2
 
-abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UseDAP (DetDAP (DetQuant this_Quant NumSg))) (SlashV2a indicate_5_V2)))) (PlusChunk (IP_Chunk whatSg_IP) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPastSimple ASimul) PPos (SlashVP (UsePron he_Pron) (SlashVV shall_VV ASimul PPos (SlashV2a do_9_V2))))) (OneChunk fullstop_Chunk))))
+abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UseDAP (DetDAP (DetQuant this_Quant NumSg))) (SlashV2a indicate_5_V2)))) (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPastSimple ASimul) PPos (SlashVP (UsePron he_Pron) (SlashVV shall_VV ASimul PPos (SlashV2a do_9_V2))))) (OneChunk fullstop_Chunk))))
 eng: This indicates what he should do.
 swe: * detta indikerar vad han skulle göra.
 bul: * това показва какъв той щеше да се държи като.
@@ -231747,7 +231747,7 @@ frm* ?
 sem: indicate(during(E),Cause,Recipient,Topic)
 key: indicate-78-1/101 explain_2_V2 indicate_2_V2 say_11_V2 demonstrate_2_V2 establish_3_V2 prove_2_V2 show_2_V2
 
-abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (AdvSlash (SlashVP (UseDAP (DetDAP (DetQuant this_Quant NumSg))) (SlashV2a indicate_5_V2)) (PrepNP to_2_Prep (UsePron i_Pron))))) (PlusChunk (IP_Chunk whatSg_IP) (PlusChunk (NP_Nom_Chunk (UsePron he_Pron)) (PlusChunk copula_Chunk (OneChunk fullstop_Chunk)))))
+abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (AdvSlash (SlashVP (UseDAP (DetDAP (DetQuant this_Quant NumSg))) (SlashV2a indicate_5_V2)) (PrepNP to_2_Prep (UsePron i_Pron))))) (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PlusChunk (NP_Nom_Chunk (UsePron he_Pron)) (PlusChunk copula_Chunk (OneChunk fullstop_Chunk)))))
 eng: This indicates to me what he is.
 swe: * detta indikerar till mig vad han är.
 bul: * това показва на мен какъв той съм.
@@ -233047,7 +233047,7 @@ frm* ?
 sem: concentrate(during(E),Experiencer,Theme), cause(E,Theme)
 key: focus-87.1/200 focus_1_V concentrate_2_V brood_1_V fixate_1_V fixate_2_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron we_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a focus_3_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP on_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron we_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a focus_3_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP on_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: We focused on what to do.
 swe: Vi ett fokuserat på vad man dög.
 bul: Ние фокусирано [PredIAdvVP] на какво стигам.
@@ -235408,7 +235408,7 @@ swe: gänget avgick.
 bul: тайфата напусна.
 key: 1 leave_1_V 02013448-v escape-51.1/392@{Theme:10,Verb:17}
 
-abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP at_6_Prep (AdvIP whatSg_IP (TimeNP (MassNP (UseN time_7_N))))) (PredVP (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN train_1_N)) (UseV leave_1_V))))) NoVoc QuestMark
+abs+ PhrUttMark NoPConj (UttQS (UseQCl (TTAnt TPres ASimul) PPos (QuestIAdv (PrepIP at_6_Prep (IdetCN (IdetQuant what_IQuant NumSg) (UseN time_7_N))) (PredVP (DetCN (DetQuant (PossPron youSgFem_Pron) NumSg) (UseN train_1_N)) (UseV leave_1_V))))) NoVoc QuestMark
 eng: At what time does your train leave?
 swe: Vid vad tid avgår ditt tåg?
 bul: При какъв час напуска твоят влак?
@@ -237867,7 +237867,7 @@ frm* ?
 sem: approve(during(E),Agent,Theme)
 key: accept-77/596 accept_4_V2 accept_7_V2 understand_V encourage_1_V2 encourage_2_V2 encourage_2_V2V discourage_1_V2 discourage_2_V2 repent_1_V repent_1_V2 repent_2_V2 rue_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PositA accepted_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron they_Pron) (ProgrVPSlash (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PositA accepted_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron they_Pron) (ProgrVPSlash (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: I accepted what they were doing.
 swe: Jag det accepterade vad de gjorde.
 bul: Аз приетото какъвто те правиха.
@@ -238843,7 +238843,7 @@ frm* ?
 sem: assess(during(E),Agent,Theme,?Value)
 key: estimate-34.2/674 estimate_1_V2V gauge_1_V2 approximate_2_V2 guess_3_V2 judge_3_V2 assess_1_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a estimate_2_V2)) (EmbedQS (UseQCl (TTAnt TCond ASimul) PPos (QuestVP whatSgNeut_IP (UseComp (CompAP (PositA likely_1_A)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a estimate_2_V2)) (EmbedQS (UseQCl (TTAnt TCond ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (UseComp (CompAP (PositA likely_1_A)))))))))))) NoVoc FullStop
 eng: He estimated what would be likely.
 swe: Han ett uppskattat vad som skulle vara sannolikt.
 bul: Той оценено каквото би било вероятно.
@@ -239243,7 +239243,7 @@ frm* ?
 sem: declare(during(E),Agent,Theme,?Result)
 key: declare-29.4-1/702 prove_3_V prove_3_VS declare_4_V2 find_5_V2A find_5_V2V judge_2_V2 judge_4_V2 profess_4_V profess_7_V2
 
-abs+ PhrUttMark NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (AdjCN (SentAP (PastPartAP (SlashV2a declare_2_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron we_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2))))))) (UseN presidentMasc_3_N)))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (AdjCN (SentAP (PastPartAP (SlashV2a declare_2_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron we_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2))))))) (UseN presidentMasc_3_N)))) NoVoc FullStop
 eng: The president declared what we should do.
 swe: Den presidenten deklarerade vad vi borde göra.
 bul: Президентът деклариран какъвто ние трябваше да направим.
@@ -239253,7 +239253,7 @@ frm* ?
 sem: declare(during(E),Agent,Theme,?Result)
 key: declare-29.4-1/703 prove_3_V prove_3_VS declare_4_V2 find_5_V2A find_5_V2V judge_2_V2 judge_4_V2 profess_4_V profess_7_V2
 
-abs* PhrUttMark NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (AdjCN (SentAP (PastPartAP (SlashV2a declare_2_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))) (UseN presidentMasc_3_N)))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (DetCN (DetQuant DefArt NumSg) (AdjCN (SentAP (PastPartAP (SlashV2a declare_2_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))) (UseN presidentMasc_3_N)))) NoVoc FullStop
 eng: The president declared what to do.
 swe: Den presidenten deklarerade vilka [to_Adv] som duger.
 bul: Президентът деклариран каквито [to_Adv] стигат.
@@ -239418,7 +239418,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: say-37.7/718 blabber_V blabber_V2 vocalize_1_V2 vocalize_5_V2 volunteer_1_V2 advise_2_V2 announce_1_V2 announce_3_V2 articulate_2_V2 articulate_5_V2 blab_1_V blurt_out_V2 claim_1_VS confess_2_VS confide_1_V confide_1_V2 confide_1_VS convey_1_V2 declare_1_VS declare_3_VS interject_V2 interpose_3_V2 mention_1_V mention_2_VS observe_2_VS proclaim_2_V2 recount_1_VS reiterate_V2 relate_3_V2 reveal_2_V2 reveal_VS say_1_VS say_2_VS say_8_V2 say_5_V state_1_V2 volunteer_1_V2 repeat_1_V2 repeat_4_V2 remark_1_VS remark_2_V remark_2_VS note_1_VS report_1_V2 report_VS report_2_V2 suggest_1_V suggest_1_V2 suggest_1_VS suggest_2_V suggest_2_V2 suggest_2_VS hint_V hint_V2 hint_VS
 
-abs* PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (PastPartAP (SlashV2a suggest_3_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))) (UseN john_4_N)))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (PastPartAP (SlashV2a suggest_3_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))) (UseN john_4_N)))) NoVoc FullStop
 eng: John suggested what to do.
 swe: Sexköpare föreslaget vilka [to_Adv] som duger.
 bul: Клиент предложен каквито [to_Adv] стигат.
@@ -239428,7 +239428,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: say-37.7/719 blabber_V blabber_V2 vocalize_1_V2 vocalize_5_V2 volunteer_1_V2 advise_2_V2 announce_1_V2 announce_3_V2 articulate_2_V2 articulate_5_V2 blab_1_V blurt_out_V2 claim_1_VS confess_2_VS confide_1_V confide_1_V2 confide_1_VS convey_1_V2 declare_1_VS declare_3_VS interject_V2 interpose_3_V2 mention_1_V mention_2_VS observe_2_VS proclaim_2_V2 recount_1_VS reiterate_V2 relate_3_V2 reveal_2_V2 reveal_VS say_1_VS say_2_VS say_8_V2 say_5_V state_1_V2 volunteer_1_V2 repeat_1_V2 repeat_4_V2 remark_1_VS remark_2_V remark_2_VS note_1_VS report_1_V2 report_VS report_2_V2 suggest_1_V suggest_1_V2 suggest_1_VS suggest_2_V suggest_2_V2 suggest_2_VS hint_V hint_V2 hint_VS
 
-abs+ PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (PastPartAP (SlashV2a suggest_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron we_Pron) (SlashVV should_VV ASimul PPos (SlashV2a eat_1_V2))))))) (UseN john_4_N)))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (PastPartAP (SlashV2a suggest_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron we_Pron) (SlashVV should_VV ASimul PPos (SlashV2a eat_1_V2))))))) (UseN john_4_N)))) NoVoc FullStop
 eng: John suggested what we should eat.
 swe: Sexköpare föreslaget vad vi borde äta.
 bul: Клиент предложен какъвто ние трябваше да изядем.
@@ -239512,7 +239512,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: say-37.7-1-1/727 suggest_1_V suggest_1_V2 suggest_1_VS suggest_2_V suggest_2_V2 suggest_2_VS
 
-abs+ PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_1_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron she_Pron) (SlashVV can_1_VV ASimul PPos (SlashV2a do_1_V2))))))) (UseN john_4_N)))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_1_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron she_Pron) (SlashVV can_1_VV ASimul PPos (SlashV2a do_1_V2))))))) (UseN john_4_N)))) NoVoc FullStop
 eng: John suggested to her what she could do.
 swe: Sexköpare föreslaget till henne vad hon kunde göra.
 bul: Клиент предложен на нея какъвто тя можа да направи.
@@ -239522,7 +239522,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: say-37.7-1-1/728 suggest_1_V suggest_1_V2 suggest_1_VS suggest_2_V suggest_2_V2 suggest_2_VS
 
-abs* PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_3_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))) (UseN john_4_N)))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_3_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))) (UseN john_4_N)))) NoVoc FullStop
 eng: John suggested to her what to do.
 swe: Sexköpare föreslaget till henne vilka [to_Adv] som duger.
 bul: Клиент предложен на нея каквито [to_Adv] стигат.
@@ -239584,7 +239584,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: say-37.7-2/734 hint_V hint_V2 hint_VS
 
-abs+ PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_1_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron she_Pron) (SlashVV can_1_VV ASimul PPos (SlashV2a do_1_V2))))))) (UseN john_4_N)))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_1_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron she_Pron) (SlashVV can_1_VV ASimul PPos (SlashV2a do_1_V2))))))) (UseN john_4_N)))) NoVoc FullStop
 eng: John suggested to her what she could do.
 swe: Sexköpare föreslaget till henne vad hon kunde göra.
 bul: Клиент предложен на нея какъвто тя можа да направи.
@@ -239594,7 +239594,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: say-37.7-2/735 hint_V hint_V2 hint_VS
 
-abs* PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_3_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))) (UseN john_4_N)))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (MassNP (AdjCN (SentAP (AdvAP (PastPartAP (SlashV2a suggest_3_V2)) (PrepNP to_2_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))) (UseN john_4_N)))) NoVoc FullStop
 eng: John suggested to her what to do.
 swe: Sexköpare föreslaget till henne vilka [to_Adv] som duger.
 bul: Клиент предложен на нея каквито [to_Adv] стигат.
@@ -239619,7 +239619,7 @@ frm* ?
 sem: agree(result(E),Agent,Goal)
 key: settle-89/737 settle_3_V2 concur_1_V harmonize_1_V harmonize_4_V2 harmonize_5_V2 bargain_2_V bargain_2_V2 consent_V consent_V2V cohere_2_V jibe_1_V square_3_V square_3_V2 resolve_2_V resolve_2_V2 covenant_1_V covenant_2_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a settle_2_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP on_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a settle_2_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP on_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: They settled on what to do.
 swe: De ett satt på vad man dög.
 bul: Те разрешено [PredIAdvVP] на какво стигам.
@@ -239684,7 +239684,7 @@ frm* ?
 sem: discover(during(E),Agent,Theme,?Source)
 key: discover-84/743 deduce_1_V2 deduce_2_V2 determine_1_V2 determine_8_V2 discover_1_V2 discover_2_VS discover_3_V2 discover_4_V discover_5_V2 discover_7_V2 discover_8_V discover_8_V2 discover_8_VS find_2_V2 find_3_V2 find_4_V2 find_8_V2 find_VS guess_4_V2 realize_1_V2 realize_5_VS ascertain_4_V2 rationalize_1_V2 solve_1_V2 solve_2_V2 hear_2_VS learn_VS read_1_V read_1_V2 study_1_V2 find_out_2_V2 find_out_3_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a discover_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a discover_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: I discovered what he should do.
 swe: Jag ett upptäckt vad han borde göra.
 bul: Аз открито какъвто той трябваше да направи.
@@ -239694,7 +239694,7 @@ frm* ?
 sem: discover(during(E),Agent,Theme,?Source)
 key: discover-84/744 deduce_1_V2 deduce_2_V2 determine_1_V2 determine_8_V2 discover_1_V2 discover_2_VS discover_3_V2 discover_4_V discover_5_V2 discover_7_V2 discover_8_V discover_8_V2 discover_8_VS find_2_V2 find_3_V2 find_4_V2 find_8_V2 find_VS guess_4_V2 realize_1_V2 realize_5_VS ascertain_4_V2 rationalize_1_V2 solve_1_V2 solve_2_V2 hear_2_VS learn_VS read_1_V read_1_V2 study_1_V2 find_out_2_V2 find_out_3_V2
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a discover_8_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a discover_8_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: I discovered what to do.
 swe: Jag [AdjAsNP] upptäckt vilka [to_Adv] som duger.
 bul: Аз [AdjAsNP] открит каквито [to_Adv] стигат.
@@ -239756,7 +239756,7 @@ frm* ?
 sem: discover(during(E),Agent,Theme,Source)
 key: discover-84-1/750 hear_2_VS learn_VS read_1_V read_1_V2 study_1_V2 find_out_2_V2 find_out_3_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a learn_1_V2)) (PrepNP from_Prep (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a learn_1_V2)) (PrepNP from_Prep (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: I learned from him about what to do.
 swe: Jag en sig lärd från honom om vad man dög.
 bul: Аз научен от него [PredIAdvVP] за какво стигам.
@@ -239786,7 +239786,7 @@ frm* ?
 sem: discover(during(E),Agent,Theme,?Source)
 key: discover-84-1/753 hear_2_VS learn_VS read_1_V read_1_V2 study_1_V2 find_out_2_V2 find_out_3_V2
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a discover_8_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a discover_8_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: I discovered what to do.
 swe: Jag [AdjAsNP] upptäckt vilka [to_Adv] som duger.
 bul: Аз [AdjAsNP] открит каквито [to_Adv] стигат.
@@ -239818,7 +239818,7 @@ frm* ?
 sem: discover(during(E),Agent,Theme,?Source)
 key: discover-84-1-1/756 hear_2_VS learn_VS read_1_V read_1_V2 study_1_V2 find_out_2_V2 find_out_3_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a learn_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP about_1_Prep whatSgNeut_IP) (PredVP (UsePron he_Pron) (UseV drink_2_V))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a learn_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestIAdv (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (PredVP (UsePron he_Pron) (UseV drink_2_V))))))))))) NoVoc FullStop
 eng: I learned about what he drank.
 swe: Jag en sig lärd om vad han drack.
 bul: Аз научен за каквото той пи.
@@ -240826,7 +240826,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: transfer_mesg-37.1.1/836 demonstrate_1_V2 elucidate_1_V2 elucidate_2_V2 explain_1_V2 explain_2_V2 explicate_1_V2 expound_1_V2 expound_1_VS narrate_2_V2 preach_1_V2 recap_V2 recapitulate_1_V2 recite_2_V2 recite_3_V2 recite_4_V2 relay_1_V2 illustrate_1_V2 illustrate_1_VS verify_1_V2 verify_4_V2 corroborate_2_V2 communicate_1_V2 communicate_2_V2 outline_1_V2 summarize_1_V2 sum_up_1_V2 boil_down_to_V2 snitch_2_V2 dictate_2_V2 quote_1_V2 read_3_V2 show_7_V2 teach_1_V3 tell_1_V3 tell_2_V2 tell_3_V2 write_2_V write_3_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a explain_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a explain_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: I explained what he should do.
 swe: Jag ett förklarat vad han borde göra.
 bul: Аз обяснено какъвто той трябваше да направи.
@@ -240836,7 +240836,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: transfer_mesg-37.1.1/837 demonstrate_1_V2 elucidate_1_V2 elucidate_2_V2 explain_1_V2 explain_2_V2 explicate_1_V2 expound_1_V2 expound_1_VS narrate_2_V2 preach_1_V2 recap_V2 recapitulate_1_V2 recite_2_V2 recite_3_V2 recite_4_V2 relay_1_V2 illustrate_1_V2 illustrate_1_VS verify_1_V2 verify_4_V2 corroborate_2_V2 communicate_1_V2 communicate_2_V2 outline_1_V2 summarize_1_V2 sum_up_1_V2 boil_down_to_V2 snitch_2_V2 dictate_2_V2 quote_1_V2 read_3_V2 show_7_V2 teach_1_V3 tell_1_V3 tell_2_V2 tell_3_V2 write_2_V write_3_V2
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a explain_1_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a explain_1_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: I explained what to do.
 swe: Jag [AdjAsNP] förklarad vilka [to_Adv] som duger.
 bul: Аз [AdjAsNP] обяснен каквито [to_Adv] стигат.
@@ -240950,7 +240950,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: transfer_mesg-37.1.1-1-1/848 show_7_V2 teach_1_V3 tell_1_V3 tell_2_V2 tell_3_V2 write_2_V write_3_V2
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron she_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (Slash2V3 tell_1_V3 (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron she_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (Slash2V3 tell_1_V3 (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: She told him what to do.
 swe: Hon [AdjAsNP] berättad honom vilka [to_Adv] som duger.
 bul: Тя [AdjAsNP] казан каквито [to_Adv] стигат.
@@ -241045,7 +241045,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/857 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a ask_4_V2)) (TimeNP (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (ProgrVPSlash (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a ask_4_V2)) (TimeNP (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (ProgrVPSlash (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: I asked him what he was doing.
 swe: Jag ett tillfrågat honom vad han gjorde.
 bul: Аз попитано него какъвто той прави.
@@ -241065,7 +241065,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/859 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (AdvAP (PastPartAP (SlashV2a ask_2_V2)) (TimeNP (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (AdvAP (PastPartAP (SlashV2a ask_2_V2)) (TimeNP (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: He asked him what to do.
 swe: Han [AdjAsNP] ställd honom vilka [to_Adv] som duger.
 bul: Той [AdjAsNP] зададен него каквито [to_Adv] стигат.
@@ -241085,7 +241085,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/861 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a ask_4_V2)) (TimeNP (AdvNP (UsePron he_Pron) about_3_Adv))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (SlashV2a want_1_V2))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a ask_4_V2)) (TimeNP (AdvNP (UsePron he_Pron) about_3_Adv))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashV2a want_1_V2))))))))))) NoVoc FullStop
 eng: He asked him about what he wanted.
 swe: Han ett tillfrågat honom omkring vad han ville ha.
 bul: Той попитано него наоколо какъвто той поиска.
@@ -241105,7 +241105,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/863 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a ask_4_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a ask_4_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: He asked about what to do.
 swe: Han en tillfrågad om vad man dög.
 bul: Той попитан [PredIAdvVP] за какво стигам.
@@ -241165,7 +241165,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/869 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a ask_4_V2)) (PrepNP of_1_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a ask_4_V2)) (PrepNP of_1_Prep (UsePron she_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: He asked of her about what to do.
 swe: Han en tillfrågad av henne om vad man dög.
 bul: Той попитан от нея [PredIAdvVP] за какво стигам.
@@ -241195,7 +241195,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/872 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PastPartAP (SlashV2a ask_4_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_1_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PastPartAP (SlashV2a ask_4_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_1_V2)))))))))))) NoVoc FullStop
 eng: He asked what he should do.
 swe: Han det tillfrågade vad han borde göra.
 bul: Той попитаното какъвто той трябваше да направи.
@@ -241215,7 +241215,7 @@ frm* ?
 sem: transfer_info(during(E),Agent,?Recipient,Topic), cause(Agent,E)
 key: inquire-37.1.2/874 ask_2_V2 ask_4_V2 enquire_1_V enquire_1_V2 inquire_1_V inquire_2_V inquire_2_V2 consult_1_V consult_1_V2 consult_2_V2 pry_3_V
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a ask_2_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a ask_2_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: He asked what to do.
 swe: Han [AdjAsNP] ställd vilka [to_Adv] som duger.
 bul: Той [AdjAsNP] зададен каквито [to_Adv] стигат.
@@ -241314,7 +241314,7 @@ frm* ?
 sem: consider(during(E),Agent,Theme)
 key: consider-29.9-1-1/883 consider_5_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a consider_5_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSgNeut_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_1_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAPMasc (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a consider_5_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_1_V2)))))))))))) NoVoc FullStop
 eng: He considered what he should do.
 swe: Han en tänkt vad han borde göra.
 bul: Той обмислен каквото той трябваше да направи.
@@ -241324,7 +241324,7 @@ frm* ?
 sem: consider(during(E),Agent,Theme)
 key: consider-29.9-1-1/884 consider_5_V2
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a consider_2_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a consider_2_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: He considered what to do.
 swe: Han [AdjAsNP] övervägd vilka [to_Adv] som duger.
 bul: Той [AdjAsNP] взет предвид каквито [to_Adv] стигат.
@@ -242927,7 +242927,7 @@ frm* ?
 sem: emotional_state(E,Experiencer), in_reaction_to(E,Stimulus)
 key: empathize-88.2/1024 empathize_1_V sympathize_2_V sympathize_3_V identify_3_V commiserate_V
 
-abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres AAnter) PPos (PredVP (UsePron youSgFem_Pron) (AdVVP really_1_AdV (AdvVP (UseV get_16_V) (InOrderToVP ASimul PPos he_Pron (UseV empathize_1_V))))))) (PlusChunk (IAdv_Chunk (PrepIP with_Prep whatSg_IP)) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UsePron they_Pron) (SlashV2a want_4_V2)))) (OneChunk fullstop_Chunk))))
+abs* ChunkPhr (PlusChunk (S_Chunk (UseCl (TTAnt TPres AAnter) PPos (PredVP (UsePron youSgFem_Pron) (AdVVP really_1_AdV (AdvVP (UseV get_16_V) (InOrderToVP ASimul PPos he_Pron (UseV empathize_1_V))))))) (PlusChunk (IAdv_Chunk (PrepIP with_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg)))) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UsePron they_Pron) (SlashV2a want_4_V2)))) (OneChunk fullstop_Chunk))))
 eng: You've really got to empathize with what they want.
 swe: * du har verkligen fått för att [empathize_1_V] [empathize_1_V] med vad de vill.
 bul: * ти наистина си стигнал за да разбера какъв те искат.
@@ -243542,7 +243542,7 @@ frm* ?
 sem: social_interaction(during(E),Agent,CoAgent), conflict(during(E),Agent,CoAgent), about(E,Topic)
 key: battle-36.4/1078 consult_3_V argue_2_V argue_2_V2 argue_2_VS bargain_2_V bargain_2_V2 battle_V bicker_V brawl_V clash_3_V combat_V2 compete_V conflict_1_V correspond_3_V dicker_V differ_2_V disagree_with_1_V2 dispute_2_V2 duel_V fight_3_V joust_V quarrel_V quibble_2_V scuffle_2_V skirmish_V spar_2_V spar_3_V spar_4_V spat_5_V spat_5_V2 struggle_1_VV squabble_V tilt_4_V tilt_4_V2 tussle_1_V vie_V war_V wrangle_1_V wrestle_4_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a battle_V2)) (PrepNP with_Prep (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a battle_V2)) (PrepNP with_Prep (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: I battled with him about what to do.
 swe: Jag ett kämpat med honom om vad man dög.
 bul: Аз борено с него [PredIAdvVP] за какво стигам.
@@ -243604,7 +243604,7 @@ frm* ?
 sem: social_interaction(during(E),Agent_i,Agent_j), conflict(during(E),Agent_i,Agent_j), about(E,Topic)
 key: battle-36.4-1/1084 argue_2_V argue_2_V2 argue_2_VS bargain_2_V bargain_2_V2 battle_V bicker_V brawl_V clash_3_V combat_V2 compete_V conflict_1_V correspond_3_V dicker_V differ_2_V disagree_with_1_V2 dispute_2_V2 duel_V fight_3_V joust_V quarrel_V quibble_2_V scuffle_2_V skirmish_V spar_2_V spar_3_V spar_4_V spat_5_V spat_5_V2 struggle_1_VV squabble_V tilt_4_V tilt_4_V2 tussle_1_V vie_V war_V wrangle_1_V wrestle_4_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a battle_V2)) about_2_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (UseComp (CompNP (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA right_2_A) (UseN thing_2_N)))))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a battle_V2)) about_2_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (UseComp (CompNP (DetCN (DetQuant DefArt NumSg) (AdjCN (PositA right_2_A) (UseN thing_2_N)))))))))))))) NoVoc FullStop
 eng: They battled about what was the right thing.
 swe: De ett kämpat omkring vad som var den rätta saken.
 bul: Те борено наоколо каквото беше правилното нещо.
@@ -243624,7 +243624,7 @@ frm* ?
 sem: social_interaction(during(E),Agent_i,Agent_j), conflict(during(E),Agent_i,Agent_j), about(E,Topic)
 key: battle-36.4-1/1086 argue_2_V argue_2_V2 argue_2_VS bargain_2_V bargain_2_V2 battle_V bicker_V brawl_V clash_3_V combat_V2 compete_V conflict_1_V correspond_3_V dicker_V differ_2_V disagree_with_1_V2 dispute_2_V2 duel_V fight_3_V joust_V quarrel_V quibble_2_V scuffle_2_V skirmish_V spar_2_V spar_3_V spar_4_V spat_5_V spat_5_V2 struggle_1_VV squabble_V tilt_4_V tilt_4_V2 tussle_1_V vie_V war_V wrangle_1_V wrestle_4_V
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a battle_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a battle_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: They battled about what to do.
 swe: De ett kämpat om vad man dög.
 bul: Те борено [PredIAdvVP] за какво стигам.
@@ -244810,7 +244810,7 @@ frm* ?
 sem: describe(during(E),Agent,Theme), cause(Agent,E)
 key: characterize-29.2-1-1/1186 portray_1_V2 describe_1_V2 describe_2_V2 accept_1_V2 accept_4_V2 accept_7_V2 envisage_V2 identify_1_V2 identify_6_V2 imagine_1_V2 visualize_1_V2 remember_1_V2 remember_VS remember_1_VV recollect_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a describe_2_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron we_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PastPartAP (SlashV2a describe_2_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron we_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: He described what we should do.
 swe: Han ett beskrivet vad vi borde göra.
 bul: Той описано какъвто ние трябваше да направим.
@@ -244820,7 +244820,7 @@ frm* ?
 sem: describe(during(E),Agent,Theme), cause(Agent,E)
 key: characterize-29.2-1-1/1187 portray_1_V2 describe_1_V2 describe_2_V2 accept_1_V2 accept_4_V2 accept_7_V2 envisage_V2 identify_1_V2 identify_6_V2 imagine_1_V2 visualize_1_V2 remember_1_V2 remember_VS remember_1_VV recollect_V2
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a describe_1_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a describe_1_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: He described what to do.
 swe: Han [AdjAsNP] beskriven vilka [to_Adv] som duger.
 bul: Той [AdjAsNP] описан каквито [to_Adv] стигат.
@@ -244852,7 +244852,7 @@ frm* ?
 sem: describe(during(E),Agent,Theme), cause(Agent,E)
 key: characterize-29.2-1-2/1190 report_1_V2 report_VS report_2_V2 reveal_2_V2 reveal_VS
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PastPartAP (SlashV2a reveal_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PastPartAP (SlashV2a reveal_1_V2)) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: He revealed what he should do.
 swe: Han det avslöjade vad han borde göra.
 bul: Той разкритото какъвто той трябваше да направи.
@@ -244862,7 +244862,7 @@ frm* ?
 sem: describe(during(E),Agent,Theme), cause(Agent,E)
 key: characterize-29.2-1-2/1191 report_1_V2 report_VS report_2_V2 reveal_2_V2 reveal_VS
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a reveal_1_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron he_Pron) (TimeNP (AdjAsNP (SentAP (PastPartAP (SlashV2a reveal_1_V2)) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: He revealed what to do.
 swe: Han [AdjAsNP] avslöjad vilka [to_Adv] som duger.
 bul: Той [AdjAsNP] разкрит каквито [to_Adv] стигат.
@@ -245026,7 +245026,7 @@ frm* ?
 sem: perceive(during(E),Experiencer,Stimulus), in_reaction_to(E,Stimulus)
 key: see-30.1/1205 smell_1_V2 taste_3_V2 taste_2_V2 taste_5_V2 detect_V2 discern_V2 feel_VS feel_3_V2 feel_4_VA feel_9_V2 sense_1_V2 notice_1_V2 notice_V notice_2_V2 notice_2_VS see_1_V2 see_3_V2 see_4_V2 see_7_V2 see_9_V2 see_11_V2 see_12_V2 see_13_V2 see_19_V2 see_20_V2 hear_1_V hear_1_V2 hear_1_V2V hear_2_VS hear_4_V2 hear_5_V2
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (MassNP (SentCN (UseN saw_2_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron they_Pron) (SlashV2a do_2_V2)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron i_Pron) (TimeNP (MassNP (SentCN (UseN saw_2_N) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron they_Pron) (SlashV2a do_2_V2)))))))))) NoVoc FullStop
 eng: I saw what they did.
 swe: Jag såg vad de gjorde.
 bul: Аз трион какъвто те направиха.
@@ -245135,7 +245135,7 @@ frm* ?
 sem: understand(E,Experiencer,Stimulus,?Attribute)
 key: comprehend-87.2/1215 misconstrue_V2 misinterpret_3_V2 misunderstand_V2 misapprehend_V2 understand_1_V2 understand_2_V2 understand_4_VS understand_3_V2 grasp_2_V2 comprehend_1_V2 apprehend_1_V2 follow_23_V follow_23_V2 fathom_1_V2
 
-abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UsePron i_Pron) (SlashV2a understand_1_V2)))) (PlusChunk (IP_Chunk whatSg_IP) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPastSimple ASimul) PPos (SlashVP (UsePron we_Pron) (SlashVV shall_VV ASimul PPos (SlashV2a do_9_V2))))) (OneChunk fullstop_Chunk))))
+abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UsePron i_Pron) (SlashV2a understand_1_V2)))) (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPastSimple ASimul) PPos (SlashVP (UsePron we_Pron) (SlashVV shall_VV ASimul PPos (SlashV2a do_9_V2))))) (OneChunk fullstop_Chunk))))
 eng: I understand what we should do.
 swe: * jag förstår vad vi skulle göra.
 bul: * аз разбирам какъв ние щяхме да се държим като.
@@ -245649,7 +245649,7 @@ frm* ?
 sem: social_interaction(during(E),Agent_i,Agent_j), about(E,Theme)
 key: correspond-36.1/1256 banter_V banter_V2 bargain_2_V bargain_2_V2 collaborate_1_V collaborate_2_V commiserate_V communicate_5_V concur_1_V confabulate_2_V confabulate_3_V consort_1_V cooperate_V correspond_3_V decide_V decide_VS decide_VV decide_2_V2 dissent_3_V disagree_with_1_V2 flirt_1_V haggle_1_V hobnob_V mate_1_V mate_2_V2 mingle_2_V neck_V negotiate_7_V2 plot_1_V2 rendezvous_V renegotiate_1_V2 spoon_2_V spoon_2_V2 agree_on_1_V2 agree_with_1_V2 agree_to_V2 agree_2_VV agree_3_V debate_4_V debate_4_V2 argue_2_V argue_2_V2 argue_2_VS
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PositA agreed_A) about_2_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP whatSgNeut_IP (ComplVV should_VV ASimul PPos (PassVPSlash (SlashV2a do_1_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PositA agreed_A) about_2_Adv) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestVP (IdetIP (IdetQuant what_IQuant NumSg)) (ComplVV should_VV ASimul PPos (PassVPSlash (SlashV2a do_1_V2)))))))))))) NoVoc FullStop
 eng: They agreed about what should be done.
 swe: De ett överenskomnt omkring vad som borde göras.
 bul: Те договорено наоколо каквото трябваше да бъде направено.
@@ -245669,7 +245669,7 @@ frm* ?
 sem: social_interaction(during(E),Agent_i,Agent_j), about(E,Theme)
 key: correspond-36.1/1258 banter_V banter_V2 bargain_2_V bargain_2_V2 collaborate_1_V collaborate_2_V commiserate_V communicate_5_V concur_1_V confabulate_2_V confabulate_3_V consort_1_V cooperate_V correspond_3_V decide_V decide_VS decide_VV decide_2_V2 dissent_3_V disagree_with_1_V2 flirt_1_V haggle_1_V hobnob_V mate_1_V mate_2_V2 mingle_2_V neck_V negotiate_7_V2 plot_1_V2 rendezvous_V renegotiate_1_V2 spoon_2_V spoon_2_V2 agree_on_1_V2 agree_with_1_V2 agree_to_V2 agree_2_VV agree_3_V debate_4_V debate_4_V2 argue_2_V argue_2_V2 argue_2_VS
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PositA agreed_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSgNeut_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (PositA agreed_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIP (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: They agreed about what to do.
 swe: De ett överenskomnt om vad man dög.
 bul: Те договорено [PredIAdvVP] за какво стигам.
@@ -245699,7 +245699,7 @@ frm* ?
 sem: social_interaction(during(E),Agent,CoAgent), about(E,Theme)
 key: correspond-36.1/1261 banter_V banter_V2 bargain_2_V bargain_2_V2 collaborate_1_V collaborate_2_V commiserate_V communicate_5_V concur_1_V confabulate_2_V confabulate_3_V consort_1_V cooperate_V correspond_3_V decide_V decide_VS decide_VV decide_2_V2 dissent_3_V disagree_with_1_V2 flirt_1_V haggle_1_V hobnob_V mate_1_V mate_2_V2 mingle_2_V neck_V negotiate_7_V2 plot_1_V2 rendezvous_V renegotiate_1_V2 spoon_2_V spoon_2_V2 agree_on_1_V2 agree_with_1_V2 agree_to_V2 agree_2_VV agree_3_V debate_4_V debate_4_V2 argue_2_V argue_2_V2 argue_2_VS
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PositA agreed_A) (PrepNP with_Prep (AdvNP (UsePron he_Pron) about_4_Adv))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSgNeut_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PositA agreed_A) (PrepNP with_Prep (AdvNP (UsePron he_Pron) about_4_Adv))) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIP (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: They agreed with him about what he should do.
 swe: De ett överenskomnt med honom omkring vad han borde göra.
 bul: Те договорено с него наоколо каквото той трябваше да направи.
@@ -245709,7 +245709,7 @@ frm* ?
 sem: social_interaction(during(E),Agent,CoAgent), about(E,Theme)
 key: correspond-36.1/1262 banter_V banter_V2 bargain_2_V bargain_2_V2 collaborate_1_V collaborate_2_V commiserate_V communicate_5_V concur_1_V confabulate_2_V confabulate_3_V consort_1_V cooperate_V correspond_3_V decide_V decide_VS decide_VV decide_2_V2 dissent_3_V disagree_with_1_V2 flirt_1_V haggle_1_V hobnob_V mate_1_V mate_2_V2 mingle_2_V neck_V negotiate_7_V2 plot_1_V2 rendezvous_V renegotiate_1_V2 spoon_2_V spoon_2_V2 agree_on_1_V2 agree_with_1_V2 agree_to_V2 agree_2_VV agree_3_V debate_4_V debate_4_V2 argue_2_V argue_2_V2 argue_2_VS
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a agree_with_1_V2)) (TimeNP (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TCond ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep whatSg_IP) (UseV do_7_V)))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron they_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant IndefArt NumSg)) (SentAP (AdvAP (PastPartAP (SlashV2a agree_with_1_V2)) (TimeNP (UsePron he_Pron))) (EmbedQS (UseQCl (TTAnt TCond ASimul) PPos (PredIAdvVP (PrepIP about_1_Prep (IdetIPMasc (IdetQuant what_IQuant NumSg))) (UseV do_7_V)))))))))) NoVoc FullStop
 eng: They agreed with him about what to do.
 swe: De ett hållet honom om vad man skulle duga.
 bul: Те съгласено него [PredIAdvVP] за какъв стигам.
@@ -245739,7 +245739,7 @@ frm* ?
 sem: social_interaction(during(E),Agent_i,Agent_j), about(E,Theme)
 key: correspond-36.1/1265 banter_V banter_V2 bargain_2_V bargain_2_V2 collaborate_1_V collaborate_2_V commiserate_V communicate_5_V concur_1_V confabulate_2_V confabulate_3_V consort_1_V cooperate_V correspond_3_V decide_V decide_VS decide_VV decide_2_V2 dissent_3_V disagree_with_1_V2 flirt_1_V haggle_1_V hobnob_V mate_1_V mate_2_V2 mingle_2_V neck_V negotiate_7_V2 plot_1_V2 rendezvous_V renegotiate_1_V2 spoon_2_V spoon_2_V2 agree_on_1_V2 agree_with_1_V2 agree_to_V2 agree_2_VV agree_3_V debate_4_V debate_4_V2 argue_2_V argue_2_V2 argue_2_VS
 
-abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron we_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PositA agreed_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash whatSg_IP (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
+abs+ PhrUttMark NoPConj (UttNP (AdvNP (UsePron we_Pron) (TimeNP (UseDAP (AdjDAP (DetDAP (DetQuant gen_Quant NumSg)) (SentAP (PositA agreed_A) (EmbedQS (UseQCl (TTAnt TPastSimple ASimul) PPos (QuestSlash (IdetIPMasc (IdetQuant what_IQuant NumSg)) (SlashVP (UsePron he_Pron) (SlashVV should_VV ASimul PPos (SlashV2a do_2_V2)))))))))))) NoVoc FullStop
 eng: We agreed what he should do.
 swe: Vi det överenskomna vad han borde göra.
 bul: Ние договореното какъвто той трябваше да направи.
@@ -245771,7 +245771,7 @@ frm* ?
 sem: social_interaction(during(E),Agent_i,Agent_j), about(E,Theme)
 key: correspond-36.1-1/1268 agree_on_1_V2 agree_with_1_V2 agree_to_V2 agree_2_VV agree_3_V debate_4_V debate_4_V2 argue_2_V argue_2_V2 argue_2_VS
 
-abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron we_Pron) (TimeNP (AdjAsNP (SentAP (PositA agreed_A) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP whatPl_IP to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
+abs* PhrUttMark NoPConj (UttNP (AdvNP (UsePron we_Pron) (TimeNP (AdjAsNP (SentAP (PositA agreed_A) (EmbedQS (UseQCl (TTAnt TPres ASimul) PPos (QuestVP (AdvIP (IdetIP (IdetQuant what_IQuant NumPl)) to_Adv) (UseV do_7_V))))))))) NoVoc FullStop
 eng: We agreed what to do.
 swe: Vi [AdjAsNP] överenskomn vilka [to_Adv] som duger.
 bul: Ние [AdjAsNP] договорен каквито [to_Adv] стигат.
@@ -246057,7 +246057,7 @@ frm* ?
 sem: enforce(during(E),Agent,Theme)
 key: enforce-63/1291 control_1_V2 enforce_2_V2 impose_1_V2
 
-abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PNeg (AdvSlash (SlashVP (UsePron i_Pron) (SlashVV can_1_VV ASimul PPos (SlashV2a impose_1_V2))) (SubjS that_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (UseV get_16_V))))))) (PlusChunk (IP_Chunk whatSg_IP) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UsePron i_Pron) (SlashV2a want_4_V2)))) (OneChunk fullstop_Chunk))))
+abs* ChunkPhr (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PNeg (AdvSlash (SlashVP (UsePron i_Pron) (SlashVV can_1_VV ASimul PPos (SlashV2a impose_1_V2))) (SubjS that_Subj (UseCl (TTAnt TPres ASimul) PPos (PredVP (UsePron i_Pron) (UseV get_16_V))))))) (PlusChunk (IP_Chunk (IdetIPMasc (IdetQuant what_IQuant NumSg))) (PlusChunk (SSlash_Chunk (UseSlash (TTAnt TPres ASimul) PPos (SlashVP (UsePron i_Pron) (SlashV2a want_4_V2)))) (OneChunk fullstop_Chunk))))
 eng: I cannot impose that I get what I want.
 swe: * jag kan inte påtvinga att jag får vad jag vill.
 bul: * аз не мога да налагам че аз стигам какъв аз искам.

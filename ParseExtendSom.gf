@@ -3,7 +3,7 @@ concrete ParseExtendSom of ParseExtend =
   ExtendSom - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
-  NumeralSom - [num], PunctuationX ** open Prelude, ResSom, GrammarSom, (G=GrammarSom), ParadigmsSom in {
+  NumeralSom - [num], PunctuationX ** open (Q = QuestionSom), Prelude, ResSom, GrammarSom, (G=GrammarSom), ParadigmsSom in {
 
 lin gen_Quant = DefArt ;
 
@@ -95,7 +95,6 @@ lin AdvAdv adv1 adv2 = adv2 ** {
       berri = linAdv adv1 ++ adv2.berri
       } ;
 
-lin whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
 
 lin that_RP = IdRP ;
 
@@ -120,5 +119,9 @@ lin EmbedVP ant pol p vp = {s = infVP vp} ;
 
 lin RecipVPSlash vps = GrammarSom.ReflVP vps ;
     RecipVPSlashCN vps cn = GrammarSom.ReflVP vps ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

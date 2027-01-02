@@ -3,7 +3,7 @@ concrete ParseExtendMon of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralMon - [num], PunctuationX **
-  open Prelude, ResMon, ParadigmsMon, (G = GrammarMon), (E = ExtendMon) in {
+  open (Q = QuestionMon), Prelude, ResMon, ParadigmsMon, (G = GrammarMon), (E = ExtendMon) in {
 
 lincat CNN = {s1, s2 : RCase => Str ; n : Number} ;
 
@@ -20,7 +20,7 @@ oper
 
 lin
  gen_Quant = {
-   s = \\_ => [] ; sp = \\_,_ => [] ; isPoss = False ; isDef = False
+   s = \\_ => [] ; sp = \\_,_ => [] ; isDef = False
    } ;
 
  UttAP pron ap = {s = pron.s ! PronCase Nom ++ ap.s} ;
@@ -40,15 +40,15 @@ lin
    } ;
  DetCNN quant conj cnn = {
    s = \\rc => quant.s ! cnn.n ++ cnn.s1 ! rc ++ conj.s2 ++ cnn.s2 ! rc ;
-   n = cnn.n ; p = P3 ; isPron = False ; isDef = quant.isDef
+   n = cnn.n ; p = P3 ; isPron = False
    } ;
- ReflPossCNN conj cnn = lin RNP {
+ ReflPossCNN conj cnn = lin NP {
    s = \\rc => reflPron ! Sg ! Gen ++ cnn.s1 ! rc ++ conj.s2 ++ cnn.s2 ! rc ;
-   n = cnn.n ; p = P3 ; isPron = False ; isDef = True ; lock_NP = <>
+   n = cnn.n ; p = P3 ; isPron = False
    } ;
- PossCNN_RNP quant conj cnn rnp = lin RNP {
+ PossCNN_RNP quant conj cnn rnp = lin NP {
    s = \\rc => quant.s ! cnn.n ++ cnn.s1 ! rc ++ conj.s2 ++ cnn.s2 ! rc ++ rnp.s ! rc ;
-   n = cnn.n ; p = P3 ; isPron = False ; isDef = quant.isDef ; lock_NP = <>
+   n = cnn.n ; p = P3 ; isPron = False
    } ;
 
  ReflVPSlash = E.ReflRNP ;
@@ -71,8 +71,6 @@ lin
  TimeNP np = {s = np.s ! Nom} ;
  AdvAdv adv mod = {s = mod.s ++ adv.s} ;
 
- whatSgFem_IP = {s = \\rc => (regN "юу").s ! SF Sg (toNCase rc Definite)} ;
- whatSgNeut_IP = whatSgFem_IP ;
  that_RP = {s = []} ;
 
  EmbedVP ant pol pron vp = {s = pron.s ! PronCase Acc ++ infVPPol vp ant.a pol.p Nom ++ "нь"} ;
@@ -92,5 +90,9 @@ lin
  FocusComp comp np = {s = \\_,_,_,_ => comp.s ! Nom ++ np.s ! Nom} ;
 
  num n = {s = n.s ; n = n.n} ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

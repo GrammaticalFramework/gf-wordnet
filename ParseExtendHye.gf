@@ -3,7 +3,7 @@ concrete ParseExtendHye of ParseExtend =
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralHye - [num], PunctuationX - [QuestMark] **
-  open Prelude, ResHye, ParadigmsHye in {
+  open (Q = QuestionHye), Prelude, ResHye, ParadigmsHye in {
 
 lincat
   CNN = {s : Case => Str; n : Number} ;
@@ -63,8 +63,6 @@ lin
   EnoughAdv adv = {s=adv.s ++ "բավական"} ;
   TimeNP np = {s=np.s!Nom} ;
   AdvAdv a b = {s=a.s++b.s} ;
-  whatSgFem_IP = {s="ի՞նչ"} ;
-  whatSgNeut_IP = {s="ի՞նչ"} ;
   that_RP = {s="որը"} ;
   EmbedVP ant pol pron vp = {s=pol.s ++ vp.s} ;
   ComplVV vv ant pol vp = prependVVComplement (pol.s ++ vp.s) vv ;
@@ -78,4 +76,8 @@ lin
   RecipVPSlash slash = extAddVP (extToVP slash) "միմյանց" ;
   RecipVPSlashCN slash cn = extAddVP (extToVP slash) (cn.s!Indef!Nom!Pl) ;
   FocusComp comp np = simpleCl (comp.s ++ np.s!Nom) ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

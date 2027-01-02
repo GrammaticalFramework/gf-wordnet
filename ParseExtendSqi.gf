@@ -5,7 +5,7 @@ concrete ParseExtendSqi of ParseExtend =
                UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash],
   NumeralSqi - [num], PunctuationX **
-  open Prelude, ParamX, ResSqi, GrammarSqi, (I=IrregSqi) in {
+  open (Q = QuestionSqi), Prelude, ParamX, ResSqi, GrammarSqi, (I=IrregSqi) in {
 
 lincat
   CNN = {s1,s2 : Species=>Case=>Str; g1,g2:Gender; n1,n2:Number} ;
@@ -56,8 +56,6 @@ lin
   EnoughAdv a={s=a.s++"mjaftueshëm"};
   ExtAdvAP ap adv={s=\\sp,c,g,n=>ap.s ! sp ! c ! g ! n++SOFT_BIND++","++adv.s};
   AdvAdv a b={s=a.s++b.s};
-  whatSgFem_IP={s="çfarë";a={gn=GSg Fem;p=P3}};
-  whatSgNeut_IP={s="çfarë";a={gn=GSg Masc;p=P3}};
   GenRP n cn={
     s=\\_,gn=>cn.s!Def!Nom!n.n++case gn of {
       GSg Masc=>"e të cilit";
@@ -98,4 +96,9 @@ lin
   RecipVPSlashCN sl cn=extAddVP (baseSlashVP sl) (\\_=>sl.c2.s++"njëri"++cn.s!Indef!Acc!Sg++"tjetrin");
   FocusComp comp np=PredVP np (UseComp comp);
   TimeNP np={s=np.s ! Acc};
+
+lin
+  IdetIPMasc = Q.IdetIP ;
+  IdetIPFem idet = {s = idet.s ! Fem ; a = agrgP3 Fem idet.n} ;
+
 }

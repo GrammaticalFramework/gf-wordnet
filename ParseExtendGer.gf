@@ -141,12 +141,6 @@ lin
 
     AdvAdv adv1 adv2 = {s = adv1.s ++ adv2.s} ;
 
-    whatSgFem_IP = {
-      s = \\c => "welch" + detEnding ! (GSg Fem) ! c ;
-      a = GSg Fem ;
-      isPron = True
-      } ;
-    whatSgNeut_IP = G.whatSg_IP ;
 
 lin SlashV2VNP v np ant pol vp =   -- bitte ihn, zu kaufen | lasse ihn kaufen   HL 3/22
       let prep = v.c2 ;
@@ -216,5 +210,10 @@ lin RelNP = G.RelNP ;
 lin BareN2 n = n ;
 
 lin that_RP = G.IdRP ;
+
+
+lin
+  IdetIPMasc idet = {s = idet.s ! Masc ; a = case idet.n of {Sg => GSg Masc ; _ => GPl} ; isPron = False} ;
+  IdetIPFem idet = {s = idet.s ! Fem ; a = case idet.n of {Sg => GSg Fem ; _ => GPl} ; isPron = False} ;
 
 }

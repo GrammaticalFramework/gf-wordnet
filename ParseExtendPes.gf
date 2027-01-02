@@ -9,7 +9,7 @@ concrete ParseExtendPes of ParseExtend =
     PiedPipingQuestSlash, PiedPipingRelSlash
   ],
   NumeralPes - [num],
-  PunctuationX - [QuestMark] ** open Prelude, ResPes in {
+  PunctuationX - [QuestMark] ** open (Q = QuestionPes), Prelude, ResPes in {
 
   lincat CNN = {s1 : Str ; s2 : Mod => Str ; n : Number} ;
 
@@ -23,8 +23,6 @@ concrete ParseExtendPes of ParseExtend =
       s = table {Ke => "که" ; Ance => "آنچه"} ;
       a = RNoAg
       } ;
-    whatSgFem_IP = {s = "چه چیزی" ; n = Sg} ;
-    whatSgNeut_IP = {s = "چه چیزی" ; n = Sg} ;
 
     num numeral = numeral ;
     UseACard card = {s = card.s ; n = Pl} ;
@@ -146,4 +144,8 @@ concrete ParseExtendPes of ParseExtend =
       a = agrP3 Pl ;
       animacy = Animate
       } ;
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
+
 }

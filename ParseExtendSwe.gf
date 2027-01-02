@@ -123,7 +123,6 @@ lin TimeNP np = {s = np.s ! accusative} ;
 
 lin AdvAdv adv1 adv2 = {s=adv1.s ++ adv2.s} ;
 
-lin whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
 
 lin that_RP = IdRP ;
 
@@ -163,5 +162,9 @@ lin RecipVPSlash slash = GrammarSwe.ComplSlash slash (regNP "varandra" "varandra
     RecipVPSlashCN slash cn = GrammarSwe.ComplSlash slash (DetCN (M.mkDet "varandras" Pl) cn);
 
 lin num x = x ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = \idet -> {s = \\c => idet.s ! utrum ; g = ngen2gen utrum ; n = idet.n} ;
 
 }

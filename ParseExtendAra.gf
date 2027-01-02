@@ -5,7 +5,7 @@ concrete ParseExtendAra of ParseExtend =
                PiedPipingQuestSlash, PiedPipingRelSlash],
  NumeralAra - [num],
  PunctuationX
-  ** open Prelude, ResAra, GrammarAra, ParadigmsAra, (S=StructuralAra), (P=ParamX) in {
+  ** open (Q = QuestionAra), Prelude, ResAra, GrammarAra, ParadigmsAra, (S=StructuralAra), (P=ParamX) in {
 
 lin gen_Quant = baseQuant ** {
       s = \\_,_,_,_ => [] ;
@@ -129,8 +129,6 @@ lin ExtAdvAP ap adv = ap ** {
     TimeNP np = {s = np.s ! Acc} ;
     AdvAdv a b = {s = a.s ++ b.s} ;
 
-    whatSgFem_IP = S.whatSg_IP ** {a = {pgn = Per3 Fem Sg ; isPron = False}} ;
-    whatSgNeut_IP = S.whatSg_IP ;
     that_RP = IdRP ;
 
 lin EmbedVP ant pol pron vp = {s = finiteVP ant pol pron.a.pgn vp} ;
@@ -187,5 +185,10 @@ oper reciprocalNP : NP = lin NP (indeclNP "بَعْضُهُمْ بَعْضًا" 
           ++ vp.obj.s
           ++ pred vp pgn tense pol.p
           ++ vp.s2 ;
+
+
+lin
+  IdetIPMasc = Q.IdetIP ;
+  IdetIPFem idet = idet ** {s = \\isPred => idet.s ; a = {pgn = agrP3 NoHum Fem idet.n ; isPron = False}} ;
 
 }

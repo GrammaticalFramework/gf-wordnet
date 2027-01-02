@@ -2,7 +2,7 @@ concrete ParseExtendTur of ParseExtend =
   ExtendTur - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash, ReflA2RNP, ReflRNP], NumeralTur - [num], PunctuationX ** 
-  open Prelude, ResTur, HarmonyTur, GrammarTur in {
+  open (Q = QuestionTur), Prelude, ResTur, HarmonyTur, GrammarTur in {
 
 lincat CNN = {
   s1,s2 : Case => Str;
@@ -100,8 +100,6 @@ lin EnoughAP ap ant pol vp = {
 lin EnoughAdv adv = {s = "yeterince" ++ adv.s} ;
 lin AdvAdv adv mod = {s = mod.s ++ adv.s} ;
 
-lin whatSgFem_IP = {s = "ne"} ;
-lin whatSgNeut_IP = {s = "ne"} ;
 
 lin EmbedVP ant pol p vp = {
       s = vp.compl ++ vp.s ! Perf ! VInf pol.p
@@ -156,5 +154,9 @@ lin num x = x ;
 lin BareN2 n = n ;
 
 lin that_RP = GrammarTur.IdRP ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

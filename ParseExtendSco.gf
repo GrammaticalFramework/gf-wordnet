@@ -2,7 +2,7 @@ concrete ParseExtendSco of ParseExtend =
   ExtendSco - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash], NumeralSco - [num], PunctuationX **
-  open Prelude, ResSco, MorphoEng, GrammarSco, (E = ExtraEng), ExtendSco, Coordination in {
+  open (Q = QuestionSco), Prelude, ResSco, MorphoEng, GrammarSco, (E = ExtraEng), ExtendSco, Coordination in {
 
 lin gen_Quant = {
       s  = \\hasCard,n => "" ;
@@ -93,7 +93,6 @@ lin TimeNP np = {s = np.s ! NPAcc} ;
 
 lin AdvAdv adv1 adv2 = {s=adv1.s ++ adv2.s} ;
 
-lin whatSgFem_IP, whatSgNeut_IP = whatSg_IP ;
 
 lin that_RP = E.that_RP ;
 
@@ -149,5 +148,9 @@ lin RecipVPSlash slash = GrammarSco.ComplSlash slash (variants {mkNP "each other
                                                                             mkDeterminer Sg "one another's"}) cn);
 
 lin num x = x ;
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

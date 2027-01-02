@@ -147,8 +147,6 @@ lin TimeNP np = {s = np.s ! RObj CPrep} ;
 
 lin AdvAdv adv1 adv2 = {s=adv1.s ++ adv2.s} ;
 
-lin whatSgFem_IP  = mkIP "каква" "каква" (GSg Fem) ;
-    whatSgNeut_IP = mkIP "какво" "какво" (GSg Neut) ;
 
 lin that_RP = IdRP ;
 
@@ -226,5 +224,10 @@ lin RecipVPSlash slash = {
       } ;
 
 lin num x = {s = \\c => x.s ! c ! Formal; n=x.n} ;
+
+
+lin
+  IdetIPMasc idet = {s = \\_ => idet.s ! (AMasc Human) ; gn = gennum (AMasc Human) idet.n} ;
+  IdetIPFem idet = {s = \\_ => idet.s ! AFem ; gn = gennum AFem idet.n} ;
 
 }

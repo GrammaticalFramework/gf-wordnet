@@ -1,6 +1,6 @@
 concrete ParseExtendFao of ParseExtend =
   ExtendFao - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron],
-  NumeralFao - [num], PunctuationX ** open Prelude, ResFao, (P = ParamX) in {
+  NumeralFao - [num], PunctuationX ** open (Q = QuestionFao), Prelude, ResFao, (P = ParamX) in {
 
 lincat
   CNN = {s : Species => Case => Str ; n : Number ; g : Gender} ;
@@ -52,8 +52,6 @@ lin num x = x ;
     EnoughAdv adv = {s = adv.s ++ "nóg"} ;
     TimeNP np = {s = np.s ! Acc} ;
     AdvAdv a b = {s = a.s ++ b.s} ;
-    whatSgFem_IP = {s = "hvat" ; n = Sg} ;
-    whatSgNeut_IP = {s = "hvat" ; n = Sg} ;
     that_RP = {s = "sum"} ;
     EmbedVP ant pol pron vp = {s = negStr pol.p ++ vp.Nonfinite} ;
     ComplVV vv ant pol vp = {
@@ -94,5 +92,7 @@ lin num x = x ;
       Nonfinite = comp.s ! np.g ! np.n ++ "vera" ++ np.s ! Nom ;
       Participle = \\_ => comp.s ! np.g ! np.n ++ "verið" ++ np.s ! Nom
     } ;
+
+    IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }

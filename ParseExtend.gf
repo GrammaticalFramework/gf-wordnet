@@ -3,6 +3,8 @@ abstract ParseExtend = Extend - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem
                                  PiedPipingQuestSlash, PiedPipingRelSlash],
                        Numeral - [num], Punctuation ** {
 
+fun IdetIPMasc, IdetIPFem : IDet -> IP ;
+
 fun gen_Quant : Quant ;       -- English often skips the article
                               -- when in Swedish and Bulgarian definite
                               -- article is needed. This is usually
@@ -80,8 +82,6 @@ fun TimeNP : NP -> Adv ;
 fun AdvAdv : Adv -> Adv -> Adv ;
 
     -- gender specific version of whatSg_IP.
-fun whatSgFem_IP : IP ;
-    whatSgNeut_IP : IP ;
 
     -- reexport Extra.that_RP here since the rest of the Extra module
     -- is not used in the Parse grammar.

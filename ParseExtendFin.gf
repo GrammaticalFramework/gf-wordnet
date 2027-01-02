@@ -2,7 +2,7 @@ concrete ParseExtendFin of ParseExtend =
   ExtendFin - [iFem_Pron, youPolFem_Pron, weFem_Pron, youPlFem_Pron, theyFem_Pron, GenNP, DetNPMasc, DetNPFem, FocusAP, N2VPSlash, A2VPSlash,
                CompVP, InOrderToVP, PurposeVP, ComplGenVV, ReflRNP, ReflA2RNP, UncontractedNeg, AdvIsNPAP, ExistCN, NominalizeVPSlashNP,
                PiedPipingQuestSlash, PiedPipingRelSlash], NumeralFin - [num], PunctuationX **
- open MorphoFin, ResFin, ParadigmsFin, StemFin, (G=GrammarFin), (S=SyntaxFin), Coordination, Prelude in {
+ open (Q = QuestionFin), MorphoFin, ResFin, ParadigmsFin, StemFin, (G=GrammarFin), (S=SyntaxFin), Coordination, Prelude in {
 
 lincat
   CNN = {
@@ -197,12 +197,15 @@ lin
 lin RelNP = G.RelNP ;
     ExtRelNP = G.RelNP ;
 
-lin whatSgFem_IP, whatSgNeut_IP = G.whatSg_IP ;
 
 lin that_RP = G.IdRP ;
 
 -- AR 2019-09-12
 lin gen_Quant = S.a_Quant ;
 ----lin ReflVPSlash vpslash rnp =
+
+
+lin
+  IdetIPMasc, IdetIPFem = Q.IdetIP ;
 
 }
